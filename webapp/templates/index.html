@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Perkirakan harga listing RAM berdasarkan spesifikasi produk.">
+    <title>RAM Price — Estimasi Harga RAM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brandmark" href="{{ url_for('web.index') }}" aria-label="RAM Price, halaman utama">
+          <span class="brand-icon" aria-hidden="true">R</span>
+          <span>ram<span class="brand-light">price</span><small>PRICE INTELLIGENCE</small></span>
+        </a>
+        <div class="topbar-note"><span class="live-dot"></span> ESTIMASI HARGA · RAM</div>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span>01</span> RAM PRICE ESTIMATOR</p>
+            <h1 id="page-title">Tahu harga RAM<br><span>sebelum membeli.</span></h1>
+            <p class="hero-description">Masukkan spesifikasi RAM untuk melihat estimasi harga listing berdasarkan data pasar.</p>
+          </div>
+          <div class="hero-mark" aria-hidden="true">
+            <span class="hero-mark-ring ring-one"></span>
+            <span class="hero-mark-ring ring-two"></span>
+            <span class="hero-mark-core">RAM<br><b>↗</b></span>
+            <span class="hero-mark-label">SPEC IN<br>PRICE OUT</span>
+          </div>
+        </section>
+
+        <section class="workspace" aria-label="Formulir estimasi harga">
+          <div class="form-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow"><span>02</span> SPESIFIKASI PRODUK</p>
+                <h2>Lengkapi detail RAM</h2>
+              </div>
+              <span class="required-note"><i>*</i> wajib diisi</span>
+            </div>
+
+            <div class="flash-stack" aria-live="polite">
+              {% for category, message in get_flashed_messages(with_categories=true) %}
+                <div class="notice notice-{{ category }}" role="alert">{{ message }}</div>
+              {% endfor %}
+            </div>
+
+            <form action="{{ url_for('web.predict') }}" method="post" id="prediction-form">
+              <div class="form-grid">
+                <label class="field">
+                  <span class="field-label">Generasi RAM <i>*</i></span>
+                  <span class="select-wrap"><select name="ram_generation" required>
+                    <option value="">Pilih generasi</option>
+                    {% for item in generations %}<option value="{{ item }}" {% if form_data.get('ram_generation') == item %}selected{% endif %}>{{ item }}</option>{% endfor %}
+                  </select><span class="select-chevron" aria-hidden="true">⌄</span></span>
+                </label>
+
+                <label class="field">
+                  <span class="field-label">Merek <i>*</i></span>
+                  <input name="brand" type="text" maxlength="100" placeholder="Contoh: Kingston" value="{{ form_data.get('brand', '') }}" required>
+                </label>
+
+                <label class="field">
+                  <span class="field-label">Kondisi <i>*</i></span>
+                  <span class="select-wrap"><select name="condition" required>
+                    <option value="">Pilih kondisi</option>
+                    {% for item in conditions %}<option value="{{ item }}" {% if form_data.get('condition') == item %}selected{% endif %}>{{ item }}</option>{% endfor %}
+                  </select><span class="select-chevron" aria-hidden="true">⌄</span></span>
+                </label>
+
+                <label class="field">
+                  <span class="field-label">Kapasitas <i>*</i></span>
+                  <span class="input-unit"><input name="capacity_gb" type="number" min="0.1" max="1024" step="any" placeholder="Contoh: 32" value="{{ form_data.get('capacity_gb', '') }}" required><span>GB</span></span>
+                </label>
+
+                <label class="field">
+                  <span class="field-label">Kecepatan bus <small>opsional</small></span>
+                  <span class="input-unit"><input name="bus_speed_mhz" type="number" min="1" max="9000" step="any" placeholder="Contoh: 6000" value="{{ form_data.get('bus_speed_mhz', '') }}"><span>MHz</span></span>
+                </label>
+
+                <label class="field">
+                  <span class="field-label">Konfigurasi <i>*</i></span>
+                  <span class="select-wrap"><select name="unit_type" required>
+                    <option value="">Pilih konfigurasi</option>
+                    {% for item in unit_types %}<option value="{{ item }}" {% if form_data.get('unit_type') == item %}selected{% endif %}>{{ item }}</option>{% endfor %}
+                  </select><span class="select-chevron" aria-hidden="true">⌄</span></span>
+                </label>
+              </div>
+
+              <div class="form-footer">
+                <p><span class="info-icon" aria-hidden="true">i</span> Estimasi mengacu pada harga listing dalam dataset, bukan harga transaksi final.</p>
+                <button class="submit-button" type="submit"><span>Hitung estimasi</span><span aria-hidden="true">↗</span></button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="result-panel" aria-labelledby="result-title">
+            <div class="result-topline"><span class="result-kicker">HASIL ESTIMASI</span><span class="result-index">03 / 03</span></div>
+            <div class="result-content">
+              {% if prediction_usd is defined %}
+                <p class="result-label">Perkiraan harga listing</p>
+                <h2 id="result-title" class="result-price" data-price-usd="{{ prediction_usd }}">${{ '{:,.2f}'.format(prediction_usd) }}</h2>
+                <p id="idr-result" class="idr-result">Mengambil kurs terbaru…</p>
+                <p class="rate-note" id="rate-note" aria-live="polite"></p>
+              {% else %}
+                <div class="result-placeholder" aria-hidden="true"><span>RAM</span><b>?</b></div>
+                <p id="result-title" class="result-label">Estimasi akan muncul di sini</p>
+                <p class="result-hint">Isi spesifikasi produk, lalu hitung estimasinya.</p>
+                <div class="rate-inline" id="rate-status" aria-live="polite"><span class="rate-pulse"></span><span>Memuat kurs USD → IDR…</span></div>
+              {% endif %}
+            </div>
+            <div class="result-bottom"><span>HARGA LISTING · USD</span><span>RAM / 2026</span></div>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="footer"><span>RAM PRICE ESTIMATOR</span><span>Prediksi merupakan estimasi, bukan penawaran harga.</span></footer>
+    </div>
+
+    <div class="welcome-overlay" id="welcome-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-title" aria-describedby="welcome-description" hidden>
+      <div class="welcome-card">
+        <button class="modal-close" type="button" aria-label="Tutup sambutan" data-dismiss-welcome>×</button>
+        <div class="welcome-symbol" aria-hidden="true"><span>R</span><i>↗</i></div>
+        <p class="eyebrow"><span>WELCOME</span> RAM PRICE INTELLIGENCE</p>
+        <h2 id="welcome-title">Selamat datang.</h2>
+        <p id="welcome-description">Cari tahu estimasi harga listing RAM dari spesifikasinya. Isi detail produk untuk memulai.</p>
+        <button class="submit-button welcome-cta" type="button" data-dismiss-welcome><span>Mulai prediksi</span><span aria-hidden="true">↓</span></button>
+        <div class="welcome-footnote"><span class="live-dot"></span> DDR4 · DDR5 · SERVER MEMORY</div>
+      </div>
+    </div>
+  </body>
+</html>
