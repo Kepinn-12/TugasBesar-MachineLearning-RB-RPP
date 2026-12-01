@@ -1,5 +1,12 @@
-"""Model loading and prediction service.
+"""Single selected model integration point.
 
-Implementation depends on the trained pipeline artifacts and their feature
-schema being supplied by the model training workstream.
+The notebook team must provide one fitted pipeline with its preprocessing,
+feature schema and target units. This interface expects a nonnegative price in
+USD after reversing any target scaling/log transform. Currency conversion is
+handled separately; the UI never compares models.
 """
+
+
+def predict_price_usd(features):
+    """Return the chosen pipeline's USD prediction, or None until integrated."""
+    return None
