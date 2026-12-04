@@ -95,3 +95,11 @@ Belum merupakan kesepakatan fitur final. Satu fungsi `predict_price_usd(features
 ```
 
 Sebelum integrasi, tim perlu memastikan skema fitur, daftar kategori setelah pembersihan, satu pipeline yang dipilih, serta satuan target USD. Pipeline harus memuat preprocessing yang sama seperti pelatihan. Nilai kembalian berupa satu angka harga USD yang tidak negatif dan bukan NaN/infinity, setelah membalik transformasi target jika digunakan. Fungsi masih mengembalikan `None` selama artefak belum tersedia. Konversi rupiah dikerjakan terpisah menggunakan layanan kurs.
+
+## Status pengiriman, validasi, dan riwayat
+
+Form menampilkan pesan kesalahan di bawah kolom terkait. Dengan JavaScript aktif, input diperiksa sebelum dikirim; server tetap memeriksa ulang semua kolom. Setelah input valid dikirim, tombol berubah menjadi Menghitung dan dinonaktifkan sampai halaman hasil dimuat. Navigasi kembali browser mengaktifkan tombol lagi.
+
+Riwayat memakai localStorage browser dengan kunci `rpps-predictions-v1`, maksimal lima hasil berhasil. Setiap hasil berisi spesifikasi, estimasi USD/IDR, waktu prediksi dan tanggal kurs. Tidak ada akun atau database. Riwayat bisa dihapus melalui tombol Hapus riwayat; tombol Gunakan lagi hanya mengisi form, dan pengguna perlu menghitung ulang untuk mendapat estimasi dengan kurs terbaru yang tersedia.
+
+Form tidak menyimpan input invalid atau status model belum tersedia sebagai prediksi. Saat model belum terhubung, riwayat tetap kosong. Jika penyimpanan browser diblokir, form dan hasil tetap dapat digunakan; riwayat tidak dijamin tersimpan setelah halaman ditutup. Tanpa JavaScript, form tetap bekerja dengan validasi server, sedangkan indikator loading dan riwayat tidak aktif.
