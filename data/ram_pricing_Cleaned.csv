@@ -1,0 +1,2900 @@
+ram_generation,brand,condition,capacity_gb,bus_speed_mhz,unit_type,price,type,is_bulk_server
+DDR4,SK hynix,Used,64.0,2400.0,Single,229.0,RDIMM,1
+DDR4,A-Tech,New,32.0,2666.0,Dual Kit,231.98,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,2133.0,Single,57.99,RDIMM,1
+DDR4,SK hynix,Used,32.0,2400.0,Single,189.99,RDIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Single,23.49,UDIMM,0
+DDR4,Samsung,Used,32.0,2666.0,Single,21.0,SODIMM,0
+DDR4,Mixed/Unknown,Used,16.0,2133.0,Single,37.99,RDIMM,1
+DDR4,Other,Used,8.0,3200.0,Single,23.0,UDIMM,0
+DDR4,G.Skill,New,16.0,3200.0,Dual Kit,168.0,UDIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,95.0,UDIMM,0
+DDR4,SK hynix,Excellent - Refurbished,16.0,2666.0,Single,69.99,UDIMM,0
+DDR4,Crucial/Micron,Open box,16.0,3200.0,Single,103.0,SODIMM,1
+DDR4,SK hynix,Used,16.0,2400.0,Single,58.95,RDIMM,1
+DDR4,Mixed/Unknown,Used,16.0,2400.0,Single,49.99,SODIMM,0
+DDR4,Crucial/Micron,New,16.0,3200.0,Single,179.99,UDIMM,0
+DDR4,Corsair,Used,32.0,3200.0,Dual Kit,124.99,UDIMM,0
+DDR4,Corsair,Used,16.0,3000.0,Dual Kit,74.99,UDIMM,0
+DDR4,G.Skill,New,32.0,3200.0,Dual Kit,165.0,UDIMM,0
+DDR4,ADATA,Used,16.0,3000.0,Dual Kit,68.99,UDIMM,0
+DDR4,Samsung,Used,8.0,2400.0,Dual Kit,21.0,UDIMM,0
+DDR4,Corsair,Used,128.0,3200.0,Bulk,720.0,UDIMM,0
+DDR4,Crucial/Micron,Used,64.0,2933.0,Bulk,5000.0,RDIMM,1
+DDR4,Samsung,Used,16.0,2400.0,Dual Kit,39.0,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,2133.0,Dual Kit,70.0,RDIMM,1
+DDR4,Crucial/Micron,Used,8.0,2400.0,Single,29.0,UDIMM,0
+DDR4,Corsair,Used,4.0,2400.0,Single,22.0,UDIMM,0
+DDR4,Samsung,Used,16.0,3200.0,Single,45.99,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Single,74.99,SODIMM,1
+DDR4,Corsair,New,16.0,3200.0,Dual Kit,159.99,UDIMM,0
+DDR4,Corsair,New,16.0,3200.0,Single,70.0,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,2933.0,Single,68.0,RDIMM,1
+DDR4,Mixed/Unknown,Used,8.0,2133.0,Single,29.99,SODIMM,0
+DDR4,Kingston,Used,32.0,2400.0,Single,153.89,RDIMM,1
+DDR4,G.Skill,Used,16.0,3000.0,Dual Kit,64.99,Unknown,0
+DDR4,Kingston,Used,16.0,3200.0,Single,99.99,UDIMM,0
+DDR4,Other,Used,32.0,2400.0,Dual Kit,109.99,UDIMM,0
+DDR4,Samsung,Open box,16.0,2666.0,Single,49.99,SODIMM,0
+DDR4,ADATA,New,16.0,3200.0,Dual Kit,99.0,UDIMM,0
+DDR4,Mixed/Unknown,Used,8.0,3200.0,Single,33.0,SODIMM,0
+DDR4,SK hynix,Used,64.0,2400.0,Single,6000.0,RDIMM,1
+DDR4,SK hynix,Used,32.0,3200.0,Single,140.0,SODIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Single,28.99,UDIMM,0
+DDR4,Kingston,Used,32.0,2666.0,Dual Kit,120.0,UDIMM,0
+DDR4,Samsung,Used,32.0,2133.0,Single,160.0,RDIMM,1
+DDR4,Samsung,Used,8.0,2400.0,Single,22.99,UDIMM,0
+DDR4,Mixed/Unknown,Used,4.0,2133.0,Single,14.99,UDIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Single,25.0,UDIMM,0
+DDR4,Other,New,64.0,3200.0,Single,828.13,RDIMM,1
+DDR4,G.Skill,Used,32.0,4000.0,Bulk,385.0,UDIMM,0
+DDR4,Crucial/Micron,New,8.0,2666.0,Single,39.83,SODIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,28.0,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,2400.0,Bulk,49.99,UDIMM,0
+DDR4,Other,Used,8.0,2400.0,Single,30.0,SODIMM,0
+DDR4,Samsung,Used,8.0,2133.0,Single,24.49,UDIMM,0
+DDR4,SK hynix,Used,16.0,2400.0,Single,47.95,UDIMM,0
+DDR4,Kingston,Used,8.0,2666.0,Single,25.0,UDIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,25.49,SODIMM,0
+DDR4,SK hynix,Used,8.0,3200.0,Single,20.0,UDIMM,0
+DDR4,Samsung,Used,8.0,2133.0,Single,20.0,UDIMM,0
+DDR4,Samsung,Used,32.0,3200.0,Bulk,109.99,SODIMM,0
+DDR4,SK hynix,Used,16.0,2400.0,Dual Kit,47.0,SODIMM,0
+DDR4,SK hynix,Used,16.0,3200.0,Single,49.0,SODIMM,0
+DDR4,Samsung,Used,8.0,2666.0,Single,25.0,UDIMM,0
+DDR4,SK hynix,Used,32.0,3200.0,Single,275.0,RDIMM,1
+DDR4,Kingston,Used,16.0,2400.0,Single,49.95,SODIMM,0
+DDR5,Crucial/Micron,Used,32.0,5600.0,Single,250.0,SODIMM,0
+DDR4,SK hynix,Used,16.0,3200.0,Dual Kit,53.0,SODIMM,0
+DDR4,Other,Used,8.0,2666.0,Single,34.99,RDIMM,1
+DDR4,Crucial/Micron,New,16.0,2666.0,Single,79.99,SODIMM,0
+DDR3,SK hynix,Used,32.0,1600.0,Bulk,59.0,Unknown,0
+DDR4,SK hynix,Used,48.0,2133.0,Bulk,149.0,RDIMM,1
+DDR4,G.Skill,Used,32.0,3600.0,Dual Kit,195.0,UDIMM,0
+DDR4,Dell,Used,16.0,2133.0,Single,50.0,RDIMM,1
+DDR4,Kingston,Used,16.0,2400.0,Single,49.99,UDIMM,0
+DDR4,SK hynix,Used,8.0,3200.0,Dual Kit,21.0,SODIMM,0
+DDR4,SK hynix,Used,16.0,3200.0,Single,99.99,RDIMM,1
+DDR4,Samsung,Used,16.0,2666.0,Dual Kit,49.0,SODIMM,0
+DDR4,Samsung,Used,12.0,2133.0,Bulk,29.0,RDIMM,0
+DDR4,Kingston,Used,16.0,2133.0,Dual Kit,49.0,Unknown,0
+DDR4,Corsair,Used,16.0,3200.0,Single,69.95,UDIMM,0
+DDR4,A-Tech,Used,16.0,2666.0,Bulk,49.0,Unknown,0
+DDR4,Crucial/Micron,Used,16.0,2666.0,Dual Kit,49.0,SODIMM,0
+DDR4,Kingston,Used,16.0,2666.0,Dual Kit,100.0,UDIMM,0
+DDR4,Corsair,Used,16.0,2666.0,Single,57.39,UDIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Bulk,259.99,UDIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Bulk,40.0,UDIMM,0
+DDR4,Corsair,Used,8.0,3000.0,Dual Kit,35.99,UDIMM,0
+DDR4,SK hynix,Used,16.0,2666.0,Dual Kit,49.0,SODIMM,0
+DDR4,Kingston,Used,16.0,2133.0,Bulk,60.0,UDIMM,0
+DDR4,Kingston,Used,8.0,2133.0,Dual Kit,25.0,Unknown,0
+DDR4,Mixed/Unknown,Used,8.0,3200.0,Single,30.0,UDIMM,0
+DDR4,Corsair,Used,16.0,3200.0,Dual Kit,90.0,UDIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,24.99,UDIMM,0
+DDR4,ADATA,Used,8.0,3000.0,Single,39.99,UDIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Bulk,239.99,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,309.99,UDIMM,0
+DDR4,SK hynix,Used,32.0,3200.0,Single,127.99,SODIMM,0
+DDR4,Crucial/Micron,Used,64.0,3200.0,Dual Kit,289.99,UDIMM,0
+DDR4,Team Group,Used,16.0,3000.0,Dual Kit,40.0,UDIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,20.0,UDIMM,0
+DDR4,Samsung,Excellent - Refurbished,16.0,2666.0,Dual Kit,59.99,UDIMM,0
+DDR4,Kingston,New,64.0,2666.0,Single,209.0,Unknown,0
+DDR4,Mixed/Unknown,Used,8.0,2133.0,Single,23.37,SODIMM,0
+DDR4,Crucial/Micron,Excellent - Refurbished,16.0,2400.0,Single,59.99,UDIMM,0
+DDR4,Crucial/Micron,Used,16.0,3200.0,Dual Kit,60.0,SODIMM,0
+DDR4,Kingston,Used,8.0,2400.0,Single,28.0,UDIMM,0
+DDR4,Mixed/Unknown,Used,4.0,2400.0,Single,13.99,SODIMM,0
+DDR4,Samsung,Used,8.0,2400.0,Single,29.99,UDIMM,0
+DDR4,Samsung,Used,16.0,2666.0,Dual Kit,59.0,SODIMM,0
+DDR4,Samsung,Used,32.0,2133.0,Single,100.0,RDIMM,1
+DDR4,Crucial/Micron,New,16.0,3200.0,Single,103.0,SODIMM,1
+DDR4,Samsung,Used,8.0,3200.0,Single,32.0,SODIMM,0
+DDR4,Mixed/Unknown,Used,32.0,3200.0,Single,159.97,Unknown,0
+DDR4,G.Skill,Used,16.0,3200.0,Dual Kit,119.0,Unknown,0
+DDR4,Other,New,16.0,2666.0,Single,50.0,SODIMM,0
+DDR4,Other,Used,16.0,3000.0,Dual Kit,68.99,Unknown,0
+DDR4,SK hynix,Used,4.0,2400.0,Single,12.0,UDIMM,0
+DDR4,Other,Open box,32.0,3200.0,Single,129.95,SODIMM,0
+DDR4,G.Skill,New,16.0,3200.0,Dual Kit,123.95,UDIMM,0
+DDR4,G.Skill,Used,32.0,3200.0,Single,159.99,UDIMM,0
+DDR4,SK hynix,Used,32.0,2666.0,Single,115.0,SODIMM,0
+DDR4,Mixed/Unknown,Open box,32.0,3200.0,Single,149.95,UDIMM,0
+DDR4,Crucial/Micron,Open box,16.0,3200.0,Single,36.0,UDIMM,0
+DDR4,Crucial/Micron,Used,16.0,2400.0,Single,76.49,UDIMM,0
+DDR4,Other,Used,8.0,2666.0,Single,34.99,UDIMM,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Single,34.97,SODIMM,0
+DDR4,ADATA,Used,8.0,3000.0,Single,49.99,UDIMM,0
+DDR4,Samsung,Used,16.0,2400.0,Bulk,439.99,RDIMM,1
+DDR5,Team Group,Open box,16.0,5200.0,Single,165.0,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,Unknown,0
+DDR4,Mixed/Unknown,New,16.0,3200.0,Bulk,36.08,UDIMM,0
+DDR4,Samsung,Used,16.0,3200.0,Dual Kit,57.99,SODIMM,0
+DDR4,SK hynix,Used,4.0,2400.0,Bulk,22.0,UDIMM,0
+DDR4,Other,Used,256.0,2666.0,Bulk,179.99,Unknown,1
+DDR4,Mixed/Unknown,Open box,16.0,2133.0,Dual Kit,37.0,SODIMM,0
+DDR4,Other,Used,48.0,3200.0,Single,40.0,Unknown,0
+DDR4,Other,New,32.0,2933.0,Dual Kit,195.0,Unknown,0
+DDR4,Crucial/Micron,Used,16.0,3200.0,Single,129.99,Unknown,0
+DDR4,Crucial/Micron,Used,16.0,3200.0,Single,53.5,SODIMM,0
+DDR4,Kingston,Used,32.0,2133.0,Single,70.0,Unknown,0
+DDR4,Crucial/Micron,Used,32.0,3200.0,Single,369.99,RDIMM,1
+DDR4,Kingston,Used,16.0,3200.0,Single,95.99,UDIMM,0
+DDR4,Other,Used,64.0,2666.0,Single,239.99,RDIMM,1
+DDR4,Crucial/Micron,Used,4.0,2666.0,Single,15.0,Unknown,0
+DDR4,Corsair,New,16.0,3200.0,Dual Kit,125.0,UDIMM,0
+DDR4,Crucial/Micron,New,8.0,2400.0,Single,50.0,UDIMM,0
+DDR4,Dell,New,16.0,3200.0,Single,89.0,SODIMM,0
+DDR4,Other,Used,128.0,3200.0,Single,75.0,RDIMM,1
+DDR4,Samsung,Used,8.0,3200.0,Single,32.95,SODIMM,0
+DDR4,Crucial/Micron,Used,8.0,3600.0,Single,35.0,UDIMM,0
+DDR4,Crucial/Micron,For parts or not working,8.0,2400.0,Single,45.0,Unknown,0
+DDR4,Samsung,Used,8.0,2400.0,Single,28.0,SODIMM,0
+DDR4,SK hynix,Used,16.0,2133.0,Single,35.0,RDIMM,0
+DDR4,Crucial/Micron,Used,8.0,3200.0,Single,49.0,RDIMM,1
+DDR4,Samsung,Open box,8.0,3200.0,Single,40.0,SODIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,22.99,SODIMM,0
+DDR4,Other,New,96.0,2933.0,Bulk,579.0,Unknown,0
+DDR4,Other,Used,16.0,3325.0,Dual Kit,50.0,UDIMM,0
+DDR4,SK hynix,Used,8.0,2662.0,Single,38.0,UDIMM,0
+DDR4,Crucial/Micron,Used,16.0,2133.0,Dual Kit,55.0,UDIMM,0
+DDR4,Other,Used,8.0,2666.0,Bulk,49.0,Unknown,0
+DDR4,Corsair,Used,32.0,3600.0,Dual Kit,199.95,UDIMM,0
+DDR4,Samsung,Excellent - Refurbished,8.0,3200.0,Single,39.99,SODIMM,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Single,48.0,UDIMM,0
+DDR4,OWC,New,16.0,2666.0,Single,159.99,Unknown,0
+DDR4,Samsung,Open box,16.0,2666.0,Single,120.0,SODIMM,0
+DDR4,Samsung,New,8.0,2400.0,Single,35.0,Unknown,0
+DDR4,Crucial/Micron,Used,8.0,2666.0,Single,29.0,RDIMM,1
+DDR4,Kingston,Used,8.0,2400.0,Single,51.79,UDIMM,1
+DDR4,Crucial/Micron,New,8.0,2133.0,Single,21.0,SODIMM,0
+DDR4,ADATA,Open box,16.0,2666.0,Single,69.0,UDIMM,0
+DDR4,Mixed/Unknown,Used,16.0,2666.0,Bulk,579.99,UDIMM,0
+DDR4,Kingston,Used,16.0,2933.0,Dual Kit,49.99,SODIMM,0
+DDR4,Other,Used,16.0,3200.0,Single,130.0,Unknown,0
+DDR4,Kingston,Used,8.0,2400.0,Single,26.0,SODIMM,0
+DDR4,Mixed/Unknown,Excellent - Refurbished,32.0,2400.0,Single,199.0,RDIMM,1
+DDR4,Kingston,Used,8.0,3200.0,Single,34.95,SODIMM,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Single,26.49,UDIMM,0
+DDR4,Kingston,Used,16.0,3000.0,Single,69.0,Unknown,0
+DDR4,Crucial/Micron,Used,8.0,2666.0,Single,27.99,UDIMM,0
+DDR4,Kingston,Used,16.0,3200.0,Single,49.99,SODIMM,0
+DDR4,Crucial/Micron,Used,8.0,2666.0,Single,34.99,Unknown,0
+DDR4,Other,Used,16.0,3200.0,Single,54.99,UDIMM,0
+DDR4,G.Skill,Used,16.0,3200.0,Dual Kit,80.0,UDIMM,0
+DDR4,Mixed/Unknown,Used,4.0,2666.0,Single,80.0,SODIMM,0
+DDR4,Samsung,Used,24.0,2666.0,Bulk,110.0,SODIMM,0
+DDR4,Kingston,New,8.0,2400.0,Single,35.0,Unknown,0
+DDR4,Corsair,New,16.0,3200.0,Bulk,63.65,UDIMM,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Single,39.95,UDIMM,1
+DDR4,SK hynix,Used,8.0,2133.0,Single,18.0,UDIMM,0
+DDR4,Samsung,Open box,128.0,2125.0,Bulk,666.66,RDIMM,1
+DDR4,Kingston,Used,8.0,2666.0,Single,20.0,SODIMM,0
+DDR4,Corsair,Used,16.0,3200.0,Single,99.9,UDIMM,0
+DDR4,Kingston,Used,16.0,3200.0,Single,65.0,UDIMM,0
+DDR4,G.Skill,Used,16.0,2400.0,Dual Kit,85.0,Unknown,0
+DDR4,A-Tech,New,16.0,2400.0,Single,45.0,SODIMM,1
+DDR4,SK hynix,Used,4.0,2125.0,Single,10.0,UDIMM,0
+DDR4,Corsair,Used,16.0,3600.0,Dual Kit,89.0,UDIMM,0
+DDR4,Crucial/Micron,New,8.0,2666.0,Single,40.0,UDIMM,0
+DDR4,Mixed/Unknown,Used,16.0,2400.0,Bulk,449.91,SODIMM,0
+DDR4,SK hynix,Used,16.0,2666.0,Single,125.0,UDIMM,1
+DDR4,Samsung,Used,32.0,3200.0,Bulk,2899.99,RDIMM,1
+DDR4,Kingston,New,16.0,3466.0,Single,140.0,UDIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Bulk,229.99,SODIMM,0
+DDR4,Samsung,Used,8.0,2400.0,Single,25.0,RDIMM,1
+DDR4,OWC,New,32.0,3200.0,Dual Kit,318.38,UDIMM,1
+DDR4,Crucial/Micron,Open box,8.0,3200.0,Single,61.95,SODIMM,1
+DDR4,Kingston,Used,8.0,2666.0,Single,24.99,Unknown,0
+DDR4,A-Tech,New,32.0,2666.0,Dual Kit,239.98,UDIMM,0
+DDR4,SK hynix,Used,8.0,3200.0,Dual Kit,23.99,SODIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2400.0,Single,36.99,RDIMM,1
+DDR4,Samsung,Used,8.0,2666.0,Single,32.94,UDIMM,0
+DDR4,SK hynix,Used,16.0,2666.0,Single,140.0,UDIMM,1
+DDR4,Kingston,New,4.0,2400.0,Single,20.0,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2133.0,Single,54.95,Unknown,0
+DDR4,Kingston,Used,8.0,2400.0,Single,25.0,UDIMM,0
+DDR4,Dell,Used,32.0,2933.0,Single,30.0,Unknown,0
+DDR4,SK hynix,Used,4.0,2666.0,Single,14.0,UDIMM,0
+DDR4,Samsung,Open box,32.0,2666.0,Single,250.0,SODIMM,0
+DDR4,Samsung,Used,32.0,2133.0,Single,115.0,RDIMM,0
+DDR4,Crucial/Micron,Used,8.0,2666.0,Single,25.0,UDIMM,0
+DDR4,Other,Open box,8.0,2133.0,Single,34.99,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,2666.0,Single,59.99,UDIMM,0
+DDR4,Other,Used,8.0,2400.0,Single,30.0,SODIMM,1
+DDR4,Samsung,Used,16.0,3200.0,Single,54.95,SODIMM,0
+DDR4,Kingston,New,8.0,2666.0,Single,30.0,SODIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Single,30.0,UDIMM,0
+DDR4,Patriot,Used,16.0,4400.0,Dual Kit,90.0,UDIMM,0
+DDR4,Samsung,Used,256.0,2666.0,Bulk,945.0,RDIMM,1
+DDR4,Mixed/Unknown,Used,4.0,3200.0,Single,12.99,UDIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,28.28,SODIMM,0
+DDR4,OWC,New,16.0,2666.0,Single,135.99,Unknown,0
+DDR4,A-Tech,New,32.0,2400.0,Single,177.63,RDIMM,1
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Bulk,269.91,SODIMM,0
+DDR4,OWC,New,16.0,2666.0,Single,159.99,Unknown,0
+DDR4,Crucial/Micron,New,8.0,3200.0,Single,57.97,SODIMM,0
+DDR4,Samsung,Open box,16.0,2666.0,Single,120.0,RDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2125.0,Single,54.95,Unknown,0
+DDR4,Other,New,16.0,2666.0,Bulk,100.0,SODIMM,0
+DDR4,Other,New,32.0,2666.0,Dual Kit,199.0,Unknown,0
+DDR4,Crucial/Micron,Used,8.0,2133.0,Single,23.97,SODIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,SODIMM,1
+DDR4,Samsung,Used,16.0,2666.0,Bulk,65.0,SODIMM,0
+DDR4,A-Tech,New,128.0,3200.0,Single,1109.99,RDIMM,1
+DDR4,SK hynix,Used,16.0,2400.0,Dual Kit,50.0,SODIMM,0
+DDR4,Crucial/Micron,Open box,16.0,3200.0,Single,50.0,SODIMM,0
+DDR4,Other,New,8.0,2133.0,Dual Kit,27.95,SODIMM,1
+DDR5,Other,Open box,16.0,5200.0,Single,153.0,UDIMM,0
+DDR4,Samsung,Used,16.0,3200.0,Single,61.74,SODIMM,0
+DDR4,Samsung,Used,8.0,2400.0,Single,28.0,UDIMM,0
+DDR4,Crucial/Micron,Used,8.0,2666.0,Single,32.88,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,59.99,UDIMM,0
+DDR4,OWC,New,16.0,2666.0,Single,159.99,RDIMM,1
+DDR4,Kingston,Used,16.0,4800.0,Single,137.0,UDIMM,0
+DDR4,Crucial/Micron,Used,16.0,3200.0,Dual Kit,99.99,SODIMM,0
+DDR4,Mixed/Unknown,New,16.0,3200.0,Single,293.99,UDIMM,0
+DDR4,Kingston,Used,8.0,2400.0,Single,24.95,RDIMM,1
+DDR4,Kingston,New,16.0,3200.0,Single,100.0,UDIMM,1
+DDR4,Other,Open box,4.0,2133.0,Single,25.0,SODIMM,0
+DDR4,Mixed/Unknown,New,16.0,2666.0,Bulk,65.65,UDIMM,0
+DDR4,Kingston,Used,16.0,3200.0,Dual Kit,74.99,Unknown,0
+DDR4,SK hynix,Used,16.0,2666.0,Bulk,51.52,SODIMM,0
+DDR4,Samsung,Used,16.0,2666.0,Single,107.99,RDIMM,1
+DDR4,Samsung,Open box,8.0,2666.0,Single,69.99,UDIMM,0
+DDR4,Corsair,Used,8.0,3000.0,Single,35.0,UDIMM,0
+DDR5,Samsung,Open box,8.0,5600.0,Single,69.99,SODIMM,0
+DDR4,Samsung,Used,16.0,2400.0,Single,59.99,SODIMM,0
+DDR4,Crucial/Micron,Used,8.0,2666.0,Single,28.95,RDIMM,1
+DDR4,SK hynix,Used,4.0,2666.0,Bulk,25.0,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,2400.0,Single,74.99,UDIMM,0
+DDR4,G.Skill,Used,32.0,3600.0,Bulk,199.99,UDIMM,0
+DDR4,Samsung,Used,64.0,3200.0,Dual Kit,299.99,SODIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,30.0,UDIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,24.99,UDIMM,0
+DDR4,Crucial/Micron,Used,8.0,3200.0,Single,49.99,UDIMM,0
+DDR4,Crucial/Micron,Used,8.0,3200.0,Single,29.89,SODIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,2666.0,Single,114.98,Unknown,0
+DDR4,Samsung,Used,8.0,2666.0,Single,30.0,SODIMM,0
+DDR4,Samsung,Used,16.0,2133.0,Single,49.95,SODIMM,0
+DDR4,Kingston,Used,8.0,2666.0,Single,29.99,UDIMM,0
+DDR4,Crucial/Micron,Used,8.0,3200.0,Single,72.99,UDIMM,0
+DDR4,Crucial/Micron,Used,32.0,2666.0,Single,137.0,RDIMM,1
+DDR4,A-Tech,New,8.0,2400.0,Single,69.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,Unknown,0
+DDR4,SK hynix,Used,8.0,3200.0,Single,30.0,UDIMM,0
+DDR4,Other,New,16.0,2400.0,Single,77.99,SODIMM,0
+DDR4,SK hynix,Used,8.0,2666.0,Single,29.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,59.99,Unknown,0
+DDR4,Other,New,128.0,3200.0,Single,100.0,RDIMM,1
+DDR4,Other,Used,4.0,2666.0,Single,15.44,UDIMM,1
+DDR4,Samsung,Used,4.0,2666.0,Single,10.99,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,3200.0,Single,160.0,Unknown,0
+DDR4,SK hynix,Open box,8.0,3200.0,Single,40.0,SODIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,145.99,SODIMM,0
+DDR4,Other,New,32.0,2666.0,Single,380.0,RDIMM,1
+DDR4,SK hynix,Used,8.0,2666.0,Single,20.99,SODIMM,0
+DDR4,SK hynix,Used,16.0,3200.0,Single,62.99,SODIMM,0
+DDR4,Arch Memory,New,16.0,3200.0,Single,214.95,SODIMM,1
+DDR4,Samsung,Open box,32.0,2400.0,Single,199.99,RDIMM,1
+DDR4,Crucial/Micron,Used,16.0,2666.0,Single,59.99,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,2666.0,Single,48.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,Samsung,Used,16.0,2400.0,Single,48.99,SODIMM,0
+DDR4,SK hynix,Used,64.0,2666.0,Single,250.0,RDIMM,1
+DDR4,G.Skill,Used,8.0,2400.0,Single,74.99,UDIMM,0
+DDR4,Kingston,Used,8.0,2666.0,Single,14.99,UDIMM,1
+DDR4,Samsung,Used,8.0,2133.0,Single,27.0,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,Unknown,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,169.95,SODIMM,0
+DDR4,Samsung,Used,16.0,3200.0,Single,44.95,SODIMM,0
+DDR4,Samsung,Used,8.0,2133.0,Single,25.0,SODIMM,0
+DDR4,Mixed/Unknown,New,16.0,3200.0,Single,90.0,UDIMM,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Dual Kit,40.45,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,59.99,UDIMM,0
+DDR4,Crucial/Micron,Used,8.0,2666.0,Single,29.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2662.0,Single,58.99,Unknown,0
+DDR4,A-Tech,New,16.0,2133.0,Single,103.78,RDIMM,1
+DDR4,OWC,New,32.0,2666.0,Dual Kit,318.38,Unknown,0
+DDR4,Crucial/Micron,Open box,16.0,2666.0,Single,37.44,SODIMM,0
+DDR4,OWC,New,512.0,3200.0,Bulk,4298.32,RDIMM,1
+DDR4,SK hynix,Open box,32.0,3200.0,Single,279.99,UDIMM,0
+DDR4,A-Tech,New,8.0,2400.0,Single,60.99,UDIMM,1
+DDR4,Samsung,Used,16.0,2133.0,Single,45.0,UDIMM,0
+DDR5,Other,Open box,532.0,5200.0,Single,145.0,UDIMM,1
+DDR4,Crucial/Micron,Used,32.0,2133.0,Dual Kit,140.0,SODIMM,0
+DDR4,Other,Used,128.0,2666.0,Single,104.99,UDIMM,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Dual Kit,35.0,UDIMM,0
+DDR4,Samsung,Used,32.0,2933.0,Bulk,2399.99,RDIMM,1
+DDR4,A-Tech,New,8.0,3200.0,Single,43.92,Unknown,0
+DDR4,Mixed/Unknown,Open box,4.0,2125.0,Single,28.99,Unknown,0
+DDR4,Samsung,Used,8.0,2666.0,Single,34.95,Unknown,0
+DDR4,Samsung,Used,32.0,2133.0,Dual Kit,139.0,SODIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,2666.0,Single,149.99,SODIMM,1
+DDR4,Crucial/Micron,Used,8.0,2133.0,Single,25.0,UDIMM,0
+DDR5,Team Group,New,32.0,4800.0,Single,244.99,Unknown,0
+DDR4,Crucial/Micron,New,16.0,3200.0,Single,125.0,SODIMM,0
+DDR4,Other,Used,16.0,2400.0,Single,54.99,SODIMM,0
+DDR4,G.Skill,Used,64.0,2400.0,Bulk,240.0,Unknown,0
+DDR4,Corsair,Used,64.0,3200.0,Bulk,240.0,UDIMM,0
+DDR4,Crucial/Micron,Used,8.0,2666.0,Single,29.99,SODIMM,0
+DDR4,SK hynix,Used,8.0,2133.0,Dual Kit,25.99,SODIMM,0
+DDR4,Mixed/Unknown,New,8.0,3200.0,Single,71.22,UDIMM,0
+DDR4,Corsair,New,32.0,3600.0,Dual Kit,320.0,UDIMM,0
+DDR4,Samsung,Used,8.0,2400.0,Single,25.0,SODIMM,0
+DDR4,ADATA,Used,8.0,2666.0,Single,30.0,UDIMM,0
+DDR4,Samsung,Used,16.0,3200.0,Bulk,1200.0,UDIMM,0
+DDR4,SK hynix,Used,16.0,2400.0,Single,39.99,RDIMM,0
+DDR4,SK hynix,Used,16.0,2125.0,Dual Kit,50.97,SODIMM,0
+DDR4,Samsung,Used,8.0,2133.0,Single,30.0,SODIMM,0
+DDR4,SK hynix,Used,16.0,3200.0,Single,89.1,UDIMM,0
+DDR4,Crucial/Micron,Open box,16.0,2400.0,Single,69.99,RDIMM,1
+DDR4,A-Tech,New,8.0,2666.0,Single,68.99,UDIMM,0
+DDR4,Samsung,Used,8.0,2400.0,Single,24.89,UDIMM,0
+DDR4,Other,New,16.0,2666.0,Dual Kit,93.0,Unknown,0
+DDR4,Crucial/Micron,Used,32.0,2666.0,Single,110.95,RDIMM,1
+DDR4,Mixed/Unknown,New,8.0,2666.0,Single,111.59,SODIMM,0
+DDR4,A-Tech,New,16.0,2925.0,Single,120.74,UDIMM,1
+DDR4,A-Tech,New,8.0,2925.0,Single,66.54,UDIMM,1
+DDR4,Samsung,Used,16.0,3200.0,Single,58.1,SODIMM,0
+DDR4,Kingston,Used,16.0,3200.0,Single,108.0,UDIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,85.99,Unknown,0
+DDR4,OWC,New,16.0,2666.0,Single,179.99,Unknown,0
+DDR4,Kingston,Used,4.0,2666.0,Single,10.99,SODIMM,0
+DDR4,Mixed/Unknown,New,16.0,2666.0,Dual Kit,162.0,UDIMM,1
+DDR4,Mixed/Unknown,New,8.0,3200.0,Single,131.0,SODIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,Mixed/Unknown,New,16.0,2400.0,Bulk,114.94,UDIMM,0
+DDR4,Mixed/Unknown,Used,4.0,2400.0,Bulk,62.96,SODIMM,0
+DDR4,Dell,Used,16.0,2933.0,Single,35.0,Unknown,0
+DDR4,SK hynix,Used,80.0,2400.0,Bulk,250.0,SODIMM,0
+DDR4,Crucial/Micron,Used,8.0,2666.0,Single,28.95,SODIMM,0
+DDR4,Samsung,Used,8.0,3200.0,Single,29.99,SODIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,70.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,54.99,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Bulk,152.95,SODIMM,0
+DDR4,Other,New,32.0,2666.0,Dual Kit,157.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,2133.0,Single,109.97,Unknown,0
+DDR4,Crucial/Micron,Excellent - Refurbished,8.0,2133.0,Bulk,99.0,RDIMM,1
+DDR5,Crucial/Micron,New,128.0,5600.0,Dual Kit,1249.99,SODIMM,0
+DDR5,G.Skill,Open box,96.0,6400.0,Dual Kit,849.0,UDIMM,0
+DDR4,A-Tech,New,16.0,2400.0,Single,129.99,Unknown,0
+DDR4,Crucial/Micron,New,8.0,2666.0,Dual Kit,26.0,SODIMM,0
+DDR4,Crucial/Micron,Open box,16.0,3200.0,Single,130.99,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2133.0,Single,54.95,SODIMM,0
+DDR4,Samsung,Used,16.0,2666.0,Single,53.0,SODIMM,0
+DDR4,SK hynix,Used,16.0,2400.0,Single,55.0,SODIMM,0
+DDR4,Other,New,16.0,3200.0,Single,157.99,Unknown,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Single,21.0,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,120.0,SODIMM,0
+DDR4,Other,Used,8.0,2133.0,Single,30.0,UDIMM,0
+DDR4,RigidRAM,New,8.0,3200.0,Bulk,96.95,UDIMM,0
+DDR4,SK hynix,Used,16.0,2400.0,Bulk,60.0,UDIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,SK hynix,Used,64.0,3200.0,Bulk,575.92,RDIMM,0
+DDR4,Dell,New,16.0,2933.0,Single,7.0,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,Mixed/Unknown,Used,16.0,3200.0,Single,214.32,UDIMM,0
+DDR4,Dell,Used,32.0,3200.0,Single,540.0,RDIMM,1
+DDR4,Samsung,Used,4.0,3200.0,Single,13.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,SODIMM,0
+DDR4,SK hynix,Open box,8.0,3200.0,Single,49.95,Unknown,0
+DDR4,Mixed/Unknown,New,16.0,3200.0,Dual Kit,257.99,UDIMM,0
+DDR4,OWC,New,16.0,2666.0,Dual Kit,138.58,SODIMM,1
+DDR4,Crucial/Micron,New,16.0,3600.0,Bulk,65.65,UDIMM,0
+DDR4,SK hynix,Open box,32.0,3200.0,Single,288.88,RDIMM,1
+DDR4,OWC,New,4.0,2666.0,Single,35.99,Unknown,0
+DDR4,Kingston,New,8.0,2400.0,Single,40.0,SODIMM,0
+DDR4,OWC,New,32.0,2666.0,Dual Kit,318.38,Unknown,0
+DDR4,Crucial/Micron,Used,4.0,2133.0,Single,19.99,UDIMM,0
+DDR5,Other,For parts or not working,32.0,4800.0,Single,95.99,SODIMM,1
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,58.99,UDIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Single,24.93,UDIMM,0
+DDR4,OWC,New,16.0,2666.0,Single,135.99,Unknown,0
+DDR4,Other,Used,4.0,2133.0,Single,16.0,SODIMM,0
+DDR4,SK hynix,Used,8.0,2666.0,Bulk,43.98,SODIMM,0
+DDR4,Other,Used,8.0,2400.0,Single,65.75,UDIMM,0
+DDR4,Samsung,New,8.0,2662.0,Single,69.99,SODIMM,0
+DDR4,Other,New,4.0,3200.0,Single,177.07,Unknown,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Single,45.49,SODIMM,0
+DDR4,Other,New,16.0,3200.0,Dual Kit,199.99,UDIMM,0
+DDR4,Corsair,Very Good - Refurbished,16.0,3200.0,Dual Kit,89.0,UDIMM,0
+DDR4,Other,Used,8.0,2666.0,Single,35.99,SODIMM,0
+DDR4,Dell,New,16.0,3200.0,Single,92.5,SODIMM,0
+DDR4,SK hynix,Used,4.0,2133.0,Single,11.99,SODIMM,0
+DDR4,Other,New,32.0,2400.0,Dual Kit,144.98,SODIMM,0
+DDR4,SK hynix,Used,8.0,2666.0,Single,25.0,UDIMM,0
+DDR4,SK hynix,Used,8.0,1600.0,Single,14.88,UDIMM,0
+DDR5,G.Skill,New,96.0,6400.0,Dual Kit,864.95,UDIMM,0
+DDR4,SK hynix,Open box,128.0,3200.0,Single,1029.0,RDIMM,1
+DDR4,Kingston,Used,8.0,3200.0,Single,40.0,SODIMM,0
+DDR4,Samsung,Used,8.0,2666.0,Single,30.0,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,2662.0,Single,50.0,Unknown,0
+DDR4,OWC,New,128.0,2666.0,Single,949.99,Unknown,0
+DDR5,Mixed/Unknown,New,16.0,4400.0,Single,379.0,RDIMM,1
+DDR4,A-Tech,New,16.0,3200.0,Single,149.99,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,4800.0,Bulk,169.97,UDIMM,0
+DDR4,Samsung,Open box,4.0,2400.0,Single,37.41,UDIMM,0
+DDR4,Kingston,Used,16.0,3200.0,Single,67.0,SODIMM,0
+DDR4,Mixed/Unknown,New,32.0,3200.0,Dual Kit,205.99,SODIMM,0
+DDR5,A-Tech,New,192.0,5600.0,Bulk,2319.96,UDIMM,1
+DDR4,SK hynix,Used,16.0,2666.0,Single,49.99,SODIMM,0
+DDR4,A-Tech,New,32.0,2133.0,Single,165.44,RDIMM,1
+DDR4,SK hynix,Used,8.0,3200.0,Single,32.0,SODIMM,0
+DDR4,A-Tech,New,16.0,2662.0,Single,231.99,RDIMM,1
+DDR5,Patriot,New,16.0,6000.0,Single,199.99,UDIMM,0
+DDR4,Mixed/Unknown,New,32.0,2666.0,Single,200.0,SODIMM,0
+DDR4,Kingston,Used,16.0,3200.0,Bulk,54.99,SODIMM,0
+DDR5,Patriot,New,64.0,6000.0,Dual Kit,720.99,UDIMM,0
+DDR4,Crucial/Micron,Used,4.0,2666.0,Single,14.0,UDIMM,0
+DDR4,Crucial/Micron,New,64.0,3200.0,Dual Kit,499.99,UDIMM,0
+DDR4,Mixed/Unknown,New,8.0,2133.0,Single,91.25,SODIMM,1
+DDR4,Mixed/Unknown,Used,16.0,2933.0,Bulk,500.0,SODIMM,0
+DDR4,Patriot,New,16.0,3200.0,Single,149.99,UDIMM,0
+DDR4,Mixed/Unknown,New,32.0,3200.0,Bulk,36.08,UDIMM,1
+DDR5,Samsung,Used,16.0,4800.0,Bulk,115.08,SODIMM,0
+DDR4,Kingston,Used,8.0,2400.0,Single,59.99,Unknown,0
+DDR4,A-Tech,New,4.0,3200.0,Single,53.78,Unknown,0
+DDR4,Crucial/Micron,New,16.0,2666.0,Single,129.99,SODIMM,0
+DDR4,OWC,New,128.0,2666.0,Bulk,1270.96,UDIMM,1
+DDR4,Mixed/Unknown,Open box,16.0,2666.0,Single,114.99,Unknown,0
+DDR4,SK hynix,Used,32.0,2666.0,Single,300.0,RDIMM,1
+DDR4,Other,Open box,16.0,2666.0,Single,95.0,SODIMM,0
+DDR4,Kingston,Used,8.0,3200.0,Single,39.98,UDIMM,0
+DDR4,ADATA,Used,4.0,2666.0,Single,12.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,2666.0,Single,109.99,UDIMM,1
+DDR4,Crucial/Micron,Used,16.0,3200.0,Single,117.0,UDIMM,1
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,39.99,SODIMM,0
+DDR4,Crucial/Micron,Used,8.0,2133.0,Single,25.0,SODIMM,0
+DDR4,SK hynix,Used,16.0,3200.0,Single,54.99,SODIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,25.0,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,39.99,SODIMM,0
+DDR5,Samsung,Used,8.0,5600.0,Single,75.0,SODIMM,0
+DDR4,Other,New,8.0,2666.0,Bulk,36.95,UDIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,29.99,SODIMM,0
+DDR4,Crucial/Micron,Used,8.0,3200.0,Single,29.99,SODIMM,0
+DDR4,Kingston,Used,16.0,2133.0,Bulk,49.0,Unknown,0
+DDR4,Corsair,New,32.0,3200.0,Single,440.0,UDIMM,0
+DDR5,Samsung,New,32.0,4800.0,Single,835.99,RDIMM,1
+DDR5,SK hynix,Used,8.0,5600.0,Single,99.97,UDIMM,0
+DDR4,Kingston,Open box,64.0,3200.0,Single,499.99,RDIMM,1
+DDR4,Samsung,Used,16.0,2400.0,Single,49.99,SODIMM,0
+DDR4,Crucial/Micron,Used,64.0,3200.0,Dual Kit,319.99,SODIMM,0
+DDR5,Crucial/Micron,New,128.0,5600.0,Dual Kit,1194.99,SODIMM,0
+DDR4,Other,Open box,8.0,3200.0,Single,50.0,Unknown,0
+DDR4,SK hynix,Used,16.0,2666.0,Single,55.0,SODIMM,0
+DDR4,Mixed/Unknown,Used,4.0,2666.0,Bulk,485.0,SODIMM,0
+DDR4,ADATA,Used,16.0,3200.0,Single,50.0,SODIMM,0
+DDR4,A-Tech,New,16.0,2400.0,Single,129.99,Unknown,0
+DDR4,Mixed/Unknown,New,16.0,2400.0,Single,81.0,SODIMM,0
+DDR4,Samsung,Open box,4.0,3200.0,Single,37.99,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,2400.0,Single,70.0,SODIMM,0
+DDR4,SK hynix,Used,16.0,2666.0,Single,140.0,UDIMM,1
+DDR4,ADATA,Open box,8.0,2400.0,Single,33.0,Unknown,0
+DDR4,SK hynix,Open box,16.0,2400.0,Single,119.99,RDIMM,1
+DDR4,Samsung,Used,16.0,2666.0,Bulk,1099.0,UDIMM,0
+DDR4,Samsung,Used,8.0,2666.0,Single,57.0,RDIMM,1
+DDR4,OWC,New,16.0,2666.0,Single,159.99,SODIMM,1
+DDR4,Samsung,Used,8.0,3200.0,Single,29.99,SODIMM,0
+DDR4,SK hynix,Used,32.0,2662.0,Single,199.0,RDIMM,1
+DDR4,Samsung,Used,8.0,3200.0,Single,32.0,SODIMM,0
+DDR5,Corsair,Used,32.0,6400.0,Dual Kit,299.99,UDIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Single,135.0,UDIMM,0
+DDR4,Other,New,4.0,3200.0,Single,44.99,SODIMM,0
+DDR4,Mixed/Unknown,New,16.0,3200.0,Single,81.0,SODIMM,0
+DDR5,Crucial/Micron,Used,16.0,4800.0,Single,100.0,UDIMM,0
+DDR5,Patriot,New,96.0,6000.0,Dual Kit,800.0,UDIMM,0
+DDR4,SK hynix,Used,4.0,2133.0,Single,15.0,UDIMM,0
+DDR4,SK hynix,Used,8.0,2133.0,Dual Kit,32.0,SODIMM,0
+DDR4,Samsung,Used,64.0,2400.0,Single,259.99,RDIMM,1
+DDR4,Samsung,Used,32.0,2133.0,Dual Kit,150.0,SODIMM,0
+DDR4,Samsung,Used,16.0,3200.0,Single,169.0,RDIMM,0
+DDR4,OWC,New,4.0,2666.0,Single,35.99,Unknown,0
+DDR4,Other,Used,16.0,2666.0,Single,129.99,SODIMM,0
+DDR4,Samsung,Open box,8.0,3200.0,Single,90.0,SODIMM,0
+DDR4,Mixed/Unknown,New,16.0,3200.0,Bulk,81.0,SODIMM,0
+DDR4,Samsung,Used,16.0,3200.0,Bulk,100.0,SODIMM,0
+DDR4,Crucial/Micron,Open box,8.0,2133.0,Single,30.0,SODIMM,1
+DDR4,Other,New,32.0,2400.0,Single,361.62,RDIMM,0
+DDR5,Kingston,Used,16.0,6000.0,Single,209.7,UDIMM,0
+DDR4,Dell,Open box,16.0,3200.0,Single,237.59,RDIMM,1
+DDR4,Mixed/Unknown,Open box,4.0,2125.0,Single,28.99,SODIMM,0
+DDR4,A-Tech,New,8.0,2133.0,Single,66.99,Unknown,0
+DDR4,A-Tech,New,8.0,3200.0,Single,144.99,RDIMM,1
+DDR4,Mixed/Unknown,New,16.0,2133.0,Single,73.0,UDIMM,1
+DDR4,A-Tech,New,32.0,3200.0,Single,372.59,RDIMM,1
+DDR4,SK hynix,Used,8.0,2133.0,Single,26.95,SODIMM,0
+DDR4,Other,Used,8.0,2666.0,Single,25.0,Unknown,0
+DDR4,Crucial/Micron,New,16.0,3200.0,Dual Kit,342.17,Unknown,0
+DDR5,Crucial/Micron,Open box,16.0,5600.0,Single,244.49,UDIMM,0
+DDR4,Other,New,4.0,3200.0,Single,14.99,SODIMM,0
+DDR4,Crucial/Micron,New,8.0,2666.0,Single,189.11,Unknown,0
+DDR4,ADATA,New,16.0,3200.0,Dual Kit,89.99,SODIMM,0
+DDR4,Samsung,Open box,4.0,3200.0,Single,16.99,SODIMM,0
+DDR4,Mixed/Unknown,New,1024.0,2666.0,Bulk,10400.0,RDIMM,1
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,39.99,SODIMM,0
+DDR5,Kingston,New,32.0,5600.0,Single,480.53,Unknown,0
+DDR5,Other,Open box,128.0,4800.0,Bulk,877.0,UDIMM,0
+DDR4,Other,New,8.0,2666.0,Single,141.15,UDIMM,0
+DDR5,Crucial/Micron,Used,8.0,5600.0,Single,128.0,SODIMM,0
+DDR4,Other,New,16.0,2400.0,Single,268.2,SODIMM,1
+DDR4,Other,Used,8.0,2666.0,Single,30.0,SODIMM,0
+DDR4,Dell,Open box,32.0,2666.0,Single,241.23,RDIMM,1
+DDR4,Crucial/Micron,Open box,8.0,2400.0,Dual Kit,68.0,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,39.99,SODIMM,0
+DDR4,Samsung,New,16.0,3200.0,Single,524.84,RDIMM,0
+DDR5,Samsung,New,256.0,5600.0,Bulk,6349.0,RDIMM,1
+DDR4,Mixed/Unknown,Used,8.0,2933.0,Bulk,379.99,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,58.99,SODIMM,0
+DDR4,Other,New,32.0,3200.0,Single,200.1,UDIMM,0
+DDR4,Patriot,New,32.0,3200.0,Single,304.99,SODIMM,0
+DDR4,A-Tech,New,16.0,3200.0,Dual Kit,169.98,Unknown,0
+DDR4,Mixed/Unknown,New,32.0,2666.0,Dual Kit,182.87,SODIMM,0
+DDR5,Kingston,Open box,64.0,5800.0,Dual Kit,669.99,UDIMM,0
+DDR4,A-Tech,Used,16.0,2133.0,Single,82.49,SODIMM,0
+DDR4,A-Tech,New,4.0,3200.0,Single,59.78,Unknown,0
+DDR4,Other,New,4.0,2666.0,Single,18.99,UDIMM,0
+DDR4,Other,New,16.0,2400.0,Single,260.76,UDIMM,0
+DDR4,Other,New,16.0,2666.0,Dual Kit,93.0,Unknown,0
+DDR4,A-Tech,New,32.0,2400.0,Single,197.37,RDIMM,1
+DDR4,Samsung,New,8.0,2133.0,Single,90.43,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,Other,Used,16.0,2666.0,Single,25.24,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,Other,Used,16.0,2666.0,Single,69.0,SODIMM,0
+DDR4,Other,Open box,128.0,2666.0,Single,800.0,RDIMM,1
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,280.0,Unknown,0
+DDR4,A-Tech,New,32.0,2666.0,Dual Kit,231.98,Unknown,0
+DDR4,A-Tech,New,4.0,3200.0,Single,59.78,Unknown,0
+DDR4,SK hynix,Used,64.0,2400.0,Single,319.96,RDIMM,1
+DDR4,A-Tech,New,16.0,2666.0,Single,125.99,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,2666.0,Single,114.98,SODIMM,0
+DDR4,A-Tech,New,32.0,2666.0,Dual Kit,251.98,Unknown,0
+DDR4,Dell,New,32.0,2933.0,Single,498.79,Unknown,0
+DDR4,Mixed/Unknown,New,8.0,2133.0,Single,38.53,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,59.99,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,A-Tech,New,8.0,2400.0,Single,69.99,Unknown,0
+DDR4,Samsung,Used,64.0,2933.0,Single,450.0,Unknown,0
+DDR4,Mixed/Unknown,New,16.0,2666.0,Single,170.0,UDIMM,1
+DDR4,SK hynix,Open box,8.0,3200.0,Single,77.99,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,Kingston,Open box,8.0,2666.0,Single,39.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,Kingston,Used,16.0,3200.0,Dual Kit,79.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,39.99,SODIMM,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Bulk,375.0,UDIMM,0
+DDR4,Crucial/Micron,Used,16.0,2666.0,Single,65.0,SODIMM,0
+DDR4,SK hynix,Used,4.0,2666.0,Single,21.0,SODIMM,0
+DDR4,Samsung,Used,8.0,3200.0,Single,42.49,SODIMM,0
+DDR4,Samsung,Used,4.0,2666.0,Single,12.95,SODIMM,0
+DDR4,SK hynix,Used,8.0,2662.0,Bulk,467.99,UDIMM,0
+DDR4,Samsung,Used,8.0,3200.0,Single,29.9,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,SK hynix,Open box,16.0,3200.0,Single,85.99,SODIMM,0
+DDR4,Crucial/Micron,Used,64.0,2933.0,Bulk,299.99,RDIMM,1
+DDR4,Crucial/Micron,Used,32.0,2933.0,Single,320.0,RDIMM,1
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,Unknown,0
+DDR4,Mixed/Unknown,New,16.0,2666.0,Single,81.0,SODIMM,0
+DDR4,Crucial/Micron,Used,8.0,2133.0,Single,28.9,UDIMM,0
+DDR4,Crucial/Micron,Used,16.0,2666.0,Single,56.99,SODIMM,0
+DDR4,Dell,New,8.0,2933.0,Single,59.99,Unknown,0
+DDR5,A-Tech,New,32.0,4800.0,Single,779.99,RDIMM,1
+DDR5,Team Group,Used,16.0,4800.0,Single,135.0,UDIMM,0
+DDR4,Corsair,New,32.0,3200.0,Dual Kit,209.9,UDIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,Kingston,Used,8.0,2662.0,Single,42.3,UDIMM,0
+DDR4,Mixed/Unknown,New,32.0,2666.0,Dual Kit,174.0,UDIMM,0
+DDR4,Mixed/Unknown,New,128.0,2133.0,Bulk,600.08,RDIMM,1
+DDR4,A-Tech,New,32.0,2666.0,Single,219.3,RDIMM,1
+DDR4,A-Tech,New,4.0,3200.0,Single,53.78,Unknown,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,A-Tech,New,16.0,2133.0,Single,103.78,RDIMM,1
+DDR5,Samsung,New,8.0,5600.0,Single,70.99,SODIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR5,Crucial/Micron,New,128.0,5600.0,Bulk,209.99,SODIMM,0
+DDR4,A-Tech,New,16.0,2400.0,Single,129.99,Unknown,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,Other,New,16.0,2666.0,Bulk,175.0,RDIMM,1
+DDR4,Crucial/Micron,Used,4.0,2133.0,Single,15.99,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,4.0,2666.0,Single,29.99,Unknown,0
+DDR5,Samsung,For parts or not working,16.0,4800.0,Single,190.0,RDIMM,1
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,A-Tech,New,8.0,2400.0,Single,69.99,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Bulk,44.95,UDIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,Crucial/Micron,New,4.0,2400.0,Single,37.25,UDIMM,0
+DDR4,Samsung,Used,8.0,3200.0,Single,69.3,UDIMM,1
+DDR4,OWC,New,4.0,2666.0,Single,35.99,Unknown,0
+DDR5,G.Skill,New,16.0,6000.0,Single,158.95,UDIMM,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,RigidRAM,New,16.0,3200.0,Single,258.95,UDIMM,1
+DDR4,Mixed/Unknown,New,16.0,2133.0,Bulk,81.0,SODIMM,0
+DDR4,Mixed/Unknown,New,4.0,2133.0,Single,55.0,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,OWC,New,4.0,2666.0,Single,35.99,Unknown,0
+DDR4,Other,New,16.0,2400.0,Single,99.0,Unknown,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,A-Tech,New,4.0,3200.0,Single,59.78,Unknown,0
+DDR4,A-Tech,New,4.0,3200.0,Single,53.78,Unknown,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR5,SK hynix,New,16.0,5600.0,Single,158.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,A-Tech,New,4.0,3200.0,Single,53.78,Unknown,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR5,A-Tech,New,32.0,4800.0,Bulk,940.49,Unknown,0
+DDR4,Other,New,32.0,3200.0,Single,560.32,SODIMM,0
+DDR4,Arch Memory,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,Samsung,Used,32.0,3200.0,Bulk,370.0,RDIMM,1
+DDR4,A-Tech,New,4.0,3200.0,Single,59.78,Unknown,0
+DDR4,Mixed/Unknown,New,8.0,2400.0,Single,123.99,SODIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Single,429.99,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Single,35.0,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,Corsair,Used,32.0,3200.0,Dual Kit,105.0,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Bulk,44.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2666.0,Single,44.95,SODIMM,0
+DDR4,SK hynix,Open box,8.0,2666.0,Single,39.99,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.6,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,8.0,2400.0,Bulk,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Bulk,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,Crucial/Micron,Used,32.0,2666.0,Dual Kit,139.99,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Bulk,96.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2400.0,Bulk,44.95,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,214.95,UDIMM,0
+DDR4,Mixed/Unknown,New,64.0,2933.0,Single,532.0,RDIMM,1
+DDR4,Crucial/Micron,Open box,16.0,2400.0,Single,89.0,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,Mixed/Unknown,New,8.0,3200.0,Single,133.97,SODIMM,0
+DDR4,OWC,New,16.0,2666.0,Single,135.99,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,OWC,New,64.0,2666.0,Single,539.99,RDIMM,0
+DDR4,OWC,New,16.0,2666.0,Single,179.99,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,3600.0,Single,159.99,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,27.99,SODIMM,0
+DDR4,Other,New,4.0,3200.0,Single,44.99,SODIMM,0
+DDR4,RigidRAM,New,32.0,2400.0,Single,295.95,UDIMM,0
+DDR4,Arch Memory,New,16.0,3200.0,Single,152.95,UDIMM,0
+DDR4,Kingston,New,32.0,3200.0,Single,533.75,RDIMM,1
+DDR5,Corsair,Open box,32.0,6400.0,Dual Kit,469.99,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,UDIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Bulk,49.99,UDIMM,0
+DDR4,BytecRAM,New,8.0,2666.0,Bulk,96.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,3200.0,Single,44.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2400.0,Single,96.95,Unknown,0
+DDR4,Samsung,Open box,16.0,2400.0,Single,197.99,RDIMM,1
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,Crucial/Micron,Open box,16.0,2666.0,Single,115.99,SODIMM,0
+DDR4,Samsung,Used,8.0,2666.0,Single,35.0,SODIMM,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,Samsung,Used,48.0,2666.0,Bulk,195.0,SODIMM,0
+DDR4,Other,Used,8.0,2666.0,Single,30.0,Unknown,0
+DDR4,Kingston,Used,128.0,2666.0,Bulk,589.0,Unknown,1
+DDR4,Dell,Used,16.0,2400.0,Single,50.0,RDIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Bulk,249.0,SODIMM,0
+DDR4,Dell,New,32.0,3200.0,Bulk,371.0,UDIMM,0
+DDR4,Kingston,Used,8.0,2666.0,Bulk,42.97,Unknown,0
+DDR4,Kingston,New,8.0,2666.0,Single,15.25,Unknown,0
+DDR4,BytecRAM,New,4.0,2400.0,Single,44.95,UDIMM,0
+DDR4,SK hynix,Used,8.0,3200.0,Single,41.75,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,59.99,UDIMM,0
+DDR4,Samsung,Used,8.0,2666.0,Single,32.19,SODIMM,0
+DDR4,Other,New,16.0,2666.0,Single,288.05,Unknown,0
+DDR4,Samsung,Used,8.0,3200.0,Single,29.9,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
+DDR4,Other,New,8.0,2133.0,Single,56.66,SODIMM,0
+DDR4,Samsung,Used,8.0,3200.0,Single,29.99,SODIMM,0
+DDR5,Kingston,New,8.0,5600.0,Single,89.99,UDIMM,0
+DDR4,RigidRAM,New,16.0,2133.0,Bulk,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,16.0,3200.0,Single,149.99,Unknown,0
+DDR4,BytecRAM,New,16.0,3200.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,3200.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,Crucial/Micron,Open box,8.0,2666.0,Single,34.0,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2400.0,Bulk,129.95,UDIMM,1
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Bulk,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,115.1,SODIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Single,399.99,RDIMM,1
+DDR4,A-Tech,New,4.0,2666.0,Single,43.45,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,A-Tech,New,4.0,3200.0,Single,59.78,Unknown,0
+DDR4,BytecRAM,New,4.0,2400.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.6,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2400.0,Single,69.99,Unknown,0
+DDR5,Other,New,32.0,5600.0,Single,793.24,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Other,New,16.0,3200.0,Bulk,239.49,RDIMM,1
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,77.99,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2133.0,Single,66.99,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR4,A-Tech,New,16.0,2666.0,Single,125.99,Unknown,0
+DDR4,SK hynix,New,8.0,3200.0,Single,71.22,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Bulk,152.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,OWC,New,16.0,2666.0,Single,135.99,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Bulk,152.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,OWC,New,16.0,2666.0,Single,159.99,Unknown,0
+DDR4,BytecRAM,New,8.0,3200.0,Bulk,96.95,UDIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,RigidRAM,New,32.0,2400.0,Single,295.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,RigidRAM,New,32.0,2400.0,Single,295.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,BytecRAM,New,8.0,2400.0,Bulk,96.95,UDIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR5,Corsair,New,32.0,6400.0,Dual Kit,476.99,UDIMM,0
+DDR4,Crucial/Micron,Used,16.0,3200.0,Single,129.99,UDIMM,0
+DDR5,SK hynix,New,256.0,6400.0,Bulk,6399.0,RDIMM,1
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR5,Samsung,New,16.0,5600.0,Single,169.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2666.0,Bulk,152.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Samsung,New,16.0,2666.0,Single,294.01,RDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2400.0,Bulk,96.95,UDIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,Mixed/Unknown,New,16.0,2133.0,Single,150.0,UDIMM,1
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,Arch Memory,New,8.0,2400.0,Bulk,129.95,UDIMM,1
+DDR4,BytecRAM,New,4.0,2133.0,Bulk,44.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Bulk,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,3000.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2666.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,A-Tech,New,8.0,2133.0,Single,63.99,UDIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Single,39.99,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,4.0,2133.0,Single,49.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2400.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Single,77.99,SODIMM,0
+DDR5,Dell,New,16.0,4800.0,Single,519.95,UDIMM,1
+DDR4,A-Tech,New,8.0,2133.0,Single,63.99,UDIMM,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,2133.0,Single,54.95,Unknown,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,A-Tech,New,4.0,2133.0,Single,39.25,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Arch Memory,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2125.0,Single,54.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,A-Tech,New,32.0,3200.0,Dual Kit,475.18,RDIMM,1
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,58.99,SODIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,527.46,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,2400.0,Bulk,54.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,59.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Mixed/Unknown,New,32.0,2666.0,Dual Kit,174.0,UDIMM,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,A-Tech,New,8.0,2133.0,Single,149.71,SODIMM,1
+DDR4,Arch Memory,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,Arch Memory,New,8.0,2400.0,Bulk,96.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,UDIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,54.99,RDIMM,1
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Arch Memory,New,8.0,2666.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,128.0,2400.0,Bulk,951.93,RDIMM,1
+DDR4,Other,New,4.0,2400.0,Single,24.99,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,Arch Memory,New,8.0,2666.0,Single,96.95,UDIMM,0
+DDR4,Arch Memory,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,Arch Memory,New,8.0,2666.0,Single,96.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,59.99,UDIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,A-Tech,New,32.0,2666.0,Dual Kit,251.98,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Arch Memory,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,Arch Memory,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR3,Other,New,4.0,1600.0,Single,15.0,UDIMM,0
+DDR5,Mixed/Unknown,New,16.0,4800.0,Single,379.0,UDIMM,1
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,59.99,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,Arch Memory,New,8.0,2666.0,Single,96.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,104.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,Arch Memory,New,8.0,2666.0,Single,96.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,54.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,A-Tech,New,4.0,3200.0,Single,59.78,Unknown,0
+DDR4,Arch Memory,New,8.0,2666.0,Single,96.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,Mixed/Unknown,New,32.0,2666.0,Dual Kit,161.0,SODIMM,0
+DDR5,ADATA,New,16.0,4800.0,Single,276.44,Unknown,1
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,Crucial/Micron,New,4.0,2666.0,Single,37.9,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2133.0,Single,54.95,Unknown,0
+DDR4,Arch Memory,New,8.0,2400.0,Single,129.95,Unknown,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,16.0,2400.0,Single,109.99,Unknown,0
+DDR4,A-Tech,New,16.0,3200.0,Single,149.99,Unknown,0
+DDR4,A-Tech,New,64.0,2925.0,Single,835.99,RDIMM,1
+DDR4,A-Tech,New,16.0,3200.0,Dual Kit,169.98,Unknown,0
+DDR5,Mixed/Unknown,New,48.0,5600.0,Single,700.0,UDIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,16.0,2662.0,Single,125.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.58,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,A-Tech,New,16.0,3200.0,Dual Kit,169.98,Unknown,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,RigidRAM,New,8.0,2666.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,Arch Memory,New,16.0,3200.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,3200.0,Single,152.95,SODIMM,0
+DDR4,RigidRAM,New,16.0,3200.0,Single,152.95,UDIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,64.0,2666.0,Single,400.84,RDIMM,1
+DDR4,A-Tech,New,8.0,2666.0,Dual Kit,108.7,Unknown,0
+DDR4,A-Tech,New,16.0,3200.0,Single,267.29,RDIMM,1
+DDR4,Mixed/Unknown,Open box,16.0,2400.0,Single,109.99,Unknown,0
+DDR4,A-Tech,New,64.0,2666.0,Single,400.84,RDIMM,1
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,Mixed/Unknown,Used,4.0,2400.0,Bulk,85.0,Unknown,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,Other,New,8.0,3200.0,Bulk,375.54,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,RigidRAM,New,8.0,2666.0,Single,96.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,59.99,Unknown,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.58,Unknown,0
+DDR4,RigidRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,4.0,2133.0,Single,57.06,Unknown,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,Arch Memory,New,8.0,2666.0,Single,96.95,UDIMM,0
+DDR4,Kingston,New,8.0,2666.0,Single,30.0,RDIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,Samsung,Used,16.0,2666.0,Single,79.99,RDIMM,1
+DDR4,Kingston,Used,16.0,2133.0,Single,85.0,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,85.99,Unknown,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,A-Tech,New,8.0,2400.0,Single,59.51,RDIMM,1
+DDR4,Mixed/Unknown,New,8.0,2666.0,Single,98.99,SODIMM,0
+DDR4,Mixed/Unknown,Used,4.0,2133.0,Bulk,134.91,UDIMM,0
+DDR5,SK hynix,Open box,16.0,4800.0,Single,159.0,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,54.99,UDIMM,0
+DDR4,A-Tech,New,8.0,2133.0,Single,66.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,4.0,2400.0,Single,29.99,Unknown,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,Kingston,Open box,8.0,3200.0,Single,50.0,SODIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,25.29,RDIMM,1
+DDR4,A-Tech,New,8.0,2133.0,Single,63.99,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Patriot,New,32.0,3200.0,Bulk,74.99,SODIMM,0
+DDR4,Samsung,Used,8.0,2666.0,Single,34.99,SODIMM,0
+DDR4,Samsung,Open box,16.0,2666.0,Single,92.5,RDIMM,1
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,G.Skill,New,32.0,3600.0,Dual Kit,224.99,UDIMM,0
+DDR4,Dell,Used,8.0,2400.0,Single,44.99,SODIMM,0
+DDR4,A-Tech,New,8.0,2400.0,Single,69.99,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
+DDR4,SK hynix,Open box,4.0,2666.0,Single,40.0,SODIMM,0
+DDR4,Samsung,Used,4.0,3200.0,Single,12.99,SODIMM,0
+DDR4,Kingston,New,32.0,3200.0,Dual Kit,308.99,SODIMM,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Single,28.0,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Samsung,Used,16.0,2662.0,Single,54.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,58.99,Unknown,0
+DDR4,Other,New,16.0,2666.0,Single,79.99,SODIMM,0
+DDR4,SK hynix,Used,8.0,2133.0,Single,40.0,RDIMM,1
+DDR4,Mixed/Unknown,Used,32.0,2666.0,Single,132.79,RDIMM,1
+DDR5,Samsung,Used,8.0,5600.0,Single,89.99,SODIMM,0
+DDR4,A-Tech,New,4.0,2133.0,Bulk,54.35,UDIMM,0
+DDR4,Mixed/Unknown,New,16.0,2133.0,Single,73.0,UDIMM,1
+DDR4,Crucial/Micron,Used,8.0,3200.0,Single,164.99,UDIMM,0
+DDR4,BytecRAM,New,16.0,2666.0,Single,214.95,UDIMM,1
+DDR4,Other,Used,16.0,2933.0,Single,84.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,35.13,SODIMM,0
+DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
+DDR4,Arch Memory,New,16.0,2400.0,Bulk,152.95,UDIMM,0
+DDR4,SK hynix,Used,16.0,2133.0,Single,210.0,Unknown,0
+DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,Unknown,0
+DDR4,BytecRAM,New,16.0,3200.0,Single,152.95,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,Unknown,0
+DDR4,RigidRAM,New,16.0,2666.0,Single,258.95,RDIMM,1
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,Unknown,0
+DDR4,Arch Memory,New,16.0,3200.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2666.0,Single,258.95,RDIMM,1
+DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
+DDR4,Arch Memory,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,RigidRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,Arch Memory,New,16.0,3200.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,32.0,2133.0,Single,295.95,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,258.95,RDIMM,1
+DDR4,BytecRAM,New,16.0,2666.0,Single,152.95,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,Arch Memory,New,16.0,3200.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,Arch Memory,New,16.0,3200.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,Unknown,0
+DDR4,BytecRAM,New,32.0,3200.0,Single,295.95,UDIMM,0
+DDR4,Arch Memory,New,8.0,2400.0,Single,129.95,Unknown,0
+DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,129.95,RDIMM,1
+DDR4,Crucial/Micron,Used,8.0,3200.0,Single,35.0,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,Unknown,0
+DDR4,BytecRAM,New,16.0,2400.0,Single,152.95,Unknown,0
+DDR4,OWC,New,32.0,2666.0,Single,329.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,Unknown,0
+DDR4,RigidRAM,New,16.0,3200.0,Single,152.95,UDIMM,0
+DDR4,OWC,New,16.0,2666.0,Single,169.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2666.0,Bulk,96.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2400.0,Single,69.99,Unknown,0
+DDR4,Arch Memory,New,8.0,2125.0,Single,96.95,UDIMM,0
+DDR4,Samsung,Used,4.0,3200.0,Single,11.0,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2400.0,Single,69.99,Unknown,0
+DDR4,RigidRAM,New,8.0,3200.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,Arch Memory,New,8.0,2400.0,Single,129.95,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,A-Tech,New,8.0,2400.0,Single,69.99,Unknown,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Samsung,Open box,8.0,2666.0,Single,39.99,SODIMM,0
+DDR4,RigidRAM,New,8.0,3200.0,Single,96.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2400.0,Single,69.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,Arch Memory,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,Arch Memory,New,8.0,2400.0,Bulk,129.95,UDIMM,1
+DDR4,Crucial/Micron,New,4.0,3200.0,Single,44.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,Crucial/Micron,New,16.0,3200.0,Single,250.92,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,16.0,2133.0,Single,130.99,Unknown,0
+DDR4,Mixed/Unknown,New,4.0,2400.0,Single,57.0,UDIMM,0
+DDR4,SK hynix,Open box,8.0,2666.0,Single,39.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.58,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,224.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2133.0,Bulk,96.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,8.0,2933.0,Bulk,96.95,UDIMM,0
+DDR4,A-Tech,New,32.0,2400.0,Dual Kit,259.98,Unknown,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,RigidRAM,New,4.0,2133.0,Single,49.95,UDIMM,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,RigidRAM,New,16.0,3200.0,Single,152.95,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.6,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,2400.0,Single,109.99,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Bulk,96.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,2666.0,Single,114.98,Unknown,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,Mixed/Unknown,Open box,16.0,2666.0,Single,114.98,Unknown,0
+DDR4,A-Tech,New,16.0,2400.0,Single,129.99,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,Mixed/Unknown,Open box,16.0,2133.0,Single,109.99,Unknown,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,Arch Memory,New,8.0,2400.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2133.0,Single,129.95,UDIMM,0
+DDR4,RigidRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.6,Unknown,0
+DDR4,Arch Memory,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,Other,New,16.0,2666.0,Bulk,729.99,SODIMM,0
+DDR4,Samsung,Open box,8.0,2666.0,Single,49.99,SODIMM,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.6,Unknown,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,Arch Memory,New,8.0,2666.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2666.0,Single,96.95,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2400.0,Single,96.95,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,SODIMM,0
+DDR4,Crucial/Micron,Open box,8.0,2133.0,Single,53.0,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,Arch Memory,New,32.0,3200.0,Single,295.95,SODIMM,0
+DDR4,A-Tech,New,16.0,2400.0,Single,119.99,RDIMM,1
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,4.0,3200.0,Single,59.78,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,Samsung,Used,16.0,3200.0,Single,99.9,UDIMM,1
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,59.99,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2133.0,Single,57.06,RDIMM,1
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,3200.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,8.0,2133.0,Single,61.99,SODIMM,0
+DDR4,A-Tech,New,8.0,2400.0,Single,69.99,Unknown,0
+DDR4,RigidRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2133.0,Single,66.99,Unknown,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,A-Tech,New,4.0,3200.0,Single,59.78,Unknown,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,Arch Memory,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR4,A-Tech,New,4.0,2133.0,Single,57.06,Unknown,0
+DDR4,A-Tech,New,4.0,3200.0,Single,59.78,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2666.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2400.0,Single,69.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,4.0,3200.0,Single,59.78,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,SK hynix,Used,8.0,3200.0,Single,38.68,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2133.0,Single,66.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,Arch Memory,New,8.0,2666.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2666.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2400.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,3000.0,Single,152.95,SODIMM,0
+DDR4,A-Tech,New,384.0,2133.0,Dual Kit,1833.33,RDIMM,1
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,3000.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,OWC,New,16.0,2666.0,Single,135.99,Unknown,0
+DDR4,Crucial/Micron,Used,8.0,2400.0,Single,39.99,UDIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2125.0,Bulk,49.49,RDIMM,1
+DDR4,A-Tech,New,8.0,2662.0,Single,72.99,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,SODIMM,0
+DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.58,Unknown,0
+DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.58,Unknown,0
+DDR4,Mixed/Unknown,Open box,16.0,2666.0,Single,114.98,SODIMM,0
+DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,RigidRAM,New,8.0,2666.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,16.0,2666.0,Single,125.99,Unknown,0
+DDR4,Arch Memory,New,8.0,3200.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,8.0,2662.0,Single,72.99,Unknown,0
+DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.6,Unknown,0
+DDR4,A-Tech,New,16.0,2400.0,Single,129.99,Unknown,0
+DDR4,RigidRAM,New,8.0,2666.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,16.0,3200.0,Single,149.99,Unknown,0
+DDR4,A-Tech,New,4.0,3200.0,Single,53.78,Unknown,0
+DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,4.0,2400.0,Single,115.29,SODIMM,0
+DDR4,Arch Memory,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2662.0,Single,72.99,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,324.95,UDIMM,0
+DDR4,A-Tech,New,8.0,2133.0,Single,66.99,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,249.99,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Single,200.0,SODIMM,0
+DDR5,Team Group,Open box,16.0,6000.0,Single,249.99,UDIMM,0
+DDR5,Kingston,Open box,16.0,6000.0,Dual Kit,189.99,UDIMM,0
+DDR5,Corsair,Used,32.0,5600.0,Dual Kit,269.99,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,274.72,UDIMM,0
+DDR5,G.Skill,Open box,32.0,6000.0,Dual Kit,369.0,UDIMM,0
+DDR5,Team Group,Used,16.0,6000.0,Single,161.95,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Dual Kit,236.99,UDIMM,0
+DDR5,Patriot,New,16.0,6000.0,Single,239.99,UDIMM,0
+DDR5,Crucial/Micron,Open box,32.0,5200.0,Single,289.0,UDIMM,0
+DDR5,Corsair,Open box,16.0,5200.0,Dual Kit,188.88,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Single,383.96,UDIMM,0
+DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,299.0,UDIMM,0
+DDR5,Team Group,Used,8.0,5200.0,Single,85.0,UDIMM,0
+DDR5,Patriot,Open box,32.0,6400.0,Dual Kit,285.0,UDIMM,0
+DDR5,Patriot,Used,16.0,3200.0,Single,125.0,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,6400.0,Dual Kit,309.99,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,6000.0,Dual Kit,343.99,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,225.0,UDIMM,0
+DDR5,Kingston,Used,16.0,5600.0,Dual Kit,150.0,UDIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,239.85,SODIMM,0
+DDR5,Team Group,New,16.0,6000.0,Dual Kit,224.99,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,6400.0,Dual Kit,338.95,UDIMM,0
+DDR5,Team Group,Used,16.0,6400.0,Single,160.0,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,6000.0,Dual Kit,279.99,UDIMM,0
+DDR5,Team Group,Open box,16.0,6000.0,Single,189.0,UDIMM,0
+DDR5,Team Group,Used,32.0,7600.0,Dual Kit,339.95,UDIMM,0
+DDR5,Team Group,Used,32.0,6000.0,Dual Kit,245.0,UDIMM,0
+DDR5,Kingston,Used,32.0,6000.0,Dual Kit,339.99,UDIMM,0
+DDR5,Corsair,Open box,64.0,6000.0,Single,499.97,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,320.0,UDIMM,0
+DDR5,Mixed/Unknown,New,32.0,5600.0,Single,149.99,Unknown,0
+DDR5,ADATA,Open box,16.0,5600.0,Single,166.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,310.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Single,305.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,389.99,UDIMM,0
+DDR5,Corsair,Used,32.0,5200.0,Dual Kit,250.0,UDIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Single,675.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,371.99,UDIMM,0
+DDR5,Patriot,Used,16.0,6000.0,Single,250.0,Unknown,0
+DDR5,Corsair,Used,16.0,5600.0,Single,194.99,UDIMM,0
+DDR5,G.Skill,Used,32.0,6400.0,Single,279.99,UDIMM,0
+DDR5,Corsair,Open box,32.0,6400.0,Dual Kit,319.0,UDIMM,0
+DDR5,Other,Open box,32.0,4800.0,Single,289.0,UDIMM,0
+DDR5,Team Group,Used,16.0,6000.0,Single,164.99,UDIMM,0
+DDR5,Team Group,New,16.0,6000.0,Dual Kit,200.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,160.0,UDIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Dual Kit,154.99,UDIMM,1
+DDR5,Crucial/Micron,New,16.0,4800.0,Dual Kit,173.99,Unknown,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,129.99,Unknown,0
+DDR5,Team Group,New,16.0,6000.0,Dual Kit,208.99,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Dual Kit,239.99,Unknown,0
+DDR5,Corsair,Used,8.0,5200.0,Single,109.99,UDIMM,0
+DDR5,Kingston,New,32.0,5200.0,Single,246.05,UDIMM,0
+DDR5,G.Skill,Open box,16.0,6000.0,Single,450.0,UDIMM,0
+DDR5,Crucial/Micron,Open box,32.0,6400.0,Dual Kit,319.99,UDIMM,0
+DDR5,Corsair,New,96.0,6000.0,Dual Kit,999.99,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,199.99,UDIMM,0
+DDR5,ADATA,Used,16.0,5600.0,Single,132.0,UDIMM,0
+DDR5,Corsair,Used,32.0,5200.0,Dual Kit,274.99,UDIMM,0
+DDR5,Corsair,Used,32.0,6400.0,Dual Kit,300.0,UDIMM,0
+DDR5,Team Group,New,16.0,6000.0,Single,210.0,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,280.0,Unknown,0
+DDR5,G.Skill,Open box,32.0,6000.0,Dual Kit,299.0,UDIMM,0
+DDR5,Corsair,New,16.0,5200.0,Dual Kit,239.99,UDIMM,0
+DDR5,G.Skill,New,8.0,6000.0,Single,232.3,UDIMM,0
+DDR5,G.Skill,Open box,32.0,6000.0,Dual Kit,290.0,UDIMM,0
+DDR5,Kingston,Used,32.0,4800.0,Single,299.0,Unknown,0
+DDR5,G.Skill,New,16.0,6000.0,Single,255.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,149.99,UDIMM,0
+DDR5,G.Skill,Used,64.0,6000.0,Dual Kit,480.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Single,289.99,UDIMM,0
+DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,299.99,UDIMM,0
+DDR5,G.Skill,New,64.0,6400.0,Dual Kit,559.99,UDIMM,0
+DDR5,ADATA,Used,32.0,4800.0,Dual Kit,264.99,UDIMM,0
+DDR5,Corsair,New,16.0,5200.0,Dual Kit,250.0,UDIMM,0
+DDR5,Mixed/Unknown,New,32.0,5600.0,Single,237.97,UDIMM,0
+DDR5,Corsair,New,16.0,6000.0,Dual Kit,244.99,UDIMM,0
+DDR5,Mixed/Unknown,Open box,32.0,6400.0,Dual Kit,375.0,UDIMM,0
+DDR5,Team Group,New,32.0,8000.0,Dual Kit,420.0,UDIMM,0
+DDR5,G.Skill,Used,16.0,6000.0,Single,169.99,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,6400.0,Dual Kit,343.99,UDIMM,0
+DDR5,Kingston,Used,32.0,5200.0,Single,225.0,UDIMM,0
+DDR5,Team Group,Used,32.0,6000.0,Dual Kit,285.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,355.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,233.92,UDIMM,0
+DDR5,G.Skill,Used,16.0,6000.0,Single,187.5,UDIMM,0
+DDR5,Patriot,New,16.0,6000.0,Single,165.0,UDIMM,0
+DDR5,Corsair,New,32.0,4800.0,Single,254.99,SODIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,289.99,SODIMM,0
+DDR5,Kingston,Open box,64.0,6000.0,Single,345.0,UDIMM,0
+DDR5,Other,New,32.0,6000.0,Dual Kit,360.0,UDIMM,0
+DDR5,Samsung,New,16.0,5600.0,Single,120.0,SODIMM,0
+DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,ADATA,Used,32.0,6000.0,Single,230.0,Unknown,0
+DDR5,Kingston,New,8.0,6000.0,Single,119.99,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,280.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,345.0,UDIMM,0
+DDR5,Crucial/Micron,Open box,16.0,6400.0,Single,109.0,SODIMM,0
+DDR5,G.Skill,Open box,32.0,6000.0,Dual Kit,349.99,UDIMM,0
+DDR5,ADATA,Open box,16.0,6000.0,Single,189.99,UDIMM,0
+DDR5,Team Group,Excellent - Refurbished,38.0,6000.0,Single,184.94,UDIMM,0
+DDR5,Team Group,Open box,16.0,6000.0,Single,160.0,UDIMM,0
+DDR5,Kingston,New,32.0,5600.0,Dual Kit,267.99,SODIMM,0
+DDR5,Corsair,New,16.0,6000.0,Dual Kit,267.99,UDIMM,0
+DDR5,Corsair,New,96.0,6400.0,Bulk,375.25,UDIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,137.99,Unknown,0
+DDR5,Patriot,New,64.0,5200.0,Single,328.49,UDIMM,0
+DDR5,Kingston,New,32.0,5600.0,Single,414.43,UDIMM,0
+DDR5,Corsair,Used,64.0,5200.0,Dual Kit,449.0,UDIMM,0
+DDR5,Other,Open box,16.0,5200.0,Single,154.0,Unknown,0
+DDR5,Corsair,New,16.0,5200.0,Dual Kit,247.49,UDIMM,0
+DDR5,Kingston,Used,16.0,5200.0,Single,169.99,UDIMM,0
+DDR5,Team Group,Excellent - Refurbished,16.0,6400.0,Single,199.94,UDIMM,0
+DDR5,Mixed/Unknown,Used,32.0,6000.0,Dual Kit,319.0,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,379.99,UDIMM,0
+DDR5,Kingston,New,32.0,4800.0,Dual Kit,320.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,304.95,UDIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,249.89,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,152.1,SODIMM,0
+DDR5,Patriot,New,16.0,6000.0,Single,205.99,UDIMM,0
+DDR5,G.Skill,Open box,32.0,6000.0,Dual Kit,309.99,UDIMM,0
+DDR5,Kingston,New,32.0,5600.0,Dual Kit,264.99,Unknown,0
+DDR5,Corsair,Used,64.0,5200.0,Dual Kit,498.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,309.99,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,325.0,UDIMM,0
+DDR5,Corsair,Open box,64.0,6000.0,Dual Kit,589.0,UDIMM,0
+DDR5,Kingston,New,64.0,5600.0,Single,629.0,UDIMM,0
+DDR5,ADATA,New,16.0,6000.0,Single,376.29,UDIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,256.56,Unknown,0
+DDR5,Corsair,Used,32.0,6600.0,Dual Kit,320.0,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,209.99,UDIMM,0
+DDR5,Samsung,New,16.0,5600.0,Single,199.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,319.0,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,276.7,UDIMM,0
+DDR5,G.Skill,Open box,32.0,6000.0,Single,399.99,UDIMM,0
+DDR5,Corsair,Used,32.0,7200.0,Single,419.99,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,484.49,UDIMM,0
+DDR5,Samsung,Open box,16.0,5600.0,Single,189.99,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,319.99,UDIMM,0
+DDR5,Other,Used,32.0,6000.0,Dual Kit,299.0,UDIMM,0
+DDR5,Other,Open box,532.0,5600.0,Single,159.0,UDIMM,1
+DDR5,Crucial/Micron,New,16.0,6000.0,Single,233.92,UDIMM,0
+DDR5,Corsair,New,128.0,6400.0,Dual Kit,1699.99,UDIMM,0
+DDR5,Kingston,New,32.0,5600.0,Single,325.0,UDIMM,0
+DDR5,Kingston,Used,32.0,5600.0,Single,330.0,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Bulk,149.97,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,308.88,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,462.0,UDIMM,0
+DDR5,G.Skill,Used,32.0,8000.0,Single,1000.0,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,289.95,SODIMM,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Single,140.0,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,4800.0,Single,165.0,Unknown,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,308.0,UDIMM,0
+DDR5,Patriot,New,32.0,5600.0,Single,199.99,UDIMM,0
+DDR5,SK hynix,Open box,8.0,5600.0,Single,65.0,SODIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,325.0,UDIMM,0
+DDR5,Team Group,Used,32.0,5200.0,Dual Kit,299.99,UDIMM,0
+DDR5,Patriot,New,16.0,5600.0,Single,194.99,UDIMM,0
+DDR5,Other,Open box,32.0,5200.0,Dual Kit,269.0,UDIMM,0
+DDR5,Team Group,Used,16.0,6000.0,Single,169.99,UDIMM,0
+DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,349.99,UDIMM,0
+DDR5,Kingston,New,16.0,6400.0,Dual Kit,250.0,UDIMM,0
+DDR5,Other,New,32.0,6400.0,Dual Kit,360.0,Unknown,0
+DDR5,Other,New,16.0,4800.0,Single,160.0,UDIMM,0
+DDR5,Kingston,New,16.0,5200.0,Single,185.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,187.99,UDIMM,0
+DDR5,Other,New,16.0,6000.0,Single,168.0,Unknown,0
+DDR5,Other,Open box,16.0,6000.0,Single,160.0,UDIMM,0
+DDR5,Kingston,Open box,32.0,5200.0,Dual Kit,289.0,UDIMM,0
+DDR5,Corsair,New,32.0,4800.0,Single,299.99,UDIMM,0
+DDR5,Patriot,Used,32.0,8200.0,Single,299.99,UDIMM,0
+DDR5,Other,Used,32.0,6000.0,Dual Kit,343.99,UDIMM,0
+DDR5,Team Group,Used,16.0,6000.0,Single,170.0,UDIMM,0
+DDR5,Corsair,Used,32.0,7200.0,Dual Kit,549.99,UDIMM,0
+DDR5,Corsair,Used,48.0,8200.0,Dual Kit,450.0,UDIMM,0
+DDR5,G.Skill,Open box,32.0,6000.0,Dual Kit,290.0,UDIMM,0
+DDR5,Corsair,Used,32.0,5200.0,Single,249.97,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,325.0,UDIMM,1
+DDR5,Corsair,New,32.0,6600.0,Dual Kit,570.0,UDIMM,0
+DDR5,Kingston,Used,32.0,6000.0,Dual Kit,299.0,UDIMM,0
+DDR5,Team Group,Used,16.0,6400.0,Single,140.0,UDIMM,0
+DDR5,Other,Open box,16.0,5200.0,Single,149.0,UDIMM,0
+DDR5,G.Skill,Used,24.0,8000.0,Single,250.0,UDIMM,0
+DDR5,G.Skill,Used,128.0,6400.0,Bulk,1199.0,UDIMM,0
+DDR5,G.Skill,Used,32.0,6400.0,Dual Kit,300.0,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,3200.0,Single,250.0,UDIMM,0
+DDR5,G.Skill,Open box,32.0,6000.0,Single,299.0,UDIMM,0
+DDR5,Kingston,New,32.0,4800.0,Single,210.0,SODIMM,0
+DDR5,G.Skill,Used,32.0,6400.0,Single,279.99,UDIMM,0
+DDR5,Kingston,New,8.0,6000.0,Single,114.99,UDIMM,0
+DDR5,Corsair,Used,32.0,4800.0,Dual Kit,250.0,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,450.0,UDIMM,0
+DDR5,Other,New,16.0,6000.0,Single,175.0,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,169.95,SODIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,599.99,UDIMM,0
+DDR5,Corsair,Used,32.0,6000.0,Dual Kit,319.99,UDIMM,0
+DDR5,Other,New,16.0,5600.0,Single,300.0,Unknown,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,129.99,UDIMM,0
+DDR5,Mixed/Unknown,Used,16.0,5600.0,Single,160.0,SODIMM,0
+DDR5,G.Skill,Open box,16.0,6000.0,Single,299.99,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,329.0,UDIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Single,300.0,UDIMM,0
+DDR5,G.Skill,For parts or not working,32.0,6000.0,Single,40.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,195.0,UDIMM,0
+DDR5,Kingston,Open box,64.0,6000.0,Bulk,549.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,179.95,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,330.0,UDIMM,0
+DDR5,SK hynix,Open box,16.0,5600.0,Single,120.0,SODIMM,0
+DDR5,Other,Used,8.0,4800.0,Single,74.99,UDIMM,0
+DDR5,Patriot,Open box,32.0,5600.0,Single,299.99,UDIMM,0
+DDR5,SK hynix,Open box,16.0,4800.0,Single,159.0,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,359.99,UDIMM,0
+DDR5,Kingston,Used,16.0,5600.0,Single,150.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,315.0,UDIMM,0
+DDR5,ADATA,Used,16.0,5600.0,Single,160.99,UDIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,499.99,UDIMM,1
+DDR5,Corsair,New,16.0,5200.0,Dual Kit,200.0,UDIMM,0
+DDR5,Team Group,Open box,32.0,6000.0,Dual Kit,319.99,UDIMM,0
+DDR5,G.Skill,New,48.0,7200.0,Single,650.0,UDIMM,0
+DDR5,Corsair,New,64.0,6000.0,Dual Kit,599.99,UDIMM,0
+DDR5,Corsair,Used,48.0,7200.0,Dual Kit,449.99,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,6000.0,Single,320.0,UDIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,320.0,UDIMM,0
+DDR5,Samsung,Used,32.0,4800.0,Dual Kit,231.99,UDIMM,0
+DDR5,Other,Used,16.0,5200.0,Single,150.0,UDIMM,0
+DDR5,Kingston,Open box,16.0,5600.0,Dual Kit,199.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,179.0,UDIMM,0
+DDR5,Crucial/Micron,Used,8.0,5600.0,Bulk,200.0,SODIMM,0
+DDR5,Corsair,New,32.0,4800.0,Single,300.0,UDIMM,0
+DDR5,Team Group,Very Good - Refurbished,64.0,6000.0,Dual Kit,539.0,UDIMM,0
+DDR5,G.Skill,Open box,48.0,6400.0,Dual Kit,449.0,UDIMM,0
+DDR5,Corsair,Open box,96.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,G.Skill,New,32.0,4800.0,Dual Kit,287.98,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,5600.0,Dual Kit,279.99,UDIMM,0
+DDR5,Team Group,Used,64.0,5600.0,Dual Kit,499.0,SODIMM,0
+DDR5,Samsung,Used,8.0,5600.0,Single,59.99,SODIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Single,300.0,Unknown,0
+DDR5,Corsair,New,64.0,6000.0,Dual Kit,675.0,UDIMM,0
+DDR5,Corsair,Open box,64.0,6400.0,Dual Kit,510.0,UDIMM,0
+DDR5,Patriot,New,32.0,5600.0,Single,199.99,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,100.0,SODIMM,0
+DDR5,ADATA,Open box,16.0,5600.0,Single,160.0,UDIMM,0
+DDR5,G.Skill,Used,16.0,6000.0,Dual Kit,269.99,UDIMM,0
+DDR5,Corsair,Used,64.0,5600.0,Bulk,499.99,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Single,119.99,SODIMM,0
+DDR5,Corsair,Used,48.0,6000.0,Dual Kit,525.0,UDIMM,0
+DDR5,Crucial/Micron,Used,8.0,5600.0,Single,125.0,UDIMM,0
+DDR5,Team Group,Used,16.0,6000.0,Single,185.0,UDIMM,0
+DDR5,Corsair,New,64.0,5200.0,Single,599.0,UDIMM,0
+DDR5,Kingston,New,32.0,5600.0,Dual Kit,265.99,SODIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,399.0,RDIMM,1
+DDR5,G.Skill,Used,64.0,6400.0,Dual Kit,579.99,UDIMM,0
+DDR5,Corsair,For parts or not working,16.0,6000.0,Single,87.0,UDIMM,0
+DDR5,Kingston,Open box,64.0,5600.0,Dual Kit,500.0,SODIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Single,249.99,UDIMM,0
+DDR5,ADATA,Used,16.0,6000.0,Single,180.0,UDIMM,0
+DDR5,Corsair,New,32.0,5200.0,Dual Kit,300.0,UDIMM,0
+DDR5,Corsair,Open box,48.0,7000.0,Dual Kit,454.89,UDIMM,0
+DDR5,SK hynix,Used,32.0,4800.0,Single,250.0,SODIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,399.99,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,284.99,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,280.0,UDIMM,0
+DDR5,Crucial/Micron,Open box,32.0,5600.0,Single,299.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,400.3,UDIMM,0
+DDR5,G.Skill,New,32.0,8000.0,Dual Kit,395.0,UDIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Single,130.0,SODIMM,1
+DDR5,Other,New,32.0,6400.0,Dual Kit,379.42,UDIMM,0
+DDR5,Patriot,New,32.0,5600.0,Dual Kit,370.99,UDIMM,0
+DDR5,Kingston,New,32.0,6400.0,Dual Kit,322.95,SODIMM,0
+DDR5,Other,Open box,64.0,6400.0,Dual Kit,649.0,Unknown,0
+DDR5,Team Group,Open box,16.0,7200.0,Single,169.99,UDIMM,0
+DDR5,Corsair,New,32.0,6400.0,Single,350.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,329.99,UDIMM,0
+DDR5,G.Skill,Open box,64.0,6000.0,Dual Kit,550.0,UDIMM,0
+DDR5,Team Group,Used,32.0,5200.0,Dual Kit,275.0,UDIMM,0
+DDR5,Other,New,48.0,6400.0,Single,375.0,Unknown,0
+DDR5,Crucial/Micron,Open box,64.0,4800.0,Dual Kit,559.0,UDIMM,0
+DDR5,Kingston,Used,32.0,6000.0,Dual Kit,299.99,UDIMM,0
+DDR5,Mixed/Unknown,New,32.0,6000.0,Dual Kit,275.0,UDIMM,0
+DDR5,Other,Used,64.0,4800.0,Dual Kit,399.99,SODIMM,1
+DDR5,SK hynix,Used,32.0,5600.0,Dual Kit,279.99,UDIMM,0
+DDR5,Mixed/Unknown,Used,16.0,5600.0,Single,30.0,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,270.0,UDIMM,0
+DDR5,Other,New,32.0,6000.0,Dual Kit,324.95,Unknown,0
+DDR5,G.Skill,New,32.0,5600.0,Single,349.99,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,Crucial/Micron,Used,48.0,5600.0,Single,345.0,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,ADATA,Used,32.0,5200.0,Dual Kit,289.99,UDIMM,0
+DDR5,Patriot,New,16.0,5600.0,Single,199.99,UDIMM,0
+DDR5,Crucial/Micron,New,8.0,5600.0,Single,99.99,SODIMM,0
+DDR5,Team Group,Open box,16.0,5200.0,Single,175.0,UDIMM,0
+DDR5,Corsair,Open box,48.0,6400.0,Single,459.0,UDIMM,0
+DDR5,Corsair,Used,32.0,6000.0,Dual Kit,299.0,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,168.95,SODIMM,0
+DDR5,Kingston,Used,32.0,5600.0,Dual Kit,274.99,UDIMM,0
+DDR5,Team Group,Used,32.0,6000.0,Dual Kit,297.77,UDIMM,0
+DDR5,G.Skill,Used,32.0,7200.0,Dual Kit,350.0,UDIMM,0
+DDR5,Team Group,New,16.0,6000.0,Single,180.0,UDIMM,0
+DDR5,G.Skill,New,32.0,5200.0,Dual Kit,339.99,UDIMM,0
+DDR5,Kingston,Open box,32.0,6000.0,Single,319.99,UDIMM,0
+DDR5,Corsair,Used,128.0,6400.0,Bulk,960.0,UDIMM,0
+DDR5,Samsung,Open box,16.0,4800.0,Single,124.99,Unknown,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,366.45,UDIMM,0
+DDR5,Team Group,New,16.0,6000.0,Dual Kit,209.99,UDIMM,0
+DDR5,Other,Used,32.0,5200.0,Dual Kit,274.99,UDIMM,0
+DDR5,Other,New,32.0,6000.0,Dual Kit,300.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,175.0,UDIMM,0
+DDR5,Crucial/Micron,Used,96.0,5600.0,Dual Kit,799.0,UDIMM,0
+DDR5,ADATA,Used,16.0,5200.0,Single,135.99,UDIMM,0
+DDR5,Corsair,Open box,32.0,5600.0,Single,297.0,UDIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,675.0,UDIMM,0
+DDR5,ADATA,Open box,32.0,6000.0,Dual Kit,274.99,UDIMM,0
+DDR5,Other,New,32.0,6000.0,Dual Kit,379.99,Unknown,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,150.0,SODIMM,0
+DDR5,Patriot,New,32.0,6000.0,Dual Kit,401.99,UDIMM,0
+DDR5,Other,Used,32.0,5200.0,Dual Kit,278.0,UDIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,224.99,UDIMM,0
+DDR5,Kingston,Open box,64.0,5600.0,Dual Kit,574.99,UDIMM,0
+DDR5,Other,New,32.0,6400.0,Dual Kit,329.99,UDIMM,0
+DDR5,Corsair,New,32.0,6400.0,Dual Kit,360.0,UDIMM,0
+DDR5,Other,Used,32.0,5200.0,Bulk,275.0,UDIMM,0
+DDR5,Team Group,Used,16.0,5200.0,Single,150.0,UDIMM,0
+DDR5,Mixed/Unknown,Open box,32.0,5600.0,Single,350.0,UDIMM,0
+DDR5,Samsung,Open box,16.0,5600.0,Single,159.0,SODIMM,0
+DDR5,Team Group,Used,32.0,5200.0,Single,269.99,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Dual Kit,169.95,UDIMM,0
+DDR5,Kingston,Used,32.0,5600.0,Single,239.99,UDIMM,0
+DDR5,Samsung,Open box,32.0,5600.0,Dual Kit,315.85,SODIMM,0
+DDR5,Crucial/Micron,Open box,16.0,4800.0,Single,169.0,SODIMM,0
+DDR5,Corsair,Open box,96.0,5200.0,Dual Kit,699.0,UDIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,249.95,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,6000.0,Dual Kit,348.99,UDIMM,0
+DDR5,Patriot,Used,32.0,6000.0,Single,235.99,UDIMM,0
+DDR5,ADATA,Used,16.0,5200.0,Single,149.97,UDIMM,0
+DDR5,Kingston,Open box,64.0,5800.0,Dual Kit,559.99,SODIMM,0
+DDR5,Kingston,Used,16.0,5200.0,Single,169.99,Unknown,0
+DDR5,SK hynix,Used,48.0,6400.0,Dual Kit,349.95,SODIMM,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Single,129.99,SODIMM,0
+DDR5,Kingston,Used,64.0,4800.0,Dual Kit,479.99,UDIMM,1
+DDR5,ADATA,Used,16.0,6000.0,Single,219.99,UDIMM,0
+DDR5,Dell,New,16.0,5600.0,Single,150.0,SODIMM,0
+DDR5,Other,New,16.0,6000.0,Bulk,284.99,UDIMM,0
+DDR5,G.Skill,Open box,32.0,7200.0,Dual Kit,439.0,UDIMM,0
+DDR5,Crucial/Micron,Used,24.0,5600.0,Single,209.0,SODIMM,0
+DDR5,Samsung,Open box,16.0,4800.0,Single,115.0,SODIMM,0
+DDR5,Corsair,Used,32.0,6000.0,Dual Kit,325.0,UDIMM,0
+DDR5,Crucial/Micron,New,96.0,5600.0,Dual Kit,800.0,SODIMM,0
+DDR5,Kingston,Used,32.0,5600.0,Dual Kit,270.0,UDIMM,0
+DDR5,Mixed/Unknown,Used,32.0,5200.0,Dual Kit,270.0,UDIMM,0
+DDR5,Other,Used,32.0,5600.0,Dual Kit,407.99,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,179.99,UDIMM,0
+DDR5,ADATA,Open box,32.0,5200.0,Dual Kit,269.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,200.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Single,365.0,UDIMM,0
+DDR5,Patriot,New,16.0,5600.0,Dual Kit,215.99,UDIMM,0
+DDR5,Corsair,Open box,32.0,7000.0,Dual Kit,400.0,UDIMM,0
+DDR5,ADATA,New,32.0,6000.0,Bulk,334.99,UDIMM,0
+DDR5,Kingston,Used,64.0,6000.0,Dual Kit,529.99,UDIMM,0
+DDR5,Crucial/Micron,Open box,32.0,5600.0,Single,300.0,UDIMM,0
+DDR5,Samsung,Used,32.0,5600.0,Dual Kit,269.99,SODIMM,0
+DDR5,G.Skill,New,32.0,5200.0,Dual Kit,299.99,UDIMM,0
+DDR5,SK hynix,Used,32.0,4800.0,Single,199.99,SODIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Dual Kit,300.0,UDIMM,0
+DDR5,Corsair,Used,32.0,6000.0,Dual Kit,300.0,UDIMM,0
+DDR5,G.Skill,New,128.0,6000.0,Dual Kit,1799.99,UDIMM,0
+DDR5,Patriot,Used,48.0,6000.0,Dual Kit,524.99,UDIMM,0
+DDR5,Patriot,New,48.0,8000.0,Dual Kit,559.0,UDIMM,0
+DDR5,SK hynix,New,16.0,5600.0,Single,199.0,UDIMM,0
+DDR5,Kingston,Open box,32.0,5600.0,Dual Kit,269.99,UDIMM,0
+DDR5,ADATA,Used,16.0,5200.0,Dual Kit,199.99,UDIMM,0
+DDR5,G.Skill,Used,32.0,7800.0,Dual Kit,350.0,UDIMM,0
+DDR5,Other,Used,16.0,5600.0,Single,160.0,UDIMM,0
+DDR5,Mixed/Unknown,Used,16.0,6000.0,Single,155.0,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,4800.0,Single,130.0,SODIMM,0
+DDR5,Team Group,Used,16.0,6000.0,Bulk,160.0,UDIMM,0
+DDR5,G.Skill,Open box,32.0,8000.0,Dual Kit,419.99,UDIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Single,139.97,UDIMM,0
+DDR5,Crucial/Micron,New,128.0,5600.0,Single,3250.0,RDIMM,1
+DDR5,Other,New,32.0,6400.0,Dual Kit,400.0,UDIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Single,135.0,UDIMM,0
+DDR5,Kingston,Used,8.0,5600.0,Single,55.99,Unknown,0
+DDR5,Crucial/Micron,New,8.0,4800.0,Single,129.99,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Single,399.99,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,514.99,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,300.0,UDIMM,0
+DDR5,Corsair,Open box,32.0,5200.0,Dual Kit,305.0,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,4800.0,Single,200.0,UDIMM,0
+DDR5,Corsair,New,96.0,5600.0,Single,300.33,SODIMM,0
+DDR5,Crucial/Micron,Used,32.0,5600.0,Single,649.99,UDIMM,0
+DDR5,Crucial/Micron,Open box,16.0,5600.0,Bulk,360.0,SODIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Single,149.97,UDIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,549.99,UDIMM,0
+DDR5,SK hynix,Used,64.0,4800.0,Dual Kit,429.0,SODIMM,0
+DDR5,Kingston,New,16.0,4800.0,Dual Kit,199.99,SODIMM,0
+DDR5,Other,Used,32.0,4800.0,Single,224.99,UDIMM,0
+DDR5,Kingston,New,32.0,5600.0,Dual Kit,350.0,UDIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,213.99,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Single,349.99,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,525.49,UDIMM,0
+DDR5,Crucial/Micron,Used,64.0,4800.0,Dual Kit,425.99,SODIMM,0
+DDR5,Kingston,Used,64.0,6000.0,Dual Kit,519.99,UDIMM,0
+DDR5,Crucial/Micron,New,64.0,5600.0,Dual Kit,625.0,SODIMM,0
+DDR5,Crucial/Micron,Open box,32.0,4800.0,Single,268.99,SODIMM,0
+DDR5,G.Skill,New,32.0,4800.0,Dual Kit,274.95,SODIMM,0
+DDR5,Corsair,Open box,64.0,6000.0,Dual Kit,520.0,UDIMM,0
+DDR5,Corsair,Excellent - Refurbished,64.0,5200.0,Dual Kit,549.94,UDIMM,0
+DDR5,Corsair,Used,16.0,5200.0,Dual Kit,200.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,320.0,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,499.98,UDIMM,0
+DDR5,G.Skill,New,64.0,6400.0,Dual Kit,569.99,UDIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,189.99,UDIMM,0
+DDR5,Corsair,Open box,96.0,6600.0,Dual Kit,999.0,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,300.0,UDIMM,0
+DDR5,Kingston,New,32.0,5600.0,Dual Kit,554.45,UDIMM,0
+DDR5,Mixed/Unknown,New,16.0,6000.0,Dual Kit,215.0,UDIMM,0
+DDR5,Corsair,Open box,64.0,6000.0,Dual Kit,600.0,UDIMM,0
+DDR5,SK hynix,Open box,32.0,6400.0,Single,398.0,SODIMM,0
+DDR5,Corsair,New,32.0,5600.0,Dual Kit,289.99,UDIMM,0
+DDR5,Mixed/Unknown,Used,8.0,4800.0,Bulk,599.99,SODIMM,0
+DDR5,Kingston,Used,32.0,5200.0,Dual Kit,259.99,UDIMM,0
+DDR5,Corsair,Used,64.0,6400.0,Dual Kit,569.7,UDIMM,0
+DDR5,Team Group,Open box,16.0,6000.0,Single,189.99,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,180.0,SODIMM,0
+DDR5,G.Skill,New,32.0,6400.0,Dual Kit,349.99,UDIMM,0
+DDR5,SK hynix,Open box,16.0,4800.0,Dual Kit,115.0,SODIMM,0
+DDR5,Kingston,Open box,512.0,4800.0,Bulk,12345.67,RDIMM,1
+DDR5,Crucial/Micron,Used,64.0,4800.0,Single,1299.99,RDIMM,1
+DDR5,G.Skill,Used,128.0,6000.0,Dual Kit,999.0,UDIMM,0
+DDR5,Kingston,Used,64.0,5600.0,Dual Kit,550.0,UDIMM,0
+DDR5,Team Group,Used,64.0,6000.0,Dual Kit,515.99,UDIMM,0
+DDR5,Team Group,Used,32.0,6000.0,Single,260.0,UDIMM,0
+DDR5,Other,Open box,32.0,6000.0,Dual Kit,339.0,UDIMM,0
+DDR5,Crucial/Micron,New,64.0,5600.0,Dual Kit,550.0,SODIMM,0
+DDR5,G.Skill,New,24.0,5200.0,Single,450.0,UDIMM,0
+DDR5,SK hynix,New,32.0,5600.0,Single,490.0,Unknown,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,300.0,UDIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,199.99,UDIMM,0
+DDR5,Kingston,Open box,32.0,5600.0,Dual Kit,275.0,UDIMM,0
+DDR5,Team Group,Used,32.0,5200.0,Dual Kit,299.99,UDIMM,0
+DDR5,Crucial/Micron,Open box,48.0,5600.0,Single,420.0,SODIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,324.99,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,409.99,UDIMM,0
+DDR5,Team Group,Open box,38.0,6000.0,Single,189.99,UDIMM,0
+DDR5,Samsung,Open box,8.0,4800.0,Bulk,210.0,SODIMM,0
+DDR5,Team Group,Used,8.0,5200.0,Single,99.99,UDIMM,0
+DDR5,G.Skill,Open box,64.0,6400.0,Dual Kit,639.0,UDIMM,0
+DDR5,Dell,New,32.0,4800.0,Single,399.95,Unknown,0
+DDR5,G.Skill,New,32.0,5600.0,Dual Kit,315.0,UDIMM,0
+DDR5,G.Skill,Open box,32.0,5200.0,Dual Kit,299.95,SODIMM,0
+DDR5,ADATA,Used,32.0,5600.0,Single,259.99,SODIMM,0
+DDR5,Samsung,New,32.0,5600.0,Dual Kit,249.98,SODIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,264.01,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Single,299.99,UDIMM,0
+DDR5,Team Group,Used,32.0,6000.0,Dual Kit,300.0,Unknown,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,299.99,SODIMM,0
+DDR5,SK hynix,New,16.0,5600.0,Single,155.75,UDIMM,0
+DDR5,Team Group,Used,16.0,6000.0,Single,149.99,UDIMM,0
+DDR5,Patriot,New,32.0,6000.0,Single,199.99,UDIMM,0
+DDR5,Mixed/Unknown,Open box,32.0,6000.0,Dual Kit,375.0,UDIMM,0
+DDR5,Corsair,Used,64.0,5200.0,Single,430.0,SODIMM,0
+DDR5,Samsung,Open box,32.0,4800.0,Single,279.0,SODIMM,0
+DDR5,Crucial/Micron,New,32.0,6000.0,Dual Kit,349.99,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,4800.0,Single,249.99,SODIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Single,99.99,SODIMM,0
+DDR5,G.Skill,Used,32.0,6800.0,Single,319.99,UDIMM,0
+DDR5,Other,Used,24.0,4800.0,Dual Kit,250.0,SODIMM,0
+DDR5,SK hynix,Used,32.0,6400.0,Dual Kit,265.0,SODIMM,0
+DDR5,Kingston,Used,8.0,5200.0,Single,128.99,UDIMM,0
+DDR5,Corsair,New,32.0,6400.0,Dual Kit,333.0,UDIMM,0
+DDR5,G.Skill,Used,48.0,9000.0,Dual Kit,1099.0,UDIMM,0
+DDR5,Crucial/Micron,Open box,16.0,4800.0,Dual Kit,110.0,SODIMM,0
+DDR5,Corsair,Used,32.0,5200.0,Single,230.0,SODIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,299.99,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Single,399.99,UDIMM,0
+DDR5,Samsung,Used,32.0,4800.0,Dual Kit,184.99,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,SK hynix,Used,32.0,4800.0,Single,579.99,RDIMM,1
+DDR5,Mixed/Unknown,Open box,32.0,6400.0,Dual Kit,300.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6400.0,Dual Kit,514.99,UDIMM,0
+DDR5,Team Group,Open box,64.0,6000.0,Dual Kit,599.0,UDIMM,0
+DDR5,SK hynix,Open box,8.0,5600.0,Single,70.0,SODIMM,0
+DDR5,G.Skill,Used,32.0,7200.0,Dual Kit,399.99,UDIMM,0
+DDR5,G.Skill,Open box,128.0,6000.0,Bulk,3499.0,UDIMM,1
+DDR5,Kingston,Used,8.0,5200.0,Single,200.0,UDIMM,0
+DDR5,Other,New,16.0,4800.0,Single,200.0,Unknown,0
+DDR5,SK hynix,Used,16.0,4800.0,Single,224.99,UDIMM,0
+DDR5,Other,New,32.0,5600.0,Single,1099.0,RDIMM,1
+DDR5,G.Skill,New,32.0,6000.0,Single,439.06,UDIMM,0
+DDR5,Corsair,Open box,64.0,6000.0,Dual Kit,800.0,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Single,265.0,SODIMM,0
+DDR5,G.Skill,Used,96.0,5600.0,Dual Kit,680.0,UDIMM,0
+DDR5,Team Group,Used,16.0,6000.0,Single,175.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,160.0,UDIMM,0
+DDR5,Corsair,New,16.0,4800.0,Single,350.99,SODIMM,0
+DDR5,Dell,Used,32.0,4800.0,Single,279.99,Unknown,0
+DDR5,Kingston,Used,32.0,4800.0,Single,259.99,SODIMM,0
+DDR5,Corsair,Used,64.0,6000.0,Single,550.0,UDIMM,0
+DDR5,G.Skill,Open box,64.0,6000.0,Dual Kit,580.0,UDIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,789.99,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,4800.0,Single,209.99,UDIMM,0
+DDR5,Corsair,New,64.0,6000.0,Dual Kit,649.99,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Dual Kit,392.38,UDIMM,0
+DDR5,Kingston,New,16.0,6000.0,Dual Kit,275.0,UDIMM,0
+DDR5,Other,New,32.0,5600.0,Dual Kit,299.0,SODIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,425.0,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,6400.0,Dual Kit,349.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,335.0,UDIMM,0
+DDR5,ADATA,Open box,32.0,5600.0,Single,349.0,SODIMM,0
+DDR5,Patriot,New,16.0,6000.0,Single,199.99,UDIMM,0
+DDR5,Corsair,Used,16.0,6200.0,Dual Kit,165.0,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Single,600.0,UDIMM,0
+DDR5,G.Skill,New,48.0,6400.0,Dual Kit,459.99,UDIMM,0
+DDR5,Mixed/Unknown,Used,16.0,5200.0,Single,184.99,Unknown,0
+DDR5,Crucial/Micron,New,32.0,4800.0,Single,359.99,SODIMM,0
+DDR5,Patriot,Used,32.0,6000.0,Dual Kit,309.0,UDIMM,0
+DDR5,G.Skill,Open box,48.0,7200.0,Dual Kit,459.0,UDIMM,0
+DDR5,Crucial/Micron,New,64.0,5600.0,Dual Kit,629.99,UDIMM,0
+DDR5,Crucial/Micron,Open box,16.0,5600.0,Single,159.9,SODIMM,0
+DDR5,Corsair,New,64.0,6400.0,Dual Kit,669.0,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,808.3,UDIMM,0
+DDR5,Team Group,New,16.0,6000.0,Dual Kit,199.99,UDIMM,0
+DDR5,Other,New,16.0,5600.0,Single,325.0,Unknown,0
+DDR5,Patriot,New,64.0,6000.0,Single,399.99,UDIMM,0
+DDR5,Corsair,Excellent - Refurbished,16.0,4800.0,Single,149.95,SODIMM,0
+DDR5,Crucial/Micron,New,32.0,6400.0,Dual Kit,411.99,UDIMM,0
+DDR5,Corsair,Open box,32.0,5200.0,Dual Kit,335.0,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,170.0,SODIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,35.0,UDIMM,0
+DDR5,Crucial/Micron,Used,8.0,4800.0,Single,90.0,UDIMM,0
+DDR5,ADATA,New,32.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,Team Group,Used,32.0,6000.0,Bulk,400.0,UDIMM,0
+DDR5,Samsung,Open box,32.0,4800.0,Single,279.0,SODIMM,0
+DDR5,Patriot,New,32.0,4800.0,Single,194.99,SODIMM,0
+DDR5,Patriot,New,64.0,5200.0,Single,419.99,UDIMM,0
+DDR5,Corsair,Used,96.0,5600.0,Dual Kit,800.0,UDIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,600.0,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,290.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6800.0,Dual Kit,449.99,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Single,119.99,SODIMM,0
+DDR5,Corsair,Used,64.0,6400.0,Single,850.0,UDIMM,0
+DDR5,Corsair,Open box,16.0,4800.0,Single,135.0,SODIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,799.99,UDIMM,0
+DDR5,Kingston,New,32.0,5200.0,Dual Kit,319.99,UDIMM,0
+DDR5,Kingston,New,16.0,4800.0,Single,120.0,SODIMM,0
+DDR5,Samsung,Excellent - Refurbished,8.0,5600.0,Single,104.94,UDIMM,0
+DDR5,Samsung,Open box,16.0,4800.0,Single,159.0,SODIMM,0
+DDR5,Kingston,New,32.0,5600.0,Dual Kit,278.99,SODIMM,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Dual Kit,250.0,SODIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Single,95.0,SODIMM,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Dual Kit,128.99,SODIMM,0
+DDR5,G.Skill,New,32.0,6400.0,Single,375.0,UDIMM,0
+DDR5,G.Skill,Open box,32.0,6400.0,Dual Kit,599.99,UDIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Dual Kit,250.0,SODIMM,1
+DDR5,G.Skill,For parts or not working,64.0,6000.0,Dual Kit,499.99,UDIMM,0
+DDR5,Corsair,New,64.0,5200.0,Dual Kit,684.99,UDIMM,0
+DDR5,ADATA,New,16.0,5600.0,Single,280.0,SODIMM,0
+DDR5,G.Skill,Open box,64.0,6000.0,Dual Kit,1099.0,UDIMM,0
+DDR5,Samsung,Used,8.0,5600.0,Single,90.0,SODIMM,0
+DDR5,Corsair,New,32.0,5600.0,Dual Kit,399.99,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,453.49,UDIMM,0
+DDR5,SK hynix,Open box,32.0,4800.0,Single,290.0,SODIMM,0
+DDR5,Crucial/Micron,New,32.0,6000.0,Dual Kit,348.99,UDIMM,0
+DDR5,Team Group,Open box,32.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,Corsair,New,96.0,6400.0,Bulk,949.0,UDIMM,0
+DDR5,Other,Used,32.0,4800.0,Single,249.0,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,320.0,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,320.0,UDIMM,1
+DDR5,Crucial/Micron,Used,16.0,5600.0,Dual Kit,110.99,SODIMM,0
+DDR5,Mixed/Unknown,New,16.0,4800.0,Single,379.0,UDIMM,1
+DDR5,Crucial/Micron,New,32.0,5600.0,Single,339.99,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,319.99,UDIMM,0
+DDR5,Crucial/Micron,Open box,32.0,6400.0,Dual Kit,389.0,UDIMM,0
+DDR5,SK hynix,Excellent - Refurbished,8.0,5600.0,Single,104.94,UDIMM,0
+DDR5,Dell,New,16.0,5600.0,Single,319.95,UDIMM,0
+DDR5,G.Skill,New,96.0,6400.0,Dual Kit,840.0,UDIMM,0
+DDR5,Other,Used,16.0,6000.0,Single,190.0,UDIMM,0
+DDR5,SK hynix,Open box,32.0,4800.0,Single,259.59,SODIMM,0
+DDR5,Crucial/Micron,Used,32.0,5600.0,Dual Kit,299.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6800.0,Dual Kit,556.49,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,5600.0,Single,259.99,SODIMM,0
+DDR5,Kingston,Used,32.0,6000.0,Dual Kit,329.99,UDIMM,0
+DDR5,Corsair,Open box,32.0,6200.0,Dual Kit,499.99,UDIMM,0
+DDR5,Team Group,New,16.0,6000.0,Single,286.61,UDIMM,0
+DDR5,Team Group,New,16.0,6000.0,Dual Kit,257.49,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,Corsair,For parts or not working,16.0,6000.0,Single,79.99,UDIMM,0
+DDR5,Corsair,Used,32.0,6200.0,Dual Kit,400.0,UDIMM,0
+DDR5,Samsung,New,16.0,4800.0,Single,221.99,UDIMM,0
+DDR5,Other,Open box,64.0,6400.0,Dual Kit,616.55,UDIMM,0
+DDR5,Kingston,Used,16.0,5200.0,Single,159.99,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,290.0,UDIMM,0
+DDR5,Samsung,Used,32.0,5600.0,Single,774.99,UDIMM,1
+DDR5,G.Skill,Open box,64.0,6000.0,Dual Kit,619.0,UDIMM,0
+DDR5,SK hynix,Used,32.0,4800.0,Dual Kit,275.0,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Single,324.99,UDIMM,0
+DDR5,G.Skill,Used,64.0,6400.0,Dual Kit,599.95,UDIMM,0
+DDR5,G.Skill,New,32.0,5600.0,Single,339.99,UDIMM,0
+DDR5,Other,Used,32.0,6400.0,Single,332.49,SODIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,319.88,UDIMM,0
+DDR5,Patriot,New,32.0,6000.0,Dual Kit,417.99,UDIMM,0
+DDR5,Kingston,New,16.0,5800.0,Dual Kit,172.0,Unknown,0
+DDR5,Team Group,New,16.0,5600.0,Single,375.0,UDIMM,0
+DDR5,G.Skill,New,32.0,7800.0,Dual Kit,699.0,UDIMM,0
+DDR5,Samsung,New,16.0,5600.0,Single,169.0,SODIMM,0
+DDR5,Patriot,New,16.0,6000.0,Single,210.0,UDIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,251.41,Unknown,0
+DDR5,Samsung,Used,16.0,4800.0,Single,142.5,UDIMM,0
+DDR5,Samsung,Open box,16.0,6400.0,Single,199.85,SODIMM,0
+DDR5,Kingston,Used,16.0,5600.0,Single,180.0,UDIMM,0
+DDR5,Mixed/Unknown,Used,112.0,5600.0,Bulk,799.0,SODIMM,0
+DDR5,Samsung,New,48.0,5600.0,Single,450.0,SODIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Dual Kit,224.99,Unknown,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,499.95,UDIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,186.13,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Single,123.0,Unknown,1
+DDR5,Kingston,New,16.0,4800.0,Single,199.99,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Single,129.95,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,439.0,UDIMM,0
+DDR5,Crucial/Micron,New,64.0,6400.0,Dual Kit,674.0,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Single,679.99,UDIMM,1
+DDR5,Crucial/Micron,Used,16.0,6400.0,Single,139.99,SODIMM,0
+DDR5,Kingston,New,32.0,5600.0,Single,415.0,UDIMM,0
+DDR5,Team Group,Open box,16.0,6000.0,Single,300.0,UDIMM,0
+DDR5,G.Skill,Open box,48.0,8400.0,Dual Kit,619.99,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,199.0,UDIMM,0
+DDR5,Kingston,New,8.0,5600.0,Single,154.03,Unknown,0
+DDR5,Patriot,New,96.0,6000.0,Single,659.99,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,6000.0,Dual Kit,299.99,UDIMM,0
+DDR5,Kingston,Used,16.0,5600.0,Single,169.99,UDIMM,0
+DDR5,Samsung,New,32.0,5600.0,Dual Kit,299.0,SODIMM,0
+DDR5,Mixed/Unknown,Used,8.0,4800.0,Single,109.97,UDIMM,0
+DDR5,Other,Open box,32.0,4800.0,Single,499.0,UDIMM,1
+DDR5,ADATA,New,16.0,6000.0,Single,236.99,UDIMM,0
+DDR5,Other,Used,16.0,6000.0,Single,175.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,597.49,UDIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,169.99,SODIMM,0
+DDR5,Kingston,Open box,8.0,5600.0,Single,59.99,SODIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,701.99,UDIMM,0
+DDR5,Team Group,New,64.0,6000.0,Dual Kit,649.0,UDIMM,0
+DDR5,Samsung,Open box,32.0,5600.0,Single,469.99,UDIMM,0
+DDR5,Other,New,32.0,5600.0,Dual Kit,315.0,UDIMM,0
+DDR5,Samsung,Used,32.0,4800.0,Single,799.99,RDIMM,1
+DDR5,SK hynix,Used,32.0,5600.0,Single,249.99,SODIMM,0
+DDR5,Mixed/Unknown,Used,16.0,6000.0,Single,268.06,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,129.0,SODIMM,0
+DDR5,G.Skill,New,64.0,6400.0,Dual Kit,649.99,UDIMM,0
+DDR5,G.Skill,Used,64.0,6000.0,Dual Kit,679.95,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Bulk,325.0,Unknown,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,380.0,UDIMM,0
+DDR5,SK hynix,Open box,8.0,4800.0,Single,79.0,SODIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,629.99,UDIMM,0
+DDR5,G.Skill,Open box,32.0,6400.0,Dual Kit,499.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,389.95,UDIMM,0
+DDR5,Team Group,Used,64.0,6000.0,Dual Kit,599.99,UDIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Single,120.0,SODIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,442.99,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,419.99,UDIMM,0
+DDR5,Team Group,Used,16.0,6000.0,Single,201.99,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Dual Kit,261.17,SODIMM,0
+DDR5,SK hynix,For parts or not working,32.0,4800.0,Single,139.99,UDIMM,0
+DDR5,Other,New,32.0,6000.0,Dual Kit,349.9,UDIMM,0
+DDR5,Other,New,16.0,5600.0,Single,179.95,SODIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Single,120.0,SODIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,178.2,UDIMM,1
+DDR5,G.Skill,Used,16.0,5600.0,Single,175.0,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,356.99,SODIMM,0
+DDR5,Crucial/Micron,Open box,32.0,6400.0,Single,405.99,SODIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,243.8,UDIMM,1
+DDR5,Corsair,Used,32.0,5600.0,Dual Kit,298.0,UDIMM,0
+DDR5,Team Group,Used,32.0,6400.0,Dual Kit,330.0,UDIMM,0
+DDR5,Samsung,New,16.0,5600.0,Single,169.99,SODIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,638.99,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,35.0,UDIMM,0
+DDR5,Kingston,New,16.0,4800.0,Single,419.99,RDIMM,1
+DDR5,G.Skill,New,8.0,6000.0,Single,155.85,UDIMM,0
+DDR5,Kingston,Open box,32.0,7200.0,Dual Kit,350.0,UDIMM,0
+DDR5,G.Skill,Used,32.0,6800.0,Dual Kit,399.99,UDIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Single,300.0,UDIMM,0
+DDR5,Corsair,New,64.0,4800.0,Dual Kit,793.49,UDIMM,0
+DDR5,Corsair,Used,64.0,5200.0,Dual Kit,450.0,UDIMM,0
+DDR5,Kingston,New,48.0,8400.0,Dual Kit,629.0,UDIMM,0
+DDR5,Samsung,Used,32.0,5600.0,Single,319.0,SODIMM,0
+DDR5,Kingston,Open box,16.0,6000.0,Single,598.0,RDIMM,1
+DDR5,Samsung,Used,16.0,4800.0,Single,224.99,UDIMM,0
+DDR5,Other,Used,16.0,6400.0,Single,189.99,SODIMM,0
+DDR5,Kingston,Open box,32.0,4800.0,Single,219.99,SODIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,824.38,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,Patriot,Used,32.0,8000.0,Dual Kit,399.0,UDIMM,0
+DDR5,Patriot,Open box,8.0,4800.0,Single,74.95,SODIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,142.0,UDIMM,0
+DDR5,Corsair,Used,64.0,5200.0,Dual Kit,489.99,UDIMM,0
+DDR5,Team Group,Used,32.0,6400.0,Dual Kit,299.99,UDIMM,0
+DDR5,Corsair,New,48.0,6000.0,Dual Kit,529.99,UDIMM,0
+DDR5,Samsung,New,16.0,5600.0,Single,146.99,SODIMM,0
+DDR5,Mixed/Unknown,Very Good - Refurbished,8.0,5200.0,Single,106.99,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,275.0,SODIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,749.99,UDIMM,0
+DDR5,Corsair,Used,64.0,5200.0,Dual Kit,499.99,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Single,159.3,UDIMM,1
+DDR5,G.Skill,New,48.0,6400.0,Dual Kit,479.0,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,349.0,UDIMM,0
+DDR5,SK hynix,Open box,16.0,6400.0,Single,199.85,SODIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,485.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,408.3,UDIMM,0
+DDR5,Kingston,New,32.0,6400.0,Dual Kit,488.21,UDIMM,0
+DDR5,Kingston,Used,16.0,5600.0,Single,140.0,SODIMM,0
+DDR5,G.Skill,New,32.0,8000.0,Dual Kit,700.49,UDIMM,0
+DDR5,Kingston,New,32.0,5800.0,Dual Kit,516.19,SODIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Dual Kit,298.99,UDIMM,0
+DDR5,Samsung,Used,8.0,4800.0,Single,99.96,UDIMM,0
+DDR5,SK hynix,Used,32.0,4800.0,Single,540.0,RDIMM,1
+DDR5,Other,New,32.0,6000.0,Dual Kit,499.99,Unknown,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,299.99,SODIMM,0
+DDR5,Kingston,Open box,32.0,5600.0,Single,299.99,Unknown,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,399.99,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Single,400.0,Unknown,0
+DDR5,SK hynix,Open box,16.0,4800.0,Single,159.0,SODIMM,0
+DDR5,Other,Open box,32.0,5600.0,Single,499.95,SODIMM,1
+DDR5,SK hynix,Used,16.0,5600.0,Dual Kit,115.0,SODIMM,0
+DDR5,Team Group,Open box,32.0,6000.0,Dual Kit,389.99,UDIMM,0
+DDR5,SK hynix,Open box,16.0,5600.0,Single,110.0,Unknown,0
+DDR5,G.Skill,Used,64.0,5600.0,Dual Kit,564.95,UDIMM,0
+DDR5,Crucial/Micron,Used,8.0,4800.0,Single,114.97,UDIMM,0
+DDR5,G.Skill,New,32.0,5600.0,Dual Kit,370.0,UDIMM,0
+DDR5,Crucial/Micron,Open box,32.0,5600.0,Dual Kit,260.0,Unknown,0
+DDR5,Kingston,Used,16.0,5600.0,Single,250.0,UDIMM,0
+DDR5,Kingston,Open box,32.0,5200.0,Dual Kit,299.99,UDIMM,0
+DDR5,Team Group,New,32.0,6400.0,Dual Kit,522.49,UDIMM,0
+DDR5,Other,New,32.0,5600.0,Single,299.99,SODIMM,0
+DDR5,Corsair,New,16.0,6000.0,Single,200.0,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Dual Kit,129.95,SODIMM,0
+DDR5,Team Group,Used,32.0,5600.0,Dual Kit,325.0,SODIMM,1
+DDR5,Kingston,Used,16.0,5200.0,Dual Kit,200.0,UDIMM,0
+DDR5,G.Skill,Used,64.0,6000.0,Dual Kit,559.99,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Single,399.0,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Single,135.0,SODIMM,0
+DDR5,G.Skill,New,64.0,6400.0,Single,669.99,UDIMM,0
+DDR5,Kingston,Used,32.0,5600.0,Single,299.99,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Single,309.0,SODIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,429.99,UDIMM,0
+DDR5,Patriot,New,16.0,5600.0,Dual Kit,215.99,UDIMM,0
+DDR5,Other,New,32.0,4800.0,Single,300.0,SODIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,1234.99,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,349.99,UDIMM,0
+DDR5,Corsair,New,16.0,5200.0,Dual Kit,271.99,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,130.0,SODIMM,0
+DDR5,Other,New,8.0,6000.0,Single,174.49,UDIMM,0
+DDR5,SK hynix,Open box,32.0,4800.0,Dual Kit,259.0,SODIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,129.0,SODIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,379.99,UDIMM,0
+DDR5,Corsair,Used,32.0,7200.0,Dual Kit,534.99,UDIMM,0
+DDR5,Patriot,New,32.0,6000.0,Dual Kit,411.99,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Single,149.97,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,200.0,UDIMM,0
+DDR5,Patriot,Used,16.0,6000.0,Single,245.0,Unknown,0
+DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,319.0,UDIMM,0
+DDR5,Kingston,Used,8.0,5600.0,Single,89.99,UDIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Single,620.0,UDIMM,0
+DDR5,Kingston,Used,128.0,6000.0,Bulk,3000.0,RDIMM,1
+DDR5,Crucial/Micron,Open box,32.0,5600.0,Single,554.0,UDIMM,0
+DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,G.Skill,Open box,64.0,5200.0,Dual Kit,519.99,UDIMM,0
+DDR5,Other,New,48.0,8800.0,Single,649.99,UDIMM,0
+DDR5,Mixed/Unknown,Used,608.0,5600.0,Bulk,3200.0,SODIMM,1
+DDR5,Kingston,Used,16.0,5200.0,Dual Kit,199.99,UDIMM,0
+DDR5,Corsair,Used,32.0,5600.0,Dual Kit,279.95,UDIMM,0
+DDR5,Team Group,New,32.0,6400.0,Dual Kit,500.0,UDIMM,0
+DDR5,G.Skill,Open box,32.0,6000.0,Single,425.0,UDIMM,0
+DDR5,Corsair,New,32.0,6400.0,Dual Kit,484.49,UDIMM,0
+DDR5,ADATA,Used,32.0,5600.0,Single,250.0,SODIMM,0
+DDR5,Corsair,Open box,64.0,6000.0,Dual Kit,660.0,UDIMM,0
+DDR5,Kingston,Open box,32.0,5600.0,Dual Kit,359.99,UDIMM,0
+DDR5,Corsair,New,64.0,6400.0,Dual Kit,863.49,UDIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,258.41,UDIMM,0
+DDR5,G.Skill,New,32.0,7200.0,Dual Kit,549.95,UDIMM,0
+DDR5,Samsung,For parts or not working,16.0,4800.0,Single,229.99,RDIMM,1
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,911.99,UDIMM,0
+DDR5,Mixed/Unknown,New,48.0,5600.0,Single,650.0,UDIMM,0
+DDR5,SK hynix,Open box,16.0,5600.0,Single,241.49,UDIMM,1
+DDR5,Corsair,New,32.0,5600.0,Dual Kit,350.0,UDIMM,0
+DDR5,Team Group,New,32.0,6400.0,Dual Kit,400.0,Unknown,0
+DDR5,SK hynix,Open box,16.0,5600.0,Single,650.0,RDIMM,1
+DDR5,Kingston,Open box,32.0,6000.0,Bulk,350.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,399.99,UDIMM,0
+DDR5,Mixed/Unknown,Used,16.0,5600.0,Single,189.99,UDIMM,0
+DDR5,G.Skill,Used,32.0,6400.0,Dual Kit,299.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Single,397.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Single,340.0,UDIMM,0
+DDR5,Other,New,16.0,5600.0,Single,49.99,UDIMM,0
+DDR5,Other,Used,64.0,5600.0,Bulk,679.99,Unknown,0
+DDR5,A-Tech,New,16.0,4800.0,Dual Kit,290.38,UDIMM,0
+DDR5,Samsung,Open box,16.0,5600.0,Single,625.0,UDIMM,1
+DDR5,Samsung,New,16.0,5600.0,Single,219.0,SODIMM,0
+DDR5,Corsair,New,16.0,5200.0,Dual Kit,257.0,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Single,450.0,RDIMM,1
+DDR5,Samsung,Used,32.0,5600.0,Dual Kit,350.0,UDIMM,0
+DDR5,Mixed/Unknown,New,32.0,6000.0,Dual Kit,399.99,UDIMM,0
+DDR5,Other,New,32.0,4800.0,Dual Kit,300.0,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Bulk,249.0,SODIMM,0
+DDR5,Samsung,Used,128.0,5600.0,Single,3049.99,RDIMM,1
+DDR5,Crucial/Micron,New,32.0,5600.0,Bulk,220.0,SODIMM,0
+DDR5,Corsair,Used,32.0,5600.0,Dual Kit,300.0,UDIMM,0
+DDR5,Other,Used,32.0,6000.0,Single,295.0,Unknown,0
+DDR5,Kingston,New,16.0,6000.0,Dual Kit,272.99,UDIMM,0
+DDR5,Kingston,Open box,64.0,6000.0,Dual Kit,669.99,UDIMM,0
+DDR5,Patriot,New,32.0,6000.0,Single,664.78,UDIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,270.99,UDIMM,0
+DDR5,Samsung,Open box,16.0,6400.0,Single,190.0,SODIMM,0
+DDR5,Corsair,Used,32.0,5600.0,Dual Kit,349.7,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,379.99,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,324.99,UDIMM,0
+DDR5,G.Skill,New,64.0,6400.0,Dual Kit,1009.49,UDIMM,0
+DDR5,Corsair,New,96.0,6000.0,Dual Kit,1050.0,UDIMM,0
+DDR5,Corsair,New,32.0,5600.0,Dual Kit,320.0,UDIMM,0
+DDR5,Kingston,Used,16.0,5200.0,Single,179.99,Unknown,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,389.0,UDIMM,0
+DDR5,Crucial/Micron,Open box,8.0,4800.0,Single,135.0,UDIMM,0
+DDR5,Corsair,New,96.0,7000.0,Bulk,829.99,UDIMM,0
+DDR5,Samsung,New,16.0,4800.0,Single,229.99,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,633.49,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,299.99,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Bulk,300.0,SODIMM,0
+DDR5,SK hynix,Open box,8.0,5600.0,Single,200.0,UDIMM,0
+DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Single,300.0,Unknown,0
+DDR5,G.Skill,New,16.0,6000.0,Single,283.19,UDIMM,0
+DDR5,Team Group,New,32.0,6200.0,Dual Kit,399.0,UDIMM,0
+DDR5,Team Group,Used,16.0,5600.0,Single,199.99,UDIMM,0
+DDR5,Patriot,New,48.0,6400.0,Dual Kit,495.0,UDIMM,0
+DDR5,Crucial/Micron,Used,8.0,5600.0,Single,71.23,SODIMM,0
+DDR5,Team Group,Open box,32.0,4800.0,Single,249.0,UDIMM,0
+DDR5,Samsung,Used,64.0,5600.0,Single,589.99,Unknown,0
+DDR5,Mixed/Unknown,New,32.0,4800.0,Single,850.0,RDIMM,1
+DDR5,Corsair,Open box,96.0,6400.0,Dual Kit,929.99,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,4800.0,Dual Kit,349.99,Unknown,0
+DDR5,Other,Used,32.0,4800.0,Dual Kit,200.0,SODIMM,0
+DDR5,Dell,Open box,16.0,4800.0,Single,89.99,SODIMM,0
+DDR5,Other,New,16.0,5600.0,Single,34.99,Unknown,0
+DDR5,Corsair,New,32.0,6000.0,Single,600.0,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Dual Kit,279.07,UDIMM,0
+DDR5,Kingston,Used,16.0,5200.0,Single,168.99,UDIMM,0
+DDR5,ADATA,Used,32.0,4800.0,Single,249.0,Unknown,0
+DDR5,Corsair,Used,48.0,7200.0,Dual Kit,649.99,UDIMM,0
+DDR5,Samsung,Used,96.0,5600.0,Single,2900.0,RDIMM,1
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,490.0,UDIMM,0
+DDR5,Samsung,Used,8.0,4800.0,Single,70.0,SODIMM,0
+DDR5,Crucial/Micron,Used,16.0,6400.0,Single,139.99,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,514.99,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Single,130.0,SODIMM,0
+DDR5,G.Skill,New,128.0,6000.0,Dual Kit,2099.0,UDIMM,1
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,399.0,UDIMM,0
+DDR5,G.Skill,Open box,256.0,6000.0,Dual Kit,1750.0,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,411.99,UDIMM,0
+DDR5,SK hynix,Used,32.0,4800.0,Dual Kit,239.95,SODIMM,0
+DDR5,Team Group,Used,32.0,6000.0,Dual Kit,369.99,UDIMM,0
+DDR5,G.Skill,New,32.0,5200.0,Dual Kit,358.88,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,399.0,UDIMM,0
+DDR5,Corsair,Used,16.0,4800.0,Single,120.0,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,319.99,UDIMM,0
+DDR5,Samsung,Used,32.0,5600.0,Single,259.99,SODIMM,0
+DDR5,Corsair,For parts or not working,32.0,6400.0,Single,129.94,UDIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,189.0,UDIMM,1
+DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,300.0,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,299.0,SODIMM,0
+DDR5,G.Skill,Used,48.0,5600.0,Single,409.99,UDIMM,0
+DDR5,Corsair,New,96.0,7200.0,Dual Kit,995.0,UDIMM,0
+DDR5,Corsair,New,32.0,6200.0,Dual Kit,399.99,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,155.0,SODIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,242.49,UDIMM,0
+DDR5,Corsair,Used,32.0,6400.0,Dual Kit,389.99,UDIMM,0
+DDR5,Crucial/Micron,Open box,128.0,5600.0,Dual Kit,1379.0,UDIMM,0
+DDR5,Team Group,Open box,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,Samsung,Used,8.0,5600.0,Single,54.99,SODIMM,0
+DDR5,Kingston,New,32.0,4800.0,Dual Kit,379.99,UDIMM,0
+DDR5,Samsung,Used,32.0,4800.0,Single,749.0,UDIMM,1
+DDR5,G.Skill,New,32.0,6400.0,Dual Kit,349.0,UDIMM,0
+DDR5,Corsair,New,32.0,6400.0,Single,359.99,UDIMM,0
+DDR5,SK hynix,Open box,16.0,4800.0,Single,159.0,SODIMM,0
+DDR5,Samsung,Open box,16.0,5600.0,Dual Kit,119.99,SODIMM,0
+DDR5,Corsair,Open box,64.0,5200.0,Dual Kit,455.0,UDIMM,0
+DDR5,Other,Used,16.0,5600.0,Single,175.0,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,185.25,SODIMM,0
+DDR5,Other,Open box,16.0,5600.0,Single,156.95,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,525.49,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,Kingston,New,8.0,5600.0,Single,154.16,Unknown,0
+DDR5,Samsung,Open box,32.0,4800.0,Dual Kit,309.89,SODIMM,0
+DDR5,Kingston,Open box,64.0,6000.0,Dual Kit,600.0,UDIMM,0
+DDR5,Other,New,32.0,6000.0,Dual Kit,367.77,Unknown,0
+DDR5,G.Skill,Used,48.0,8000.0,Dual Kit,499.0,UDIMM,0
+DDR5,Team Group,Used,32.0,5600.0,Dual Kit,320.0,UDIMM,0
+DDR5,ADATA,New,16.0,5600.0,Single,281.71,SODIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,325.0,UDIMM,0
+DDR5,Kingston,New,16.0,4800.0,Single,249.95,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,6400.0,Dual Kit,379.95,UDIMM,0
+DDR5,Corsair,Used,32.0,6000.0,Dual Kit,349.99,UDIMM,0
+DDR5,Other,Used,16.0,5200.0,Single,150.0,UDIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,258.41,UDIMM,0
+DDR5,Corsair,New,64.0,6600.0,Dual Kit,984.99,UDIMM,0
+DDR5,Patriot,New,32.0,6000.0,Dual Kit,429.25,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Dual Kit,124.99,SODIMM,0
+DDR5,Mixed/Unknown,Used,32.0,5600.0,Bulk,279.99,UDIMM,0
+DDR5,A-Tech,New,8.0,4800.0,Single,124.99,Unknown,0
+DDR5,Team Group,New,32.0,5600.0,Dual Kit,319.99,SODIMM,0
+DDR5,Corsair,Open box,32.0,7000.0,Dual Kit,600.0,UDIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,499.0,RDIMM,1
+DDR5,A-Tech,New,16.0,5600.0,Single,227.99,Unknown,0
+DDR5,Corsair,Open box,192.0,5200.0,Single,2047.0,UDIMM,1
+DDR5,Other,Used,16.0,6400.0,Single,124.99,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,G.Skill,New,64.0,5200.0,Single,600.0,UDIMM,0
+DDR5,Samsung,Used,256.0,4800.0,Single,4799.99,RDIMM,1
+DDR5,Crucial/Micron,Used,64.0,6400.0,Dual Kit,610.0,UDIMM,0
+DDR5,Samsung,New,16.0,4800.0,Single,150.0,SODIMM,0
+DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,420.0,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,329.95,UDIMM,0
+DDR5,Kingston,Used,64.0,4800.0,Single,1279.0,RDIMM,1
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,744.46,UDIMM,0
+DDR5,G.Skill,New,32.0,6400.0,Dual Kit,514.99,UDIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Single,329.0,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,349.99,UDIMM,0
+DDR5,Corsair,New,64.0,6800.0,Dual Kit,899.99,UDIMM,0
+DDR5,ADATA,Open box,64.0,4800.0,Single,399.99,SODIMM,0
+DDR5,Other,Open box,32.0,6400.0,Dual Kit,290.0,UDIMM,0
+DDR5,Other,New,64.0,8000.0,Single,904.73,Unknown,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Single,150.0,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Single,389.0,Unknown,0
+DDR5,Samsung,Used,32.0,4800.0,Single,315.0,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,418.95,SODIMM,0
+DDR5,Corsair,New,96.0,6000.0,Dual Kit,999.99,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,449.99,UDIMM,0
+DDR5,G.Skill,New,16.0,6400.0,Single,650.0,UDIMM,0
+DDR5,Samsung,Used,32.0,4800.0,Single,268.99,SODIMM,0
+DDR5,Patriot,New,32.0,5600.0,Dual Kit,424.79,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,494.49,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,504.99,UDIMM,0
+DDR5,ADATA,New,16.0,4800.0,Single,336.14,SODIMM,0
+DDR5,Other,New,32.0,5600.0,Single,450.0,UDIMM,0
+DDR5,ADATA,New,16.0,6400.0,Single,675.0,UDIMM,0
+DDR5,Crucial/Micron,New,64.0,4800.0,Single,620.0,SODIMM,0
+DDR5,Mixed/Unknown,New,32.0,6400.0,Dual Kit,616.99,UDIMM,0
+DDR5,G.Skill,New,32.0,5600.0,Dual Kit,394.99,UDIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Single,180.0,UDIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Dual Kit,257.99,UDIMM,0
+DDR5,Other,New,32.0,4800.0,Dual Kit,249.99,SODIMM,1
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,480.0,UDIMM,0
+DDR5,Mixed/Unknown,Used,32.0,5600.0,Single,275.0,SODIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,808.3,UDIMM,0
+DDR5,BytecRAM,New,32.0,5600.0,Single,569.95,UDIMM,0
+DDR5,G.Skill,Open box,32.0,6000.0,Dual Kit,569.95,UDIMM,0
+DDR5,SK hynix,Open box,16.0,5600.0,Single,139.49,SODIMM,0
+DDR5,Crucial/Micron,Used,32.0,5600.0,Single,305.0,SODIMM,0
+DDR5,A-Tech,New,32.0,4800.0,Dual Kit,440.98,UDIMM,0
+DDR5,Team Group,New,32.0,7200.0,Dual Kit,473.32,Unknown,0
+DDR5,Corsair,New,32.0,6400.0,Dual Kit,450.0,UDIMM,0
+DDR5,Other,Open box,32.0,6000.0,Dual Kit,320.0,UDIMM,0
+DDR5,Team Group,New,16.0,5600.0,Single,358.01,SODIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,299.99,UDIMM,0
+DDR5,Patriot,New,32.0,6000.0,Dual Kit,381.49,UDIMM,0
+DDR5,Team Group,Open box,32.0,7200.0,Dual Kit,475.0,UDIMM,0
+DDR5,Patriot,New,32.0,6000.0,Dual Kit,514.99,UDIMM,0
+DDR5,Other,Open box,16.0,5600.0,Single,156.85,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,375.0,UDIMM,0
+DDR5,Samsung,Open box,8.0,4800.0,Single,123.95,SODIMM,1
+DDR5,Kingston,Used,16.0,5200.0,Single,174.0,UDIMM,0
+DDR5,Samsung,Used,8.0,4800.0,Single,75.0,SODIMM,0
+DDR5,SK hynix,New,16.0,4800.0,Single,175.0,SODIMM,0
+DDR5,SK hynix,Used,32.0,4800.0,Dual Kit,359.99,UDIMM,1
+DDR5,Samsung,Open box,32.0,5600.0,Single,359.99,SODIMM,0
+DDR5,SK hynix,Open box,8.0,5600.0,Single,165.0,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Single,179.0,SODIMM,0
+DDR5,G.Skill,New,48.0,8000.0,Dual Kit,519.99,UDIMM,0
+DDR5,SK hynix,Open box,16.0,4800.0,Single,184.56,Unknown,0
+DDR5,Samsung,Used,16.0,4800.0,Bulk,990.0,SODIMM,0
+DDR5,SK hynix,Open box,8.0,5600.0,Single,120.0,UDIMM,0
+DDR5,A-Tech,New,8.0,5200.0,Single,120.74,UDIMM,0
+DDR5,Samsung,New,16.0,5600.0,Dual Kit,248.0,SODIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,162.0,SODIMM,0
+DDR5,Kingston,Open box,16.0,4800.0,Single,149.99,SODIMM,0
+DDR5,SK hynix,Open box,8.0,5600.0,Single,159.99,UDIMM,1
+DDR5,SK hynix,Open box,32.0,4800.0,Single,299.0,Unknown,0
+DDR5,Mixed/Unknown,Used,16.0,4800.0,Single,150.0,SODIMM,0
+DDR5,ADATA,New,16.0,4800.0,Single,200.99,SODIMM,0
+DDR5,Other,New,8.0,6400.0,Single,159.63,SODIMM,0
+DDR5,Kingston,New,32.0,5600.0,Dual Kit,348.99,SODIMM,0
+DDR5,A-Tech,New,8.0,4800.0,Single,119.99,SODIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,335.99,UDIMM,0
+DDR5,ADATA,Used,16.0,4800.0,Single,200.0,SODIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,349.99,UDIMM,0
+DDR5,Other,Used,16.0,5600.0,Single,152.85,SODIMM,0
+DDR5,Samsung,Used,32.0,5600.0,Single,949.99,RDIMM,0
+DDR5,SK hynix,Open box,8.0,5600.0,Single,79.99,SODIMM,0
+DDR5,Crucial/Micron,Open box,8.0,5600.0,Single,74.95,Unknown,0
+DDR5,Samsung,Used,32.0,5600.0,Dual Kit,329.99,Unknown,0
+DDR5,Corsair,Open box,32.0,6400.0,Dual Kit,300.0,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,219.95,UDIMM,0
+DDR5,ADATA,New,16.0,4800.0,Single,233.12,SODIMM,0
+DDR5,G.Skill,Used,32.0,5200.0,Single,265.0,UDIMM,0
+DDR5,Patriot,Used,16.0,5600.0,Single,155.95,SODIMM,0
+DDR5,Crucial/Micron,Open box,48.0,5600.0,Single,475.0,SODIMM,0
+DDR5,SK hynix,Used,32.0,6400.0,Single,900.0,RDIMM,1
+DDR5,SK hynix,Used,16.0,4800.0,Single,125.0,SODIMM,0
+DDR5,Corsair,Used,48.0,7000.0,Dual Kit,475.0,UDIMM,0
+DDR5,Other,Used,16.0,4800.0,Single,169.0,SODIMM,0
+DDR5,Samsung,Open box,32.0,5600.0,Dual Kit,299.99,SODIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Single,300.0,Unknown,0
+DDR5,Kingston,New,16.0,5600.0,Dual Kit,306.79,UDIMM,0
+DDR5,G.Skill,Used,16.0,6000.0,Single,299.99,UDIMM,0
+DDR5,Kingston,Used,16.0,5600.0,Single,179.99,Unknown,0
+DDR5,Corsair,Open box,32.0,5600.0,Dual Kit,435.0,UDIMM,0
+DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,Corsair,Open box,32.0,4800.0,Single,214.99,SODIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,472.3,UDIMM,0
+DDR5,SK hynix,Open box,16.0,5600.0,Single,566.49,RDIMM,1
+DDR5,Corsair,Open box,64.0,6000.0,Dual Kit,650.0,UDIMM,0
+DDR5,Patriot,New,32.0,5600.0,Single,664.22,UDIMM,0
+DDR5,Team Group,New,32.0,4800.0,Dual Kit,250.0,SODIMM,0
+DDR5,ADATA,Used,16.0,6000.0,Single,350.0,UDIMM,0
+DDR5,Corsair,Used,32.0,5200.0,Dual Kit,315.0,UDIMM,0
+DDR5,SK hynix,Open box,32.0,4800.0,Single,419.99,UDIMM,1
+DDR5,Other,New,64.0,5600.0,Single,590.0,SODIMM,0
+DDR5,Patriot,New,32.0,6000.0,Dual Kit,824.46,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,5600.0,Dual Kit,300.0,SODIMM,0
+DDR5,Crucial/Micron,Open box,64.0,5600.0,Dual Kit,729.99,UDIMM,0
+DDR5,Kingston,New,16.0,6000.0,Dual Kit,327.61,UDIMM,0
+DDR5,Corsair,Open box,64.0,5200.0,Dual Kit,590.0,UDIMM,0
+DDR5,Kingston,Open box,64.0,5600.0,Dual Kit,579.99,UDIMM,0
+DDR5,Corsair,New,48.0,7000.0,Dual Kit,600.0,UDIMM,0
+DDR5,Kingston,Open box,64.0,6400.0,Single,689.99,UDIMM,0
+DDR5,Crucial/Micron,Open box,16.0,4800.0,Single,508.19,RDIMM,1
+DDR5,Crucial/Micron,New,32.0,5600.0,Single,319.99,SODIMM,0
+DDR5,Kingston,New,32.0,6400.0,Dual Kit,449.0,UDIMM,0
+DDR5,Kingston,New,32.0,5600.0,Single,409.99,SODIMM,0
+DDR5,Other,New,32.0,6000.0,Single,476.8,Unknown,0
+DDR5,ADATA,New,32.0,5600.0,Bulk,299.0,SODIMM,0
+DDR5,Corsair,Used,32.0,6000.0,Single,325.0,UDIMM,0
+DDR5,Other,New,16.0,6000.0,Single,354.99,UDIMM,0
+DDR5,Kingston,Open box,32.0,5600.0,Single,319.99,UDIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,187.49,SODIMM,0
+DDR5,Crucial/Micron,Open box,32.0,6400.0,Dual Kit,369.0,UDIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,292.0,UDIMM,0
+DDR5,Samsung,Used,64.0,4800.0,Single,1299.99,RDIMM,1
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,325.0,UDIMM,0
+DDR5,G.Skill,New,16.0,5600.0,Dual Kit,270.0,UDIMM,0
+DDR5,Kingston,Open box,64.0,5600.0,Dual Kit,639.99,UDIMM,0
+DDR5,Corsair,Open box,32.0,6400.0,Dual Kit,325.0,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,399.99,UDIMM,0
+DDR5,Corsair,New,16.0,5200.0,Dual Kit,278.49,UDIMM,0
+DDR5,Dell,Open box,32.0,6400.0,Single,225.0,SODIMM,0
+DDR5,Corsair,New,32.0,6200.0,Dual Kit,500.0,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Single,224.99,UDIMM,0
+DDR5,G.Skill,New,32.0,6400.0,Dual Kit,400.0,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,504.99,UDIMM,0
+DDR5,ADATA,Used,16.0,5600.0,Single,124.95,SODIMM,0
+DDR5,Patriot,Used,24.0,6000.0,Single,299.99,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Single,120.0,SODIMM,0
+DDR5,Corsair,Open box,64.0,6400.0,Dual Kit,659.0,UDIMM,0
+DDR5,Other,Open box,32.0,5600.0,Dual Kit,299.0,Unknown,0
+DDR5,Other,New,16.0,5600.0,Single,229.99,UDIMM,0
+DDR5,Corsair,Open box,64.0,6000.0,Bulk,137.5,UDIMM,0
+DDR5,Corsair,Used,16.0,6000.0,Single,180.0,SODIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,164.95,SODIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Single,450.0,UDIMM,1
+DDR5,Kingston,Used,64.0,6000.0,Dual Kit,679.99,UDIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Single,297.49,SODIMM,0
+DDR5,Patriot,New,16.0,6000.0,Single,235.99,UDIMM,0
+DDR5,Mixed/Unknown,New,48.0,6400.0,Single,750.0,UDIMM,1
+DDR5,Other,New,32.0,4800.0,Dual Kit,399.95,Unknown,0
+DDR5,Kingston,Open box,32.0,6000.0,Dual Kit,349.0,UDIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Single,289.0,SODIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,365.75,SODIMM,0
+DDR5,Corsair,New,32.0,5600.0,Dual Kit,360.0,UDIMM,0
+DDR5,Crucial/Micron,Open box,16.0,5600.0,Single,199.49,SODIMM,0
+DDR5,Corsair,New,32.0,6400.0,Dual Kit,398.0,Unknown,0
+DDR5,SK hynix,Open box,32.0,5600.0,Single,315.85,SODIMM,0
+DDR5,Samsung,Open box,16.0,5600.0,Dual Kit,120.0,SODIMM,0
+DDR5,Team Group,New,32.0,5600.0,Dual Kit,360.0,UDIMM,0
+DDR5,Kingston,New,64.0,6400.0,Dual Kit,849.0,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,Team Group,Open box,32.0,5600.0,Single,309.85,SODIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,565.99,UDIMM,0
+DDR5,SK hynix,Used,32.0,5600.0,Single,340.58,SODIMM,0
+DDR5,OWC,Open box,32.0,5200.0,Single,485.0,SODIMM,0
+DDR5,G.Skill,New,32.0,6400.0,Dual Kit,449.99,UDIMM,0
+DDR5,Kingston,New,16.0,4800.0,Single,189.99,SODIMM,0
+DDR5,G.Skill,New,32.0,6400.0,Dual Kit,389.97,UDIMM,0
+DDR5,Corsair,New,32.0,6400.0,Dual Kit,478.99,UDIMM,0
+DDR5,G.Skill,Open box,32.0,6400.0,Dual Kit,375.0,UDIMM,0
+DDR5,SK hynix,Used,16.0,5200.0,Dual Kit,145.0,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,200.0,UDIMM,0
+DDR5,Crucial/Micron,Open box,32.0,5600.0,Single,340.0,Unknown,0
+DDR5,SK hynix,Used,32.0,4800.0,Single,690.0,RDIMM,1
+DDR5,Team Group,Open box,32.0,7200.0,Dual Kit,450.0,UDIMM,0
+DDR5,SK hynix,Used,8.0,5600.0,Single,59.99,Unknown,0
+DDR5,Other,New,16.0,5200.0,Single,150.0,Unknown,0
+DDR5,Other,Used,32.0,5200.0,Dual Kit,264.84,UDIMM,0
+DDR5,Crucial/Micron,Used,8.0,5600.0,Single,60.0,SODIMM,0
+DDR5,Samsung,Used,8.0,5600.0,Single,115.0,SODIMM,0
+DDR5,Samsung,Used,32.0,4800.0,Single,249.99,SODIMM,1
+DDR5,Samsung,Used,32.0,4800.0,Single,265.0,SODIMM,0
+DDR5,Other,New,16.0,5600.0,Single,164.75,SODIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Bulk,999.99,SODIMM,0
+DDR5,Crucial/Micron,Open box,16.0,4800.0,Single,189.99,SODIMM,0
+DDR5,Samsung,Open box,8.0,4800.0,Single,201.32,UDIMM,1
+DDR5,Other,New,16.0,5600.0,Single,149.97,SODIMM,0
+DDR5,Other,New,16.0,5600.0,Single,280.53,UDIMM,0
+DDR5,G.Skill,New,16.0,5600.0,Dual Kit,272.99,UDIMM,0
+DDR5,SK hynix,Open box,8.0,5600.0,Single,119.99,SODIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,209.99,SODIMM,0
+DDR5,Mixed/Unknown,Open box,16.0,5600.0,Single,189.99,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,4800.0,Dual Kit,120.0,SODIMM,0
+DDR5,A-Tech,Open box,16.0,5600.0,Single,150.0,SODIMM,0
+DDR5,SK hynix,Used,8.0,5600.0,Single,128.0,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,5200.0,Single,145.0,UDIMM,0
+DDR5,Samsung,New,32.0,5600.0,Dual Kit,399.0,SODIMM,0
+DDR5,SK hynix,Open box,16.0,5200.0,Single,170.49,Unknown,0
+DDR5,Crucial/Micron,Used,16.0,6000.0,Single,199.8,UDIMM,1
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,422.49,UDIMM,0
+DDR5,SK hynix,Open box,8.0,4800.0,Single,95.0,SODIMM,1
+DDR5,SK hynix,Open box,16.0,5600.0,Single,208.99,SODIMM,1
+DDR5,Dell,New,64.0,4800.0,Single,579.98,SODIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,299.95,UDIMM,0
+DDR5,Other,New,16.0,5600.0,Single,188.77,SODIMM,0
+DDR5,Kingston,Used,16.0,5200.0,Dual Kit,215.0,UDIMM,0
+DDR5,Team Group,Used,32.0,6000.0,Dual Kit,319.99,UDIMM,0
+DDR5,Mixed/Unknown,Open box,32.0,5600.0,Dual Kit,350.0,UDIMM,1
+DDR5,Team Group,Used,16.0,6000.0,Single,219.99,UDIMM,0
+DDR5,Mixed/Unknown,New,16.0,4800.0,Single,379.0,UDIMM,1
+DDR5,Crucial/Micron,New,24.0,5600.0,Single,279.99,SODIMM,0
+DDR5,Crucial/Micron,Used,8.0,5600.0,Single,79.0,SODIMM,0
+DDR5,Samsung,Open box,8.0,5600.0,Single,69.99,SODIMM,0
+DDR5,Samsung,Used,8.0,5600.0,Single,149.97,UDIMM,0
+DDR5,Crucial/Micron,Open box,24.0,5600.0,Dual Kit,275.0,SODIMM,0
+DDR5,Team Group,New,32.0,5600.0,Single,319.95,SODIMM,0
+DDR5,G.Skill,New,16.0,5600.0,Single,316.33,UDIMM,0
+DDR5,Team Group,New,16.0,6000.0,Dual Kit,555.0,UDIMM,0
+DDR5,SK hynix,New,16.0,4800.0,Single,175.0,SODIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,258.41,UDIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,719.0,UDIMM,0
+DDR5,Team Group,New,64.0,6000.0,Dual Kit,629.99,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Single,237.49,Unknown,0
+DDR5,Other,New,32.0,6000.0,Single,395.0,UDIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Dual Kit,129.99,SODIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,227.99,Unknown,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,399.49,UDIMM,0
+DDR5,Team Group,Open box,48.0,6400.0,Dual Kit,475.0,UDIMM,0
+DDR5,A-Tech,New,8.0,4800.0,Single,156.55,UDIMM,0
+DDR5,Kingston,Used,32.0,6400.0,Dual Kit,350.0,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Single,224.99,UDIMM,0
+DDR5,Samsung,Open box,16.0,6400.0,Dual Kit,179.0,SODIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,227.99,Unknown,0
+DDR5,Corsair,Open box,64.0,4800.0,Dual Kit,484.0,SODIMM,0
+DDR5,Team Group,New,16.0,6000.0,Dual Kit,303.34,UDIMM,0
+DDR5,A-Tech,New,8.0,4800.0,Single,156.55,UDIMM,0
+DDR5,SK hynix,Open box,16.0,4800.0,Single,150.0,SODIMM,0
+DDR5,Kingston,Used,16.0,5600.0,Single,155.0,SODIMM,0
+DDR5,Crucial/Micron,New,64.0,4800.0,Dual Kit,599.99,SODIMM,0
+DDR5,Crucial/Micron,Used,32.0,6000.0,Dual Kit,349.0,UDIMM,0
+DDR5,Samsung,Open box,16.0,4800.0,Single,199.99,Unknown,0
+DDR5,Team Group,Used,32.0,5600.0,Dual Kit,299.99,Unknown,0
+DDR5,Kingston,Used,8.0,5600.0,Single,55.99,Unknown,0
+DDR5,Samsung,New,8.0,5600.0,Single,65.0,SODIMM,0
+DDR5,Crucial/Micron,Used,48.0,5600.0,Single,549.0,UDIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Dual Kit,115.0,Unknown,0
+DDR5,Patriot,Used,16.0,6000.0,Single,9.99,UDIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,175.0,SODIMM,0
+DDR5,G.Skill,Used,32.0,6000.0,Single,799.99,RDIMM,1
+DDR5,Kingston,New,32.0,6000.0,Single,545.99,SODIMM,0
+DDR5,Crucial/Micron,New,16.0,4800.0,Single,259.99,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Bulk,224.99,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Single,249.99,Unknown,0
+DDR5,Kingston,New,64.0,6400.0,Dual Kit,799.0,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Single,199.49,SODIMM,0
+DDR5,Kingston,Open box,64.0,6000.0,Dual Kit,699.99,UDIMM,0
+DDR5,Samsung,Open box,32.0,5600.0,Single,429.99,UDIMM,0
+DDR5,A-Tech,New,32.0,4800.0,Dual Kit,474.98,Unknown,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Single,359.0,UDIMM,0
+DDR5,Kingston,Excellent - Refurbished,32.0,5600.0,Dual Kit,399.95,UDIMM,0
+DDR5,Team Group,New,16.0,5600.0,Dual Kit,240.0,Unknown,0
+DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,359.99,UDIMM,0
+DDR5,Samsung,Used,32.0,5600.0,Dual Kit,319.99,SODIMM,0
+DDR5,Samsung,New,32.0,4800.0,Single,349.95,SODIMM,0
+DDR5,G.Skill,Open box,32.0,6000.0,Dual Kit,399.95,UDIMM,0
+DDR5,SK hynix,Open box,32.0,4800.0,Single,419.99,UDIMM,0
+DDR5,Kingston,Open box,64.0,5600.0,Bulk,750.0,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,149.0,SODIMM,0
+DDR5,Corsair,Used,32.0,5600.0,Dual Kit,300.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,330.0,UDIMM,0
+DDR5,Patriot,New,32.0,6000.0,Dual Kit,792.46,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Single,224.99,UDIMM,0
+DDR5,A-Tech,Used,32.0,4800.0,Single,292.37,UDIMM,1
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,325.0,UDIMM,0
+DDR5,Corsair,Open box,64.0,6400.0,Dual Kit,650.0,UDIMM,0
+DDR5,Other,Used,64.0,6400.0,Dual Kit,600.0,Unknown,0
+DDR5,Dell,Used,32.0,4800.0,Single,210.0,SODIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,339.95,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Single,349.99,UDIMM,0
+DDR5,G.Skill,New,16.0,6000.0,Single,280.67,UDIMM,0
+DDR5,Samsung,Used,32.0,5600.0,Single,235.0,SODIMM,0
+DDR5,Corsair,Used,32.0,6400.0,Dual Kit,500.0,UDIMM,0
+DDR5,Team Group,Open box,64.0,6000.0,Dual Kit,619.0,UDIMM,0
+DDR5,Crucial/Micron,Open box,16.0,4800.0,Single,158.85,SODIMM,0
+DDR5,Kingston,Used,64.0,5600.0,Dual Kit,550.0,UDIMM,0
+DDR5,Mixed/Unknown,New,16.0,5200.0,Dual Kit,406.99,UDIMM,0
+DDR5,Kingston,Open box,32.0,5600.0,Dual Kit,285.0,SODIMM,0
+DDR5,Corsair,New,32.0,7200.0,Dual Kit,399.99,UDIMM,0
+DDR5,Mixed/Unknown,New,32.0,5600.0,Single,730.0,UDIMM,1
+DDR5,Team Group,New,32.0,6000.0,Single,549.98,UDIMM,0
+DDR5,A-Tech,New,32.0,5600.0,Dual Kit,455.98,Unknown,0
+DDR5,Corsair,New,32.0,6400.0,Single,499.69,UDIMM,0
+DDR5,Samsung,Open box,16.0,4800.0,Single,580.0,RDIMM,1
+DDR5,Dell,Used,32.0,4800.0,Single,225.0,SODIMM,0
+DDR5,Kingston,New,32.0,5200.0,Single,299.98,SODIMM,0
+DDR5,Crucial/Micron,Used,32.0,5600.0,Dual Kit,275.0,Unknown,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,463.49,UDIMM,0
+DDR5,Kingston,New,32.0,5600.0,Dual Kit,459.98,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Single,130.0,SODIMM,0
+DDR5,G.Skill,Open box,32.0,6000.0,Dual Kit,420.0,UDIMM,0
+DDR5,Samsung,Open box,16.0,5600.0,Single,329.99,UDIMM,1
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,376.03,SODIMM,0
+DDR5,Samsung,Open box,16.0,4800.0,Single,186.42,Unknown,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,808.3,UDIMM,0
+DDR5,Kingston,Used,32.0,6000.0,Dual Kit,300.0,UDIMM,0
+DDR5,Team Group,Open box,48.0,8200.0,Dual Kit,599.0,UDIMM,0
+DDR5,Other,New,8.0,6400.0,Single,210.49,UDIMM,0
+DDR5,G.Skill,Used,32.0,6800.0,Bulk,475.0,UDIMM,0
+DDR5,Kingston,Used,64.0,5200.0,Dual Kit,650.0,UDIMM,0
+DDR5,Other,New,16.0,5600.0,Single,221.21,SODIMM,0
+DDR5,SK hynix,New,32.0,4800.0,Single,300.0,SODIMM,0
+DDR5,Crucial/Micron,New,24.0,5600.0,Single,313.0,SODIMM,0
+DDR5,Kingston,Open box,32.0,5600.0,Single,795.0,UDIMM,1
+DDR5,Crucial/Micron,New,32.0,6400.0,Dual Kit,379.95,UDIMM,0
+DDR5,ADATA,New,32.0,5600.0,Single,319.95,SODIMM,0
+DDR5,Samsung,Used,8.0,5600.0,Single,75.0,SODIMM,0
+DDR5,Other,Used,32.0,4800.0,Dual Kit,289.85,SODIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Dual Kit,165.0,SODIMM,0
+DDR5,Team Group,Open box,32.0,4800.0,Single,359.99,Unknown,0
+DDR5,Samsung,Used,16.0,5600.0,Single,130.0,SODIMM,0
+DDR5,Other,New,32.0,6000.0,Dual Kit,485.35,Unknown,0
+DDR5,Kingston,Used,16.0,5600.0,Dual Kit,169.99,SODIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,140.0,SODIMM,0
+DDR5,Samsung,New,16.0,5600.0,Dual Kit,299.0,UDIMM,0
+DDR5,Other,New,32.0,5200.0,Single,250.0,Unknown,0
+DDR5,Kingston,New,32.0,6400.0,Dual Kit,514.99,UDIMM,0
+DDR5,Kingston,Open box,32.0,6000.0,Dual Kit,650.0,UDIMM,0
+DDR5,Samsung,Open box,16.0,5600.0,Single,249.99,UDIMM,0
+DDR5,Samsung,Used,32.0,5600.0,Dual Kit,325.0,SODIMM,0
+DDR5,Kingston,Open box,16.0,5600.0,Single,169.99,SODIMM,0
+DDR5,Corsair,Open box,48.0,7000.0,Dual Kit,464.89,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,159.0,SODIMM,0
+DDR5,Kingston,Open box,32.0,6000.0,Single,369.99,SODIMM,0
+DDR5,Crucial/Micron,New,32.0,6000.0,Dual Kit,401.99,UDIMM,0
+DDR5,Dell,Used,32.0,6400.0,Single,375.0,SODIMM,0
+DDR5,G.Skill,New,64.0,6400.0,Dual Kit,749.0,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Single,130.0,SODIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Dual Kit,327.49,Unknown,1
+DDR5,Corsair,Used,32.0,6000.0,Dual Kit,550.0,UDIMM,0
+DDR5,Team Group,New,32.0,5600.0,Dual Kit,569.99,UDIMM,1
+DDR5,G.Skill,Used,32.0,4800.0,Single,269.99,SODIMM,0
+DDR5,Team Group,New,16.0,6000.0,Dual Kit,298.5,UDIMM,0
+DDR5,Kingston,Used,16.0,5600.0,Single,150.0,Unknown,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Bulk,599.0,UDIMM,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,504.99,UDIMM,0
+DDR5,Samsung,Used,32.0,4800.0,Single,239.99,SODIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Dual Kit,120.65,SODIMM,0
+DDR5,Kingston,New,64.0,5200.0,Dual Kit,1004.49,UDIMM,0
+DDR5,Corsair,New,32.0,5600.0,Dual Kit,335.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6400.0,Dual Kit,824.62,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Single,400.0,UDIMM,0
+DDR5,Patriot,New,32.0,5600.0,Single,401.99,UDIMM,0
+DDR5,Team Group,New,32.0,6400.0,Dual Kit,450.0,UDIMM,0
+DDR5,Mixed/Unknown,Used,32.0,5600.0,Bulk,1999.99,SODIMM,0
+DDR5,Corsair,New,32.0,6400.0,Dual Kit,329.99,UDIMM,0
+DDR5,G.Skill,Used,48.0,7200.0,Dual Kit,575.0,UDIMM,0
+DDR5,Crucial/Micron,Used,32.0,5600.0,Dual Kit,275.0,Unknown,0
+DDR5,Corsair,Used,32.0,6000.0,Dual Kit,305.0,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,325.0,SODIMM,0
+DDR5,Patriot,New,64.0,6000.0,Dual Kit,745.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,450.0,UDIMM,0
+DDR5,Patriot,New,32.0,7000.0,Dual Kit,549.99,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,5600.0,Single,249.99,UDIMM,0
+DDR5,Patriot,New,32.0,6000.0,Single,453.03,UDIMM,0
+DDR5,SK hynix,Open box,16.0,4800.0,Single,171.34,Unknown,0
+DDR5,A-Tech,New,32.0,5600.0,Single,315.0,SODIMM,0
+DDR5,Corsair,Used,32.0,6000.0,Dual Kit,300.0,UDIMM,0
+DDR5,Corsair,Used,64.0,5600.0,Dual Kit,530.0,UDIMM,0
+DDR5,G.Skill,Open box,64.0,6000.0,Dual Kit,669.99,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Single,299.99,SODIMM,0
+DDR5,Patriot,New,96.0,6000.0,Single,434.99,UDIMM,0
+DDR5,Other,Used,48.0,5200.0,Single,384.95,SODIMM,0
+DDR5,Team Group,Used,32.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,Dell,New,32.0,4800.0,Single,579.95,SODIMM,0
+DDR5,Kingston,New,32.0,5600.0,Dual Kit,475.0,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,471.99,UDIMM,0
+DDR5,G.Skill,New,48.0,6400.0,Dual Kit,539.99,UDIMM,0
+DDR5,G.Skill,Used,64.0,5600.0,Dual Kit,599.0,UDIMM,0
+DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,450.0,UDIMM,0
+DDR5,Corsair,Open box,32.0,6000.0,Single,550.0,UDIMM,0
+DDR5,Mixed/Unknown,New,32.0,5600.0,Single,730.0,UDIMM,1
+DDR5,Kingston,New,32.0,5600.0,Dual Kit,789.18,UDIMM,0
+DDR5,Corsair,Open box,32.0,5600.0,Dual Kit,400.0,UDIMM,0
+DDR5,Patriot,New,32.0,7000.0,Dual Kit,549.99,UDIMM,0
+DDR5,Kingston,New,8.0,4800.0,Single,183.03,SODIMM,0
+DDR5,Corsair,Used,32.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,Kingston,New,16.0,6000.0,Single,354.99,UDIMM,0
+DDR5,SK hynix,Used,32.0,4800.0,Dual Kit,299.99,SODIMM,0
+DDR5,Dell,Open box,32.0,5200.0,Single,295.0,Unknown,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,349.0,UDIMM,0
+DDR5,Kingston,Open box,64.0,5800.0,Dual Kit,629.0,UDIMM,0
+DDR5,G.Skill,Open box,64.0,6800.0,Dual Kit,669.0,UDIMM,0
+DDR5,Arch Memory,New,16.0,4800.0,Single,120.0,SODIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Bulk,187.0,Unknown,0
+DDR5,Crucial/Micron,New,24.0,5600.0,Dual Kit,299.99,SODIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,258.41,UDIMM,0
+DDR5,G.Skill,Used,32.0,8000.0,Dual Kit,467.49,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Single,607.55,UDIMM,0
+DDR5,SK hynix,Used,32.0,4800.0,Dual Kit,220.0,SODIMM,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Dual Kit,239.99,SODIMM,0
+DDR5,Crucial/Micron,New,32.0,6400.0,Single,476.8,UDIMM,0
+DDR5,G.Skill,New,64.0,6400.0,Dual Kit,799.99,UDIMM,0
+DDR5,Kingston,Open box,64.0,5800.0,Dual Kit,674.99,SODIMM,0
+DDR5,SK hynix,Open box,8.0,5600.0,Single,89.0,SODIMM,0
+DDR5,Dell,Open box,32.0,4800.0,Single,491.02,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,6000.0,Dual Kit,399.95,UDIMM,0
+DDR5,ADATA,New,16.0,6000.0,Single,392.3,UDIMM,0
+DDR5,Mixed/Unknown,New,128.0,5600.0,Single,208.93,SODIMM,0
+DDR5,Corsair,New,32.0,6600.0,Dual Kit,559.0,UDIMM,0
+DDR5,A-Tech,Open box,32.0,4800.0,Dual Kit,299.95,SODIMM,0
+DDR5,Samsung,Used,32.0,4800.0,Single,275.0,UDIMM,0
+DDR5,Kingston,Used,16.0,6000.0,Single,316.13,UDIMM,0
+DDR5,Kingston,New,16.0,5600.0,Single,323.58,SODIMM,0
+DDR5,Patriot,New,32.0,5600.0,Single,224.99,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Single,399.99,RDIMM,1
+DDR5,G.Skill,Open box,32.0,6000.0,Dual Kit,499.0,UDIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,227.99,UDIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Dual Kit,269.98,UDIMM,0
+DDR5,Kingston,New,64.0,6000.0,Dual Kit,999.0,UDIMM,0
+DDR5,ADATA,New,16.0,6000.0,Single,262.82,UDIMM,0
+DDR5,Other,Open box,16.0,5600.0,Single,224.93,Unknown,0
+DDR5,A-Tech,New,16.0,5600.0,Single,269.99,Unknown,0
+DDR5,A-Tech,New,16.0,5600.0,Single,227.99,UDIMM,0
+DDR5,Patriot,New,32.0,5600.0,Single,471.99,UDIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Single,155.95,SODIMM,0
+DDR5,Mixed/Unknown,New,32.0,5600.0,Single,407.0,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,554.59,UDIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,227.99,Unknown,0
+DDR5,A-Tech,New,16.0,5600.0,Dual Kit,269.98,Unknown,0
+DDR5,Other,New,32.0,6000.0,Dual Kit,427.49,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,504.99,UDIMM,0
+DDR5,Samsung,Open box,16.0,5600.0,Single,179.0,SODIMM,0
+DDR5,Kingston,New,64.0,6400.0,Single,988.21,UDIMM,0
+DDR5,Patriot,Open box,64.0,6000.0,Dual Kit,575.0,UDIMM,0
+DDR5,Mixed/Unknown,Used,16.0,4800.0,Single,679.0,RDIMM,0
+DDR5,Patriot,Open box,32.0,6400.0,Dual Kit,419.95,UDIMM,0
+DDR5,Mixed/Unknown,New,128.0,5600.0,Single,3829.0,RDIMM,1
+DDR5,A-Tech,New,16.0,4800.0,Single,237.49,Unknown,0
+DDR5,G.Skill,New,32.0,6000.0,Single,320.0,UDIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,227.99,UDIMM,0
+DDR5,A-Tech,New,32.0,5600.0,Single,459.99,Unknown,0
+DDR5,Crucial/Micron,New,32.0,6000.0,Dual Kit,459.99,UDIMM,0
+DDR5,Kingston,Used,16.0,5600.0,Single,130.0,SODIMM,0
+DDR5,A-Tech,New,32.0,4800.0,Single,384.74,Unknown,0
+DDR5,Other,New,32.0,6000.0,Single,637.99,UDIMM,0
+DDR5,Other,New,64.0,6000.0,Dual Kit,769.99,UDIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Single,227.99,Unknown,0
+DDR5,SK hynix,Open box,32.0,4800.0,Single,224.99,SODIMM,1
+DDR5,Corsair,New,32.0,5600.0,Dual Kit,500.0,UDIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,453.49,UDIMM,0
+DDR5,Team Group,New,32.0,6000.0,Dual Kit,617.99,UDIMM,0
+DDR5,Team Group,Open box,32.0,5600.0,Dual Kit,399.99,UDIMM,0
+DDR5,Mixed/Unknown,New,16.0,6000.0,Dual Kit,441.99,UDIMM,0
+DDR5,Corsair,Open box,32.0,6000.0,Single,700.0,UDIMM,0
+DDR5,Other,New,32.0,4800.0,Dual Kit,315.0,SODIMM,0
+DDR5,Mixed/Unknown,New,16.0,5200.0,Dual Kit,374.99,UDIMM,0
+DDR5,Crucial/Micron,Open box,36.0,5600.0,Dual Kit,199.0,Unknown,0
+DDR5,Other,Used,48.0,7600.0,Dual Kit,500.0,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,4800.0,Dual Kit,179.95,UDIMM,0
+DDR5,Kingston,Open box,16.0,5200.0,Dual Kit,250.0,UDIMM,0
+DDR5,Other,New,32.0,6000.0,Dual Kit,460.0,UDIMM,0
+DDR5,ADATA,New,16.0,6000.0,Single,259.58,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Dual Kit,115.0,SODIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,Crucial/Micron,Open box,32.0,6000.0,Dual Kit,350.0,UDIMM,0
+DDR5,Other,New,16.0,6400.0,Single,156.11,SODIMM,0
+DDR5,Patriot,New,16.0,6000.0,Single,199.99,UDIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,937.49,UDIMM,0
+DDR5,G.Skill,New,32.0,6800.0,Dual Kit,904.54,UDIMM,0
+DDR5,Kingston,Used,16.0,6000.0,Single,300.0,Unknown,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Single,109.99,SODIMM,0
+DDR5,Team Group,Used,32.0,6000.0,Dual Kit,430.0,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,325.0,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,459.99,UDIMM,0
+DDR5,Corsair,New,32.0,5600.0,Dual Kit,380.0,SODIMM,0
+DDR5,G.Skill,Open box,64.0,6400.0,Single,599.99,UDIMM,0
+DDR5,G.Skill,New,32.0,6400.0,Single,595.67,UDIMM,0
+DDR5,G.Skill,New,32.0,6000.0,Dual Kit,571.89,UDIMM,0
+DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,325.0,Unknown,0
+DDR5,Kingston,New,32.0,6000.0,Dual Kit,566.39,UDIMM,0
+DDR5,G.Skill,Open box,32.0,4800.0,Single,350.0,SODIMM,0
+DDR5,Patriot,New,32.0,6400.0,Dual Kit,405.0,UDIMM,0
+DDR5,Samsung,Used,8.0,5600.0,Single,94.95,UDIMM,0
+DDR5,SK hynix,Open box,32.0,4800.0,Single,299.85,SODIMM,0
+DDR5,G.Skill,Used,32.0,5600.0,Single,270.0,SODIMM,0
+DDR5,Patriot,New,32.0,6000.0,Dual Kit,566.39,UDIMM,0
+DDR5,Kingston,Used,32.0,5200.0,Dual Kit,300.0,UDIMM,0
+DDR5,Dell,Used,32.0,4800.0,Single,350.0,SODIMM,0
+DDR5,Crucial/Micron,Open box,32.0,6000.0,Dual Kit,320.0,UDIMM,0
+DDR5,Other,New,32.0,6000.0,Dual Kit,300.0,SODIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Single,199.49,SODIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Dual Kit,349.98,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,4800.0,Single,200.0,SODIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Dual Kit,249.98,Unknown,0
+DDR5,A-Tech,New,16.0,5600.0,Dual Kit,269.98,Unknown,0
+DDR5,Crucial/Micron,New,32.0,6000.0,Dual Kit,310.0,UDIMM,0
+DDR5,G.Skill,New,32.0,4800.0,Dual Kit,320.0,SODIMM,0
+DDR5,SK hynix,Used,16.0,5600.0,Single,150.0,SODIMM,0
+DDR5,A-Tech,New,16.0,5600.0,Dual Kit,269.98,Unknown,0
+DDR5,A-Tech,New,16.0,4800.0,Single,237.49,Unknown,0
+DDR5,A-Tech,New,16.0,4800.0,Dual Kit,249.98,Unknown,0
+DDR5,A-Tech,New,16.0,4800.0,Single,224.99,UDIMM,0
+DDR5,Samsung,Open box,16.0,5600.0,Single,200.0,SODIMM,0
+DDR5,A-Tech,New,8.0,5600.0,Single,159.99,UDIMM,1
+DDR5,A-Tech,New,16.0,4800.0,Dual Kit,249.98,Unknown,0
+DDR5,Crucial/Micron,Used,16.0,4800.0,Dual Kit,200.0,UDIMM,0
+DDR5,Corsair,New,32.0,6400.0,Dual Kit,357.0,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,4800.0,Single,210.0,UDIMM,0
+DDR5,G.Skill,New,64.0,6000.0,Dual Kit,700.0,UDIMM,0
+DDR5,Mixed/Unknown,Open box,16.0,5600.0,Single,199.99,SODIMM,0
+DDR5,Other,Open box,16.0,4800.0,Single,158.85,SODIMM,0
+DDR5,Kingston,New,16.0,5200.0,Single,408.71,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Dual Kit,249.98,Unknown,0
+DDR5,A-Tech,New,16.0,4800.0,Dual Kit,249.98,Unknown,0
+DDR5,Kingston,Open box,64.0,5600.0,Dual Kit,629.99,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Dual Kit,249.98,Unknown,0
+DDR5,Kingston,Open box,64.0,6000.0,Dual Kit,675.0,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Dual Kit,249.98,Unknown,0
+DDR5,A-Tech,New,16.0,4800.0,Dual Kit,249.98,Unknown,0
+DDR5,Samsung,Used,32.0,4800.0,Dual Kit,255.69,SODIMM,0
+DDR5,Corsair,New,32.0,6000.0,Dual Kit,349.99,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Dual Kit,249.98,Unknown,0
+DDR5,A-Tech,New,16.0,4800.0,Single,237.49,Unknown,0
+DDR5,Patriot,New,32.0,5600.0,Dual Kit,419.99,UDIMM,0
+DDR5,Samsung,Used,16.0,5600.0,Dual Kit,150.0,SODIMM,0
