@@ -7,6 +7,7 @@
   <meta name="description" content="Estimasi harga RAM berdasarkan spesifikasi dan kondisi produk.">
   <title>RPPS — RAM Price Prediction System</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='js/form.js') }}" defer></script>
 </head>
 <body>
   <header class="site-header shell">
@@ -22,10 +23,15 @@
       <div class="hero-photo"><img src="{{ url_for('static', filename='images/ram-hero.webp') }}" alt="Modul memori DDR4 dan DDR5" fetchpriority="high"></div>
     </section>
     <section id="prediksi" class="workspace" aria-label="Form dan hasil prediksi">
-      <form class="spec-form" method="post" action="{{ url_for('web.home') }}#prediksi">
+      <form id="ram-form" class="spec-form" method="post" action="{{ url_for('web.home') }}#prediksi">
         <div class="section-title"><h2>Spesifikasi RAM</h2><span>01 / Input</span></div>
         <p class="section-description">Isi sesuai produk yang ingin kamu perkirakan harganya.</p>
-        {% if errors %}<div class="notice error" role="alert">{% for error in errors %}<p>{{ error }}</p>{% endfor %}</div>{% endif %}
+        <div class="form-tools">
+          <button class="button-secondary" type="submit" form="form-tools-action" name="action" value="example" formnovalidate>Isi contoh</button>
+          <button class="button-text" type="submit" form="form-tools-action" name="action" value="clear" formnovalidate>Kosongkan</button>
+        </div>
+        <p class="form-feedback" id="form-feedback" role="status" {% if not form_message %}hidden{% endif %}>{{ form_message }}</p>
+        {% if errors %}<div class="notice error" data-form-errors role="alert">{% for error in errors %}<p>{{ error }}</p>{% endfor %}</div>{% endif %}
         <div class="fields">
           <label>Generasi RAM
             <select name="ram_generation" required>
@@ -33,11 +39,14 @@
               {% for value in options.ram_generation %}<option value="{{ value }}" {% if values.get('ram_generation') == value %}selected{% endif %}>{{ value }}</option>{% endfor %}
             </select>
           </label>
-          <label>Merek
-            <select name="brand" required>
-              <option value="" disabled {% if not values.get('brand') %}selected{% endif %}>Pilih merek</option>
-              {% for value in options.brand %}<option value="{{ value }}" {% if values.get('brand') == value %}selected{% endif %}>{{ value }}</option>{% endfor %}
-            </select>
+          <label class="brand-field">Merek
+            <input name="brand" type="text" list="brand-options" autocomplete="off" placeholder="Ketik nama merek" value="{{ values.get('brand', '') }}" aria-describedby="brand-hint" required>
+            <datalist id="brand-options">
+              {% for value in options.brand %}<option value="{{ value }}"></option>{% endfor %}
+            </datalist>
+            <ul class="brand-matches" id="brand-matches" role="listbox" aria-label="Saran merek" hidden></ul>
+            <span class="brand-empty" id="brand-empty" role="status" hidden>Merek tidak ditemukan. Coba nama lain.</span>
+            <small id="brand-hint">Ketik untuk mencari. Kosongkan teks untuk melihat semua merek.</small>
           </label>
           <label>Kapasitas total <span class="unit">GB</span>
             <input name="capacity_gb" type="number" min="0.01" step="any" placeholder="Contoh: 32" value="{{ values.get('capacity_gb', '') }}" required>
@@ -66,13 +75,24 @@
             
           </label>
         </div>
-        <div class="form-actions"><button type="submit">Cek estimasi <span aria-hidden="true">→</span></button><span>Semua kolom wajib diisi.</span></div>
+        <div class="form-actions"><button type="submit" name="action" value="predict">Cek estimasi <span aria-hidden="true">→</span></button><span>Semua kolom wajib diisi.</span></div>
       </form>
+      <form id="form-tools-action" method="post" action="{{ url_for('web.home') }}#prediksi" hidden></form>
       <aside class="results" aria-labelledby="result-title">
         <div class="section-title"><h2 id="result-title">Estimasi harga</h2><span>02 / Hasil</span></div>
         <p class="section-description">Satu estimasi, dalam dua mata uang.</p>
-        <div class="currency-result primary-result"><h3>Rupiah <span>IDR</span></h3><p class="price">{{ price_idr if price_idr is not none else '—' }}</p></div>
-        <div class="currency-result"><h3>Dolar AS <span>USD</span></h3><p class="price price-secondary">{{ price_usd if price_usd is not none else '—' }}</p></div>
+        <section class="spec-summary" aria-labelledby="summary-title">
+          <h3 id="summary-title">RAM yang dipilih</h3>
+          <p class="summary-headline" data-summary-headline>{% if values.get('brand') or values.get('ram_generation') or values.get('capacity_gb') %}{{ values.get('brand') or 'Merek belum dipilih' }} · {{ values.get('ram_generation') or 'Generasi belum dipilih' }} · {{ (values.get('capacity_gb') ~ ' GB') if values.get('capacity_gb') else 'Kapasitas belum diisi' }}{% else %}Belum ada spesifikasi{% endif %}</p>
+          <dl>
+            <div><dt>Kecepatan</dt><dd data-summary="bus_speed_mhz">{{ (values.get('bus_speed_mhz') ~ ' MHz') if values.get('bus_speed_mhz') else '—' }}</dd></div>
+            <div><dt>Kondisi</dt><dd data-summary="condition">{{ condition_labels.get(values.get('condition'), '—') }}</dd></div>
+            <div><dt>Paket</dt><dd data-summary="unit_type">{{ unit_labels.get(values.get('unit_type'), '—') }}</dd></div>
+            <div><dt>Bulk / server</dt><dd data-summary="is_bulk_server">{{ ('Ya' if values.get('is_bulk_server') == '1' else 'Tidak') if values.get('is_bulk_server') in ['0', '1'] else '—' }}</dd></div>
+          </dl>
+        </section>
+        <div class="currency-result primary-result"><h3>Rupiah <span>IDR</span></h3><p class="price" data-price>{{ price_idr if price_idr is not none else '—' }}</p></div>
+        <div class="currency-result"><h3>Dolar AS <span>USD</span></h3><p class="price price-secondary" data-price>{{ price_usd if price_usd is not none else '—' }}</p></div>
         <div class="exchange-info">
           {% if quote %}
           <p class="exchange-value">1 USD = {{ formatted_rate }}</p>
@@ -80,7 +100,7 @@
           {% if quote.stale %}<p class="exchange-warning">Kurs belum berhasil diperbarui. Menggunakan kurs terakhir yang tersimpan.</p>{% endif %}
           {% else %}<p>Kurs belum bisa dimuat. Konversi rupiah tersedia setelah koneksi ke layanan kurs kembali normal.</p>{% endif %}
         </div>
-        <div class="notice" role="status">
+        <div class="notice" data-result-notice role="status">
           {% if price_usd is not none %}
           <strong>Estimasi harga RAM.</strong><p>Nilai rupiah merupakan konversi dari estimasi USD{% if quote %} menggunakan kurs di atas{% endif %}. Harga toko dapat berbeda.</p>
           {% elif submitted %}<strong>Spesifikasi sudah diisi.</strong><p>Model belum terhubung, jadi harga belum bisa dihitung. Input kamu tetap ada di form.</p>
@@ -152,5 +172,6 @@
     </section>
   </main>
   <footer class="shell"><span>RPPS · RAM Price Prediction System</span><span>Data: E-Commerce RAM Pricing Intelligence 2026 · Tugas Besar ML</span></footer>
+  <script type="application/json" id="example-values">{{ example_values | tojson }}</script>
 </body>
 </html>

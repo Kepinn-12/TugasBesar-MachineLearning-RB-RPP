@@ -16,6 +16,12 @@ CONDITION_LABELS = {
     "For parts or not working": "Tidak berfungsi / untuk suku cadang",
 }
 UNIT_LABELS = {"Single": "Satu keping", "Dual Kit": "Paket dua keping", "Bulk": "Paket banyak keping"}
+# Product specifications from an actual CSV listing; no price is used.
+EXAMPLE_VALUES = {
+    "ram_generation": "DDR4", "brand": "Corsair", "capacity_gb": "16",
+    "bus_speed_mhz": "3200", "condition": "New", "unit_type": "Dual Kit",
+    "is_bulk_server": "0",
+}
 
 
 def load_dataset_options():
@@ -38,11 +44,21 @@ OPTIONS, LISTING_COUNT, CATEGORY_COUNTS = load_dataset_options()
 
 @web.route("/", methods=["GET", "POST"])
 def home():
-    values = request.form if request.method == "POST" else {}
+    action = request.form.get("action", "predict")
+    values = request.form.to_dict() if request.method == "POST" else {}
+    form_message = ""
+    if request.method == "POST" and action == "example":
+        values = EXAMPLE_VALUES.copy()
+        form_message = "Contoh dari dataset sudah diisi. Kamu bisa mengubahnya sebelum mengecek estimasi."
+    elif request.method == "POST" and action == "clear":
+        values = {}
+        form_message = "Semua isian sudah dikosongkan."
     errors = []
-    submitted = request.method == "POST"
+    submitted = request.method == "POST" and action not in ("example", "clear")
     if submitted:
-        if any(values.get(field) not in allowed for field, allowed in OPTIONS.items()):
+        if values.get("brand") not in OPTIONS["brand"]:
+            errors.append("Pilih merek dari daftar saran yang muncul saat kamu mengetik.")
+        if any(values.get(field) not in allowed for field, allowed in OPTIONS.items() if field != "brand"):
             errors.append("Pilih semua kategori dari pilihan yang tersedia.")
         for field in ("capacity_gb", "bus_speed_mhz"):
             try:
@@ -77,4 +93,5 @@ def home():
         price_usd=price_usd, price_idr=price_idr, quote=quote,
         formatted_rate=format_idr(quote.rate) if quote else None,
         category_counts=CATEGORY_COUNTS,
+        example_values=EXAMPLE_VALUES, form_message=form_message,
     ), 400 if errors else 200
