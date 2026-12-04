@@ -35,7 +35,7 @@ Buka http://127.0.0.1:5000 dan biarkan terminal berjalan. Jika `.venv` sudah ada
 - `webapp/routes.py`: route halaman, kategori CSV, dan validasi input.
 - `webapp/templates/index.html`: form dan satu panel estimasi dalam USD serta IDR.
 - `webapp/static/css/style.css`: tampilan gelap dan layout responsif.
-- `webapp/static/images/ram-hero.webp`: gambar referensi RAM.
+- `webapp/static/images/ram-hero.webp`: gambar pembuka RAM.
 - `data/ram_pricing_intelligence_2026.csv`: dataset mentah, 2.899 listing pada salinan saat ini.
 
 ## Persiapan integrasi
