@@ -32,50 +32,60 @@
         </div>
         <p class="form-feedback" id="form-feedback" role="status" {% if not form_message %}hidden{% endif %}>{{ form_message }}</p>
         {% if errors %}<div class="notice error" data-form-errors role="alert">{% for error in errors %}<p>{{ error }}</p>{% endfor %}</div>{% endif %}
+        {% macro input_error(name) %}
+        <small class="field-error" id="error-{{ name }}" data-field-error="{{ name }}" {% if not field_errors.get(name) %}hidden{% endif %}>{{ field_errors.get(name, '') }}</small>
+        {% endmacro %}
         <div class="fields">
           <label>Generasi RAM
-            <select name="ram_generation" required>
+            <select name="ram_generation" required aria-describedby="error-ram_generation" aria-invalid="{{ 'true' if field_errors.get('ram_generation') else 'false' }}">
               <option value="" disabled {% if not values.get('ram_generation') %}selected{% endif %}>Pilih generasi</option>
               {% for value in options.ram_generation %}<option value="{{ value }}" {% if values.get('ram_generation') == value %}selected{% endif %}>{{ value }}</option>{% endfor %}
             </select>
+          {{ input_error('ram_generation') }}
           </label>
           <label class="brand-field">Merek
-            <input name="brand" type="text" list="brand-options" autocomplete="off" placeholder="Ketik nama merek" value="{{ values.get('brand', '') }}" aria-describedby="brand-hint" required>
+            <input name="brand" type="text" list="brand-options" autocomplete="off" placeholder="Ketik nama merek" value="{{ values.get('brand', '') }}" aria-describedby="brand-hint error-brand" required aria-invalid="{{ 'true' if field_errors.get('brand') else 'false' }}">
             <datalist id="brand-options">
               {% for value in options.brand %}<option value="{{ value }}"></option>{% endfor %}
             </datalist>
             <ul class="brand-matches" id="brand-matches" role="listbox" aria-label="Saran merek" hidden></ul>
             <span class="brand-empty" id="brand-empty" role="status" hidden>Merek tidak ditemukan. Coba nama lain.</span>
             <small id="brand-hint">Ketik untuk mencari. Kosongkan teks untuk melihat semua merek.</small>
+          {{ input_error('brand') }}
           </label>
           <label>Kapasitas total <span class="unit">GB</span>
-            <input name="capacity_gb" type="number" min="1" step="1" placeholder="Contoh: 32" value="{{ values.get('capacity_gb', '') }}" required>
+            <input name="capacity_gb" type="number" min="1" step="1" placeholder="Contoh: 32" value="{{ values.get('capacity_gb', '') }}" required aria-describedby="error-capacity_gb" aria-invalid="{{ 'true' if field_errors.get('capacity_gb') else 'false' }}">
             <small>Contoh: 2 keping × 8 GB = 16 GB.</small>
+          {{ input_error('capacity_gb') }}
           </label>
           <label>Kecepatan bus <span class="unit">MHz</span>
-            <input name="bus_speed_mhz" type="number" min="1" step="1" placeholder="Contoh: 3200" value="{{ values.get('bus_speed_mhz', '') }}" required>
+            <input name="bus_speed_mhz" type="number" min="1" step="1" placeholder="Contoh: 3200" value="{{ values.get('bus_speed_mhz', '') }}" required aria-describedby="error-bus_speed_mhz" aria-invalid="{{ 'true' if field_errors.get('bus_speed_mhz') else 'false' }}">
+          {{ input_error('bus_speed_mhz') }}
           </label>
           <label>Kondisi barang
-            <select name="condition" required>
+            <select name="condition" required aria-describedby="error-condition" aria-invalid="{{ 'true' if field_errors.get('condition') else 'false' }}">
               <option value="" disabled {% if not values.get('condition') %}selected{% endif %}>Pilih kondisi</option>
               {% for value in options.condition %}<option value="{{ value }}" {% if values.get('condition') == value %}selected{% endif %}>{{ condition_labels.get(value, value) }}</option>{% endfor %}
             </select>
+          {{ input_error('condition') }}
           </label>
           <label>Jenis paket
-            <select name="unit_type" required>
+            <select name="unit_type" required aria-describedby="error-unit_type" aria-invalid="{{ 'true' if field_errors.get('unit_type') else 'false' }}">
               <option value="" disabled {% if not values.get('unit_type') %}selected{% endif %}>Pilih paket</option>
               {% for value in options.unit_type %}<option value="{{ value }}" {% if values.get('unit_type') == value %}selected{% endif %}>{{ unit_labels.get(value, value) }}</option>{% endfor %}
             </select>
+          {{ input_error('unit_type') }}
           </label>
           <label class="full-width">Kategori tambahan: bulk / server
-            <select name="is_bulk_server" required>
+            <select name="is_bulk_server" required aria-describedby="error-is_bulk_server" aria-invalid="{{ 'true' if field_errors.get('is_bulk_server') else 'false' }}">
               <option value="" disabled {% if not values.get('is_bulk_server') %}selected{% endif %}>Pilih kategori</option>
               {% for value in options.is_bulk_server %}<option value="{{ value }}" {% if values.get('is_bulk_server') == value %}selected{% endif %}>{{ 'Ya' if value == '1' else 'Tidak' }}</option>{% endfor %}
             </select>
             
+          {{ input_error('is_bulk_server') }}
           </label>
         </div>
-        <div class="form-actions"><button type="submit" name="action" value="predict">Cek estimasi <span aria-hidden="true">→</span></button><span>Semua kolom wajib diisi.</span></div>
+        <div class="form-actions"><button type="submit" name="action" value="predict" data-predict-button><span class="loading-spinner" aria-hidden="true"></span><span data-submit-label>Cek estimasi</span><span data-submit-arrow aria-hidden="true">→</span></button><span>Semua kolom wajib diisi.</span></div>
       </form>
       <form id="form-tools-action" method="post" action="{{ url_for('web.home') }}#prediksi" hidden></form>
       <aside class="results" aria-labelledby="result-title">
@@ -103,12 +113,18 @@
         <div class="notice" data-result-notice role="status">
           {% if price_usd is not none %}
           <strong>Estimasi harga RAM.</strong><p>Nilai rupiah merupakan konversi dari estimasi USD{% if quote %} menggunakan kurs di atas{% endif %}. Harga toko dapat berbeda.</p>
-          {% elif submitted %}<strong>Spesifikasi sudah diisi.</strong><p>Model belum terhubung, jadi harga belum bisa dihitung. Input kamu tetap ada di form.</p>
-          {% else %}<strong>Model sedang disiapkan.</strong><p>Estimasi akan tersedia setelah model pilihan tim selesai dihubungkan.</p>{% endif %}
+          {% else %}<p>Model belum terhubung</p>{% endif %}
         </div>
       </aside>
     </section>
 
+
+    <section class="history-section" aria-labelledby="history-title" hidden>
+      <div class="history-heading"><div><h2 id="history-title">Prediksi terakhir</h2><p>Lima hasil terakhir di browser ini. Harga dan kurs mengikuti waktu prediksi.</p></div><button type="button" class="button-text" id="clear-history" hidden>Hapus riwayat</button></div>
+      <p id="history-empty" class="history-empty">Model belum terhubung</p>
+      <ul id="history-list" class="history-list"></ul>
+      <p id="history-status" class="history-empty" role="status" hidden></p>
+    </section>
 
     <section class="help-section" aria-labelledby="help-title">
       <div class="help-heading"><h2 id="help-title">Bingung dengan istilahnya?</h2><p>Klik bagian yang ingin kamu pahami.</p></div>
@@ -172,6 +188,7 @@
     </section>
   </main>
   <footer class="shell"><span>RPPS · RAM Price Prediction System</span><span>Data: E-Commerce RAM Pricing Intelligence 2026 · Tugas Besar ML</span></footer>
+  <script type="application/json" id="history-record">{{ history_record | tojson }}</script>
   <script type="application/json" id="example-values">{{ example_values | tojson }}</script>
 </body>
 </html>

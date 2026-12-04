@@ -14,6 +14,70 @@
   const emptyMatches = document.querySelector('#brand-empty');
   let visibleBrands = [];
   let activeIndex = -1;
+  const predictButton = form.querySelector('[data-predict-button]');
+  const submitLabel = predictButton.querySelector('[data-submit-label]');
+  const touched = new Set(fields.filter(field => field.getAttribute('aria-invalid') === 'true').map(field => field.name));
+  let busy = false;
+  // Native browser validation remains available when JavaScript is disabled.
+  form.noValidate = true;
+
+  function fieldMessage(field) {
+    const value = field.value.trim();
+    const messages = {
+      ram_generation: 'Pilih generasi RAM.', brand: 'Pilih merek dari daftar saran.',
+      condition: 'Pilih kondisi barang.', unit_type: 'Pilih jenis paket.',
+      is_bulk_server: 'Pilih kategori bulk / server.',
+    };
+    if (field.type === 'number') {
+      const number = Number(value);
+      if (!value || field.validity.badInput || !Number.isFinite(number) || !Number.isInteger(number) || number <= 0) {
+        return `${field.name === 'capacity_gb' ? 'Kapasitas' : 'Kecepatan'} harus berupa bilangan bulat lebih besar dari nol.`;
+      }
+    } else if (!value || (field === brand && !allowedBrands.has(value))) {
+      return messages[field.name];
+    }
+    return '';
+  }
+
+  function validateField(field) {
+    const message = fieldMessage(field);
+    const error = form.querySelector(`[data-field-error="${field.name}"]`);
+    error.textContent = message;
+    error.hidden = !message;
+    field.setAttribute('aria-invalid', String(Boolean(message)));
+    return !message;
+  }
+
+  function setBusy(value) {
+    busy = value;
+    form.setAttribute('aria-busy', String(value));
+    predictButton.setAttribute('aria-busy', String(value));
+    predictButton.disabled = value;
+    form.querySelectorAll('.form-tools button').forEach(button => { button.disabled = value; });
+    submitLabel.textContent = value ? 'Menghitung…' : 'Cek estimasi';
+  }
+
+  form.addEventListener('submit', event => {
+    if (busy) { event.preventDefault(); return; }
+    const invalid = fields.filter(field => { touched.add(field.name); return !validateField(field); });
+    if (invalid.length) {
+      event.preventDefault();
+      showFeedback('Periksa kolom yang ditandai sebelum melanjutkan.');
+      invalid[0].focus();
+      return;
+    }
+    closeBrands();
+    setBusy(true);
+    showFeedback('Menghitung estimasi, mohon tunggu.');
+  });
+  // Restore the button when returning through browser back/forward cache.
+  window.addEventListener('pageshow', () => setBusy(false));
+  fields.forEach(field => field.addEventListener('blur', () => {
+    if (field.value || touched.has(field.name)) {
+      touched.add(field.name);
+      validateField(field);
+    }
+  }));
 
   // Use our own suggestions so they also appear in embedded browsers.
   brand.removeAttribute('list');
@@ -59,6 +123,7 @@
     brand.value = visibleBrands[index];
     closeBrands();
     updateBrandValidity();
+    if (touched.has('brand')) validateField(brand);
     updateSummary();
     clearOldPrice();
     showFeedback('');
@@ -130,6 +195,13 @@
 
   function hideErrors() {
     form.querySelector('[data-form-errors]')?.remove();
+    touched.clear();
+    fields.forEach(field => {
+      field.setAttribute('aria-invalid', 'false');
+      const error = form.querySelector(`[data-field-error="${field.name}"]`);
+      error.hidden = true;
+      error.textContent = '';
+    });
   }
 
   // The buttons also work through Flask when JavaScript is unavailable.
@@ -144,7 +216,7 @@
       clearOldPrice();
       hideErrors();
       if (!hasPrice) {
-        notice.textContent = 'Model sedang disiapkan. Estimasi akan tersedia setelah model pilihan tim selesai dihubungkan.';
+        notice.textContent = 'Model belum terhubung';
       }
       showFeedback(useExample
         ? 'Contoh dari dataset sudah diisi. Kamu bisa mengubahnya sebelum mengecek estimasi.'
@@ -152,16 +224,109 @@
     });
   });
 
-  form.addEventListener('input', () => {
+  form.addEventListener('input', event => {
     updateBrandValidity();
+    if (touched.has(event.target.name)) validateField(event.target);
     updateSummary();
     clearOldPrice();
     showFeedback('');
   });
-  form.addEventListener('change', () => {
+  form.addEventListener('change', event => {
+    if (touched.has(event.target.name)) validateField(event.target);
     updateSummary();
     clearOldPrice();
   });
   updateBrandValidity();
   updateSummary();
+
+  // A small local history: no account, database, or extra API is required.
+  const historySection = document.querySelector('.history-section');
+  const historyList = document.querySelector('#history-list');
+  const historyEmpty = document.querySelector('#history-empty');
+  const historyStatus = document.querySelector('#history-status');
+  const clearHistory = document.querySelector('#clear-history');
+  const storageKey = 'rpps-predictions-v1';
+  let history = [];
+
+  function validRecord(record) {
+    return record && typeof record.id === 'string' && typeof record.price_usd === 'string'
+      && (record.price_idr === null || typeof record.price_idr === 'string')
+      && Number.isFinite(Date.parse(record.created_at)) && record.inputs
+      && fields.every(field => ['string', 'number'].includes(typeof record.inputs[field.name]));
+  }
+
+  function storageMessage() {
+    historyStatus.textContent = 'Riwayat belum bisa disimpan di browser ini. Form tetap bisa digunakan.';
+    historyStatus.hidden = false;
+  }
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey) || '[]');
+    history = Array.isArray(saved) ? saved.filter(validRecord).slice(0, 5) : [];
+  } catch { storageMessage(); }
+
+  function saveHistory() {
+    try { localStorage.setItem(storageKey, JSON.stringify(history)); }
+    catch { storageMessage(); }
+  }
+
+  function renderHistory() {
+    historySection.hidden = false;
+    historyList.replaceChildren();
+    historyEmpty.hidden = history.length > 0;
+    clearHistory.hidden = history.length === 0;
+    history.forEach(record => {
+      const item = document.createElement('li');
+      const content = document.createElement('div');
+      const title = document.createElement('p');
+      title.className = 'history-title';
+      title.textContent = `${record.inputs.brand} · ${record.inputs.ram_generation} · ${record.inputs.capacity_gb} GB`;
+      const prices = document.createElement('p');
+      prices.className = 'history-prices';
+      prices.textContent = `${record.price_idr || 'Rupiah belum tersedia'} · ${record.price_usd}`;
+      const date = document.createElement('p');
+      date.className = 'history-date';
+      date.textContent = new Date(record.created_at).toLocaleString('id-ID')
+        + (record.rate_date ? ` · Kurs ${record.rate_date}` : '');
+      content.append(title, prices, date);
+      const reuse = document.createElement('button');
+      reuse.type = 'button';
+      reuse.className = 'button-secondary';
+      reuse.textContent = 'Gunakan lagi';
+      reuse.addEventListener('click', () => {
+        fields.forEach(field => { field.value = String(record.inputs[field.name]); });
+        closeBrands();
+        hideErrors();
+        updateBrandValidity();
+        updateSummary();
+        clearOldPrice();
+        showFeedback('Spesifikasi dari riwayat sudah diisi. Klik Cek estimasi untuk menghitung dengan kurs terbaru yang tersedia.');
+        form.scrollIntoView({ behavior: 'auto', block: 'start' });
+      });
+      item.append(content, reuse);
+      historyList.append(item);
+    });
+  }
+
+  const currentRecord = JSON.parse(document.querySelector('#history-record').textContent);
+  if (validRecord(currentRecord)) {
+    const latest = history[0];
+    const sameResult = latest && JSON.stringify(latest.inputs) === JSON.stringify(currentRecord.inputs)
+      && latest.price_usd === currentRecord.price_usd && latest.price_idr === currentRecord.price_idr
+      && latest.rate_date === currentRecord.rate_date;
+    if (!history.some(record => record.id === currentRecord.id) && !sameResult) {
+      history = [currentRecord, ...history].slice(0, 5);
+      saveHistory();
+    }
+  }
+  clearHistory.addEventListener('click', () => {
+    history = [];
+    saveHistory();
+    renderHistory();
+    if (historyStatus.hidden) {
+      historyStatus.textContent = 'Riwayat sudah dihapus.';
+      historyStatus.hidden = false;
+    }
+  });
+  renderHistory();
 })();
