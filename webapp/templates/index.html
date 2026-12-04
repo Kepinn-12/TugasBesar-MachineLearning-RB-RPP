@@ -28,11 +28,18 @@
             <h1 id="page-title">Tahu harga RAM<br><span>sebelum membeli.</span></h1>
             <p class="hero-description">Masukkan spesifikasi RAM untuk melihat estimasi harga listing berdasarkan data pasar.</p>
           </div>
-          <div class="hero-mark" aria-hidden="true">
-            <span class="hero-mark-ring ring-one"></span>
-            <span class="hero-mark-ring ring-two"></span>
-            <span class="hero-mark-core">RAM<br><b>↗</b></span>
-            <span class="hero-mark-label">SPEC IN<br>PRICE OUT</span>
+          <div class="hero-visual">
+            <canvas class="atom-canvas hero-canvas" id="hero-atom" aria-hidden="true"></canvas>
+            <ul class="orbit-legend" aria-label="Label elektron pada visual atom">
+              <li><span class="legend-dot ddr3"></span>DDR3</li>
+              <li><span class="legend-dot ddr4"></span>DDR4</li>
+              <li><span class="legend-dot ddr5"></span>DDR5</li>
+            </ul>
+            <div class="hero-specs" role="group" aria-label="Spesifikasi pilihan">
+              <span><b data-hero-generation>DDR4</b> generation</span>
+              <span><b data-hero-capacity>—</b> GB capacity</span>
+              <span><b data-hero-speed>—</b> MHz bus</span>
+            </div>
           </div>
         </section>
 
@@ -46,57 +53,84 @@
               <span class="required-note"><i>*</i> wajib diisi</span>
             </div>
 
+            {% set flashed_messages = get_flashed_messages(with_categories=true) %}
             <div class="flash-stack" aria-live="polite">
-              {% for category, message in get_flashed_messages(with_categories=true) %}
+              {% for category, message in flashed_messages %}
                 <div class="notice notice-{{ category }}" role="alert">{{ message }}</div>
               {% endfor %}
             </div>
 
             <form action="{{ url_for('web.predict') }}" method="post" id="prediction-form">
+              {% for category, message in flashed_messages %}
+                {% if category == 'error' and ('model' in (message|lower) or 'pipeline' in (message|lower)) %}
+                  <div class="model-status" id="model-status" role="status">
+                    <span class="status-mark" aria-hidden="true">!</span>
+                    <span>{{ message }}</span>
+                    <button class="status-dismiss" type="button" aria-label="Tutup status model" data-dismiss-status>×</button>
+                  </div>
+                {% endif %}
+              {% endfor %}
+
               <div class="form-grid">
-                <label class="field">
-                  <span class="field-label">Generasi RAM <i>*</i></span>
-                  <span class="select-wrap"><select name="ram_generation" required>
-                    <option value="">Pilih generasi</option>
-                    {% for item in generations %}<option value="{{ item }}" {% if form_data.get('ram_generation') == item %}selected{% endif %}>{{ item }}</option>{% endfor %}
-                  </select><span class="select-chevron" aria-hidden="true">⌄</span></span>
-                </label>
+                <fieldset class="field choice-field">
+                  <legend class="field-label">Generasi RAM <i>*</i></legend>
+                  <div class="segmented-control generation-options" role="radiogroup" aria-label="Generasi RAM">
+                    {% for item in generations %}
+                      <label class="segment-option">
+                        <input type="radio" name="ram_generation" value="{{ item }}" {% if form_data.get('ram_generation') == item %}checked{% endif %} required>
+                        <span>{{ item }}</span>
+                      </label>
+                    {% endfor %}
+                  </div>
+                </fieldset>
 
-                <label class="field">
-                  <span class="field-label">Merek <i>*</i></span>
-                  <input name="brand" type="text" maxlength="100" placeholder="Contoh: Kingston" value="{{ form_data.get('brand', '') }}" required>
-                </label>
+                <div class="field">
+                  <label class="field-label" for="brand">Merek <i>*</i></label>
+                  <input id="brand" name="brand" type="text" maxlength="100" placeholder="Contoh: Kingston" value="{{ form_data.get('brand', '') }}" autocomplete="organization" required>
+                </div>
 
-                <label class="field">
-                  <span class="field-label">Kondisi <i>*</i></span>
-                  <span class="select-wrap"><select name="condition" required>
+                <div class="field">
+                  <label class="field-label" for="condition">Kondisi <i>*</i></label>
+                  <span class="select-wrap"><select id="condition" name="condition" required>
                     <option value="">Pilih kondisi</option>
                     {% for item in conditions %}<option value="{{ item }}" {% if form_data.get('condition') == item %}selected{% endif %}>{{ item }}</option>{% endfor %}
                   </select><span class="select-chevron" aria-hidden="true">⌄</span></span>
-                </label>
+                </div>
 
-                <label class="field">
-                  <span class="field-label">Kapasitas <i>*</i></span>
-                  <span class="input-unit"><input name="capacity_gb" type="number" min="0.1" max="1024" step="any" placeholder="Contoh: 32" value="{{ form_data.get('capacity_gb', '') }}" required><span>GB</span></span>
-                </label>
+                <div class="field">
+                  <label class="field-label" for="capacity-gb">Kapasitas <i>*</i></label>
+                  <span class="input-unit"><input id="capacity-gb" name="capacity_gb" type="number" min="0.1" max="1024" step="any" placeholder="Contoh: 32" value="{{ form_data.get('capacity_gb', '') }}" inputmode="decimal" required><span>GB</span></span>
+                  <div class="quick-picks" aria-label="Pilihan cepat kapasitas">
+                    <span class="quick-picks-label">GB</span>
+                    {% for value in [8, 16, 32, 64] %}<button type="button" class="quick-pick" data-preset-for="capacity_gb" data-value="{{ value }}">{{ value }}</button>{% endfor %}
+                  </div>
+                </div>
 
-                <label class="field">
-                  <span class="field-label">Kecepatan bus <small>opsional</small></span>
-                  <span class="input-unit"><input name="bus_speed_mhz" type="number" min="1" max="9000" step="any" placeholder="Contoh: 6000" value="{{ form_data.get('bus_speed_mhz', '') }}"><span>MHz</span></span>
-                </label>
+                <div class="field">
+                  <label class="field-label" for="bus-speed">Kecepatan bus <small>opsional</small></label>
+                  <span class="input-unit"><input id="bus-speed" name="bus_speed_mhz" type="number" min="0.1" max="9000" step="any" placeholder="Contoh: 6000" value="{{ form_data.get('bus_speed_mhz', '') }}" inputmode="decimal"><span>MHz</span></span>
+                  <div class="quick-picks" aria-label="Pilihan cepat kecepatan bus">
+                    <span class="quick-picks-label">MHz</span>
+                    {% for value in [3200, 4800, 6000] %}<button type="button" class="quick-pick" data-preset-for="bus_speed_mhz" data-value="{{ value }}">{{ value }}</button>{% endfor %}
+                  </div>
+                </div>
 
-                <label class="field">
-                  <span class="field-label">Konfigurasi <i>*</i></span>
-                  <span class="select-wrap"><select name="unit_type" required>
-                    <option value="">Pilih konfigurasi</option>
-                    {% for item in unit_types %}<option value="{{ item }}" {% if form_data.get('unit_type') == item %}selected{% endif %}>{{ item }}</option>{% endfor %}
-                  </select><span class="select-chevron" aria-hidden="true">⌄</span></span>
-                </label>
+                <fieldset class="field choice-field">
+                  <legend class="field-label">Konfigurasi <i>*</i></legend>
+                  <div class="segmented-control unit-options" role="radiogroup" aria-label="Konfigurasi RAM">
+                    {% for item in unit_types %}
+                      <label class="segment-option">
+                        <input type="radio" name="unit_type" value="{{ item }}" {% if form_data.get('unit_type') == item %}checked{% endif %} required>
+                        <span>{{ item }}</span>
+                      </label>
+                    {% endfor %}
+                  </div>
+                </fieldset>
               </div>
 
               <div class="form-footer">
                 <p><span class="info-icon" aria-hidden="true">i</span> Estimasi mengacu pada harga listing dalam dataset, bukan harga transaksi final.</p>
-                <button class="submit-button" type="submit"><span>Hitung estimasi</span><span aria-hidden="true">↗</span></button>
+                <button class="submit-button" type="submit" id="submit-button"><span class="submit-label">Hitung estimasi</span><span class="submit-icon" aria-hidden="true">↗</span></button>
               </div>
             </form>
           </div>
@@ -104,20 +138,106 @@
           <aside class="result-panel" aria-labelledby="result-title">
             <div class="result-topline"><span class="result-kicker">HASIL ESTIMASI</span><span class="result-index">03 / 03</span></div>
             <div class="result-content">
+              <div class="result-visual-row">
+                <div class="result-atom-wrap" aria-hidden="true"><canvas class="atom-canvas result-atom" id="result-atom"></canvas></div>
+                <div class="preview-chips" role="group" aria-label="Pratinjau spesifikasi">
+                  <span class="preview-chip" data-preview="generation">DDR4</span>
+                  <span class="preview-chip" data-preview="capacity">— GB</span>
+                  <span class="preview-chip" data-preview="speed">— MHz</span>
+                  <span class="preview-chip" data-preview="unit">—</span>
+                </div>
+              </div>
               {% if prediction_usd is defined %}
                 <p class="result-label">Perkiraan harga listing</p>
                 <h2 id="result-title" class="result-price" data-price-usd="{{ prediction_usd }}">${{ '{:,.2f}'.format(prediction_usd) }}</h2>
                 <p id="idr-result" class="idr-result">Mengambil kurs terbaru…</p>
                 <p class="rate-note" id="rate-note" aria-live="polite"></p>
               {% else %}
-                <div class="result-placeholder" aria-hidden="true"><span>RAM</span><b>?</b></div>
                 <p id="result-title" class="result-label">Estimasi akan muncul di sini</p>
                 <p class="result-hint">Isi spesifikasi produk, lalu hitung estimasinya.</p>
-                <div class="rate-inline" id="rate-status" aria-live="polite"><span class="rate-pulse"></span><span>Memuat kurs USD → IDR…</span></div>
+                <div class="rate-inline" id="rate-status" aria-live="polite" role="status"><span class="rate-pulse"></span><span>Memuat kurs USD → IDR…</span></div>
               {% endif %}
             </div>
             <div class="result-bottom"><span>HARGA LISTING · USD</span><span>RAM / 2026</span></div>
           </aside>
+        </section>
+
+        <section class="faq-section" aria-labelledby="faq-title">
+          <div class="faq-heading">
+            <p class="eyebrow"><span>04</span> PANDUAN ISTILAH</p>
+            <h2 id="faq-title">Istilah RAM, dijelaskan.</h2>
+            <p>Jawaban singkat untuk membantu membaca spesifikasi dan hasil estimasi.</p>
+          </div>
+          <div class="faq-grid">
+            <details class="faq-item">
+              <summary>Apa perbedaan DDR3, DDR4, dan DDR5?</summary>
+              <div class="faq-answer">
+                <p>DDR (Double Data Rate) adalah standar memori. DDR3, DDR4, dan DDR5 merupakan generasi berbeda dengan kompatibilitas masing-masing; modul harus sesuai dengan dukungan motherboard. Label pada visual atom hanya dekorasi, bukan perbandingan performa.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Apakah visual atom menggambarkan RAM secara ilmiah?</summary>
+              <div class="faq-answer">
+                <p>Tidak. Orbit dan partikelnya adalah ilustrasi dekoratif untuk menampilkan label DDR3, DDR4, dan DDR5—bukan model fisika atau indikator harga.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Apa arti kapasitas dalam GB?</summary>
+              <div class="faq-answer">
+                <p>GB (gigabyte) menunjukkan kapasitas memori pada listing. Masukkan total kapasitas yang ditawarkan; nilai yang diterima lebih dari 0 hingga 1.024 GB.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Apa itu kecepatan bus dalam MHz?</summary>
+              <div class="faq-answer">
+                <p>MHz adalah nilai kecepatan bus yang tercantum pada spesifikasi RAM. Kolom ini opsional. Angka tersebut saja tidak menentukan performa—kompatibilitas dan spesifikasi sistem juga berpengaruh.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Apa beda Single, Dual Kit, dan Bulk?</summary>
+              <div class="faq-answer">
+                <p><b>Single</b> berarti satu modul, <b>Dual Kit</b> berarti dua modul yang dijual sebagai satu kit, dan <b>Bulk</b> menandakan penjualan dalam jumlah atau paket besar. Jumlah pada listing Bulk dapat berbeda-beda.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Apa arti pilihan kondisi barang?</summary>
+              <div class="faq-answer">
+                <ul>
+                  <li><b>New:</b> baru.</li>
+                  <li><b>Used:</b> bekas.</li>
+                  <li><b>Open box:</b> kemasan sudah dibuka.</li>
+                  <li><b>Excellent - Refurbished</b> dan <b>Very Good - Refurbished:</b> barang rekondisi dengan tingkat kondisi berbeda.</li>
+                  <li><b>For parts or not working:</b> untuk suku cadang atau tidak berfungsi.</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Mengapa hasil menyebut harga listing?</summary>
+              <div class="faq-answer">
+                <p>Harga listing adalah harga yang tercantum pada iklan produk, bukan jaminan harga transaksi akhir. Hasil hanya ditampilkan jika prediksi berhasil diterima dari backend.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Mengapa estimasi belum muncul?</summary>
+              <div class="faq-answer">
+                <p>Jika pipeline prediksi belum tersedia atau permintaan gagal, server menampilkan pesan status dan tidak membuat angka perkiraan. Coba kembali saat layanan prediksi tersedia.</p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Bagaimana konversi USD ke Rupiah bekerja?</summary>
+              <div class="faq-answer">
+                <p>Jika harga USD tersedia, aplikasi mengambil kurs dan tanggal referensinya dari endpoint kurs Flask. Jika kurs tidak tersedia, harga USD tetap ditampilkan dan konversi Rupiah diberi keterangan.</p>
+              </div>
+            </details>
+          </div>
         </section>
       </main>
 
