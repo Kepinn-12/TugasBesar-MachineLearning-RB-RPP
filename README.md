@@ -69,3 +69,29 @@ Pemeriksaan salinan CSV (2.899 baris): DDR3 = 2, DDR4 = 1.387, DDR5 = 1.510. Dua
 Kondisi: New = 1.560, Used = 859, Open box = 454, Excellent - Refurbished = 13, Very Good - Refurbished = 3, For parts or not working = 10. Paket: Single = 1.898, Dual Kit = 844, Bulk = 157. Penjelasan kondisi merujuk ke panduan kategori eBay, bukan jaminan kondisi produk dari RPPS: https://www.ebay.com/help/selling/listings/creating-managing-listings/item-conditions?id=4765.
 
 Catatan data yang perlu ditangani tim notebook: 36 nilai kapasitas dan 627 nilai kecepatan kosong/tidak positif. `is_bulk_server` tidak dapat disamakan dengan `unit_type`: 126 listing Bulk ditandai 0, sedangkan 184 Single ditandai 1. Definisi penanda harus dikonfirmasi dan dibersihkan sebelum dipakai untuk prediksi. Form tidak mengklaim memeriksa kompatibilitas hardware.
+
+## Kemudahan pengisian form
+
+- **Isi contoh**: memakai spesifikasi listing Corsair DDR4 16 GB (2 x 8 GB), 3200, New, Dual Kit, is_bulk_server=0 yang memang ada di CSV. Tidak mengambil harga listing sebagai prediksi.
+- **Kosongkan**: menghapus seluruh input, termasuk input yang sudah pernah dikirim.
+- **Cari merek**: ketik nama merek dan pilih dari daftar saran yang tersaring. Daftar dapat dipilih dengan klik atau tombol panah dan Enter; tanpa JavaScript memakai saran bawaan browser. Backend tetap memvalidasi nilai terhadap kategori asli dataset; variasi merek belum dinormalisasi sebelum pipeline final disepakati.
+- **Ringkasan**: generasi, merek, kapasitas, kecepatan, kondisi, jenis paket dan penanda bulk/server ditampilkan di panel hasil. JavaScript memperbaruinya saat input berubah, dan menghapus harga sebelumnya agar tidak dikaitkan dengan spesifikasi baru.
+- Tombol contoh/kosongkan tetap bekerja lewat Flask tanpa JavaScript. Tanpa JavaScript, ringkasan diperbarui setelah form dikirim.
+
+## Kontrak input sementara untuk tim notebook
+
+Belum merupakan kesepakatan fitur final. Satu fungsi `predict_price_usd(features)` disiapkan menerima contoh berikut:
+
+```python
+{
+    "ram_generation": "DDR4",  # string kategori asli CSV
+    "brand": "Corsair",        # string kategori asli CSV
+    "capacity_gb": 16.0,       # float, kapasitas total paket
+    "bus_speed_mhz": 3200.0,   # float, mengikuti kolom CSV
+    "condition": "New",        # string kategori asli CSV
+    "unit_type": "Dual Kit",   # string kategori asli CSV
+    "is_bulk_server": 0,       # integer 0/1, definisi perlu diperiksa tim
+}
+```
+
+Sebelum integrasi, tim perlu memastikan skema fitur, daftar kategori setelah pembersihan, satu pipeline yang dipilih, serta satuan target USD. Pipeline harus memuat preprocessing yang sama seperti pelatihan. Nilai kembalian berupa satu angka harga USD yang tidak negatif dan bukan NaN/infinity, setelah membalik transformasi target jika digunakan. Fungsi masih mengembalikan `None` selama artefak belum tersedia. Konversi rupiah dikerjakan terpisah menggunakan layanan kurs.
