@@ -1,7 +1,9 @@
 import csv
 import math
 from collections import Counter
+from datetime import datetime, timezone
 from pathlib import Path
+from uuid import uuid4
 
 from flask import Blueprint, render_template, request
 from webapp.services import prediction
@@ -54,24 +56,31 @@ def home():
         values = {}
         form_message = "Semua isian sudah dikosongkan."
     errors = []
+    field_errors = {}
     submitted = request.method == "POST" and action not in ("example", "clear")
     if submitted:
         if values.get("brand") not in OPTIONS["brand"]:
-            errors.append("Pilih merek dari daftar saran yang muncul saat kamu mengetik.")
-        if any(values.get(field) not in allowed for field, allowed in OPTIONS.items() if field != "brand"):
-            errors.append("Pilih semua kategori dari pilihan yang tersedia.")
+            field_errors["brand"] = "Pilih merek dari daftar saran."
+        category_messages = {
+            "ram_generation": "Pilih generasi RAM.", "condition": "Pilih kondisi barang.",
+            "unit_type": "Pilih jenis paket.", "is_bulk_server": "Pilih kategori bulk / server.",
+        }
+        for field, message in category_messages.items():
+            if values.get(field) not in OPTIONS[field]:
+                field_errors[field] = message
         for field in ("capacity_gb", "bus_speed_mhz"):
             try:
                 number = float(values.get(field, ""))
                 if not math.isfinite(number) or number <= 0 or not number.is_integer():
                     raise ValueError
             except (TypeError, ValueError):
-                errors.append("Kapasitas dan kecepatan harus berupa bilangan bulat lebih besar dari nol.")
-                break
+                label = "Kapasitas" if field == "capacity_gb" else "Kecepatan"
+                field_errors[field] = f"{label} harus berupa bilangan bulat lebih besar dari nol."
     quote = get_usd_idr()
     price_usd = None
     price_idr = None
-    if submitted and not errors:
+    history_record = None
+    if submitted and not errors and not field_errors:
         features = {field: values[field] for field in OPTIONS}
         features.update(
             capacity_gb=float(values['capacity_gb']),
@@ -86,12 +95,21 @@ def home():
                 price_usd = format_usd(estimate)
                 if quote is not None:
                     price_idr = format_idr(convert_usd_to_idr(estimate, quote))
+                history_record = {
+                    "id": uuid4().hex,
+                    "created_at": datetime.now(timezone.utc).isoformat(),
+                    "inputs": features,
+                    "price_usd": price_usd, "price_idr": price_idr,
+                    "rate_date": quote.date.isoformat() if quote else None,
+                }
     return render_template(
         "index.html", options=OPTIONS, listing_count=LISTING_COUNT,
         condition_labels=CONDITION_LABELS, unit_labels=UNIT_LABELS,
-        values=values, errors=errors, submitted=submitted and not errors,
+        values=values, errors=errors, field_errors=field_errors,
+        submitted=submitted and not errors and not field_errors,
         price_usd=price_usd, price_idr=price_idr, quote=quote,
         formatted_rate=format_idr(quote.rate) if quote else None,
         category_counts=CATEGORY_COUNTS,
         example_values=EXAMPLE_VALUES, form_message=form_message,
-    ), 400 if errors else 200
+        history_record=history_record,
+    ), 400 if errors or field_errors else 200
