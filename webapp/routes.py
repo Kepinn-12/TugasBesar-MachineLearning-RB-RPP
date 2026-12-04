@@ -63,10 +63,10 @@ def home():
         for field in ("capacity_gb", "bus_speed_mhz"):
             try:
                 number = float(values.get(field, ""))
-                if not math.isfinite(number) or number <= 0:
+                if not math.isfinite(number) or number <= 0 or not number.is_integer():
                     raise ValueError
             except (TypeError, ValueError):
-                errors.append("Kapasitas dan kecepatan harus berupa angka lebih besar dari nol.")
+                errors.append("Kapasitas dan kecepatan harus berupa bilangan bulat lebih besar dari nol.")
                 break
     quote = get_usd_idr()
     price_usd = None

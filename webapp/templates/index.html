@@ -49,11 +49,11 @@
             <small id="brand-hint">Ketik untuk mencari. Kosongkan teks untuk melihat semua merek.</small>
           </label>
           <label>Kapasitas total <span class="unit">GB</span>
-            <input name="capacity_gb" type="number" min="0.01" step="any" placeholder="Contoh: 32" value="{{ values.get('capacity_gb', '') }}" required>
+            <input name="capacity_gb" type="number" min="1" step="1" placeholder="Contoh: 32" value="{{ values.get('capacity_gb', '') }}" required>
             <small>Contoh: 2 keping × 8 GB = 16 GB.</small>
           </label>
           <label>Kecepatan bus <span class="unit">MHz</span>
-            <input name="bus_speed_mhz" type="number" min="1" step="any" placeholder="Contoh: 3200" value="{{ values.get('bus_speed_mhz', '') }}" required>
+            <input name="bus_speed_mhz" type="number" min="1" step="1" placeholder="Contoh: 3200" value="{{ values.get('bus_speed_mhz', '') }}" required>
           </label>
           <label>Kondisi barang
             <select name="condition" required>
