@@ -1,7 +1,7 @@
 ram_generation,brand,condition,capacity_gb,bus_speed_mhz,unit_type,price,type,is_bulk_server
 DDR4,SK hynix,Used,64.0,2400.0,Single,229.0,RDIMM,1
 DDR4,A-Tech,New,32.0,2666.0,Dual Kit,231.98,SODIMM,0
-DDR4,Crucial/Micron,Used,16.0,2133.0,Single,57.99I,RDMM,1
+DDR4,Crucial/Micron,Used,16.0,2133.0,Single,57.99,RDMM,1
 DDR4,SK hynix,Used,32.0,2400.0,Single,189.99,RDIMM,0
 DDR4,Mixed/Unknown,Used,8.0,2666.0,Single,23.49,UDIMM,0
 DDR4,Samsung,Used,32.0,2666.0,Single,21.0,SODIMM,0
