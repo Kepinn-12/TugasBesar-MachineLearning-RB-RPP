@@ -1,7 +1,7 @@
 ram_generation,brand,condition,capacity_gb,bus_speed_mhz,unit_type,price,type,is_bulk_server
 DDR4,SK hynix,Used,64.0,2400.0,Single,229.0,RDIMM,1
 DDR4,A-Tech,New,32.0,2666.0,Dual Kit,231.98,SODIMM,0
-DDR4,Crucial/Micron,Used,16.0,2133.0,Single,57.99,RDIMM,1
+DDR4,Crucial/Micron,Used,16.0,2133.0,Single,57.99I,RDMM,1
 DDR4,SK hynix,Used,32.0,2400.0,Single,189.99,RDIMM,0
 DDR4,Mixed/Unknown,Used,8.0,2666.0,Single,23.49,UDIMM,0
 DDR4,Samsung,Used,32.0,2666.0,Single,21.0,SODIMM,0
@@ -19,6 +19,8 @@ DDR4,Corsair,Used,16.0,3000.0,Dual Kit,74.99,UDIMM,0
 DDR4,G.Skill,New,32.0,3200.0,Dual Kit,165.0,UDIMM,0
 DDR4,ADATA,Used,16.0,3000.0,Dual Kit,68.99,UDIMM,0
 DDR4,Samsung,Used,8.0,2400.0,Dual Kit,21.0,UDIMM,0
+DDR4,Corsair,Used,128.0,3200.0,Bulk,720.0,UDIMM,0
+DDR4,Crucial/Micron,Used,64.0,2933.0,Bulk,5000.0,RDIMM,1
 DDR4,Samsung,Used,16.0,2400.0,Dual Kit,39.0,SODIMM,0
 DDR4,Crucial/Micron,Used,16.0,2133.0,Dual Kit,70.0,RDIMM,1
 DDR4,Crucial/Micron,Used,8.0,2400.0,Single,29.0,UDIMM,0
@@ -45,8 +47,10 @@ DDR4,Samsung,Used,8.0,2400.0,Single,22.99,UDIMM,0
 DDR4,Mixed/Unknown,Used,4.0,2133.0,Single,14.99,UDIMM,0
 DDR4,Mixed/Unknown,Used,8.0,2666.0,Single,25.0,UDIMM,0
 DDR4,Other,New,64.0,3200.0,Single,828.13,RDIMM,1
+DDR4,G.Skill,Used,32.0,4000.0,Bulk,385.0,UDIMM,0
 DDR4,Crucial/Micron,New,8.0,2666.0,Single,39.83,SODIMM,0
 DDR4,SK hynix,Used,8.0,2400.0,Single,28.0,SODIMM,0
+DDR4,Crucial/Micron,Used,16.0,2400.0,Bulk,49.99,UDIMM,0
 DDR4,Other,Used,8.0,2400.0,Single,30.0,SODIMM,0
 DDR4,Samsung,Used,8.0,2133.0,Single,24.49,UDIMM,0
 DDR4,SK hynix,Used,16.0,2400.0,Single,47.95,UDIMM,0
@@ -54,6 +58,7 @@ DDR4,Kingston,Used,8.0,2666.0,Single,25.0,UDIMM,0
 DDR4,SK hynix,Used,8.0,2400.0,Single,25.49,SODIMM,0
 DDR4,SK hynix,Used,8.0,3200.0,Single,20.0,UDIMM,0
 DDR4,Samsung,Used,8.0,2133.0,Single,20.0,UDIMM,0
+DDR4,Samsung,Used,32.0,3200.0,Bulk,109.99,SODIMM,0
 DDR4,SK hynix,Used,16.0,2400.0,Dual Kit,47.0,SODIMM,0
 DDR4,SK hynix,Used,16.0,3200.0,Single,49.0,SODIMM,0
 DDR4,Samsung,Used,8.0,2666.0,Single,25.0,UDIMM,0
@@ -63,24 +68,32 @@ DDR5,Crucial/Micron,Used,32.0,5600.0,Single,250.0,SODIMM,0
 DDR4,SK hynix,Used,16.0,3200.0,Dual Kit,53.0,SODIMM,0
 DDR4,Other,Used,8.0,2666.0,Single,34.99,RDIMM,1
 DDR4,Crucial/Micron,New,16.0,2666.0,Single,79.99,SODIMM,0
+DDR3,SK hynix,Used,32.0,1600.0,Bulk,59.0,Unknown,0
+DDR4,SK hynix,Used,48.0,2133.0,Bulk,149.0,RDIMM,1
 DDR4,G.Skill,Used,32.0,3600.0,Dual Kit,195.0,UDIMM,0
 DDR4,Dell,Used,16.0,2133.0,Single,50.0,RDIMM,1
 DDR4,Kingston,Used,16.0,2400.0,Single,49.99,UDIMM,0
 DDR4,SK hynix,Used,8.0,3200.0,Dual Kit,21.0,SODIMM,0
 DDR4,SK hynix,Used,16.0,3200.0,Single,99.99,RDIMM,1
 DDR4,Samsung,Used,16.0,2666.0,Dual Kit,49.0,SODIMM,0
+DDR4,Samsung,Used,12.0,2133.0,Bulk,29.0,RDIMM,0
 DDR4,Kingston,Used,16.0,2133.0,Dual Kit,49.0,Unknown,0
 DDR4,Corsair,Used,16.0,3200.0,Single,69.95,UDIMM,0
+DDR4,A-Tech,Used,16.0,2666.0,Bulk,49.0,Unknown,0
 DDR4,Crucial/Micron,Used,16.0,2666.0,Dual Kit,49.0,SODIMM,0
 DDR4,Kingston,Used,16.0,2666.0,Dual Kit,100.0,UDIMM,0
 DDR4,Corsair,Used,16.0,2666.0,Single,57.39,UDIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Bulk,259.99,UDIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Bulk,40.0,UDIMM,0
 DDR4,Corsair,Used,8.0,3000.0,Dual Kit,35.99,UDIMM,0
 DDR4,SK hynix,Used,16.0,2666.0,Dual Kit,49.0,SODIMM,0
+DDR4,Kingston,Used,16.0,2133.0,Bulk,60.0,UDIMM,0
 DDR4,Kingston,Used,8.0,2133.0,Dual Kit,25.0,Unknown,0
 DDR4,Mixed/Unknown,Used,8.0,3200.0,Single,30.0,UDIMM,0
 DDR4,Corsair,Used,16.0,3200.0,Dual Kit,90.0,UDIMM,0
 DDR4,SK hynix,Used,8.0,2400.0,Single,24.99,UDIMM,0
 DDR4,ADATA,Used,8.0,3000.0,Single,39.99,UDIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Bulk,239.99,SODIMM,0
 DDR5,G.Skill,New,32.0,6000.0,Dual Kit,309.99,UDIMM,0
 DDR4,SK hynix,Used,32.0,3200.0,Single,127.99,SODIMM,0
 DDR4,Crucial/Micron,Used,64.0,3200.0,Dual Kit,289.99,UDIMM,0
@@ -113,9 +126,13 @@ DDR4,Crucial/Micron,Used,16.0,2400.0,Single,76.49,UDIMM,0
 DDR4,Other,Used,8.0,2666.0,Single,34.99,UDIMM,0
 DDR4,Crucial/Micron,Used,8.0,2400.0,Single,34.97,SODIMM,0
 DDR4,ADATA,Used,8.0,3000.0,Single,49.99,UDIMM,0
+DDR4,Samsung,Used,16.0,2400.0,Bulk,439.99,RDIMM,1
 DDR5,Team Group,Open box,16.0,5200.0,Single,165.0,UDIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,Unknown,0
+DDR4,Mixed/Unknown,New,16.0,3200.0,Bulk,36.08,UDIMM,0
 DDR4,Samsung,Used,16.0,3200.0,Dual Kit,57.99,SODIMM,0
+DDR4,SK hynix,Used,4.0,2400.0,Bulk,22.0,UDIMM,0
+DDR4,Other,Used,256.0,2666.0,Bulk,179.99,Unknown,1
 DDR4,Mixed/Unknown,Open box,16.0,2133.0,Dual Kit,37.0,SODIMM,0
 DDR4,Other,Used,48.0,3200.0,Single,40.0,Unknown,0
 DDR4,Other,New,32.0,2933.0,Dual Kit,195.0,Unknown,0
@@ -138,9 +155,11 @@ DDR4,SK hynix,Used,16.0,2133.0,Single,35.0,RDIMM,0
 DDR4,Crucial/Micron,Used,8.0,3200.0,Single,49.0,RDIMM,1
 DDR4,Samsung,Open box,8.0,3200.0,Single,40.0,SODIMM,0
 DDR4,SK hynix,Used,8.0,2400.0,Single,22.99,SODIMM,0
+DDR4,Other,New,96.0,2933.0,Bulk,579.0,Unknown,0
 DDR4,Other,Used,16.0,3325.0,Dual Kit,50.0,UDIMM,0
 DDR4,SK hynix,Used,8.0,2662.0,Single,38.0,UDIMM,0
 DDR4,Crucial/Micron,Used,16.0,2133.0,Dual Kit,55.0,UDIMM,0
+DDR4,Other,Used,8.0,2666.0,Bulk,49.0,Unknown,0
 DDR4,Corsair,Used,32.0,3600.0,Dual Kit,199.95,UDIMM,0
 DDR4,Samsung,Excellent - Refurbished,8.0,3200.0,Single,39.99,SODIMM,0
 DDR4,Crucial/Micron,Used,8.0,2400.0,Single,48.0,UDIMM,0
@@ -151,6 +170,7 @@ DDR4,Crucial/Micron,Used,8.0,2666.0,Single,29.0,RDIMM,1
 DDR4,Kingston,Used,8.0,2400.0,Single,51.79,UDIMM,1
 DDR4,Crucial/Micron,New,8.0,2133.0,Single,21.0,SODIMM,0
 DDR4,ADATA,Open box,16.0,2666.0,Single,69.0,UDIMM,0
+DDR4,Mixed/Unknown,Used,16.0,2666.0,Bulk,579.99,UDIMM,0
 DDR4,Kingston,Used,16.0,2933.0,Dual Kit,49.99,SODIMM,0
 DDR4,Other,Used,16.0,3200.0,Single,130.0,Unknown,0
 DDR4,Kingston,Used,8.0,2400.0,Single,26.0,SODIMM,0
@@ -164,9 +184,12 @@ DDR4,Crucial/Micron,Used,8.0,2666.0,Single,34.99,Unknown,0
 DDR4,Other,Used,16.0,3200.0,Single,54.99,UDIMM,0
 DDR4,G.Skill,Used,16.0,3200.0,Dual Kit,80.0,UDIMM,0
 DDR4,Mixed/Unknown,Used,4.0,2666.0,Single,80.0,SODIMM,0
+DDR4,Samsung,Used,24.0,2666.0,Bulk,110.0,SODIMM,0
 DDR4,Kingston,New,8.0,2400.0,Single,35.0,Unknown,0
+DDR4,Corsair,New,16.0,3200.0,Bulk,63.65,UDIMM,0
 DDR4,Crucial/Micron,Used,8.0,2400.0,Single,39.95,UDIMM,1
 DDR4,SK hynix,Used,8.0,2133.0,Single,18.0,UDIMM,0
+DDR4,Samsung,Open box,128.0,2125.0,Bulk,666.66,RDIMM,1
 DDR4,Kingston,Used,8.0,2666.0,Single,20.0,SODIMM,0
 DDR4,Corsair,Used,16.0,3200.0,Single,99.9,UDIMM,0
 DDR4,Kingston,Used,16.0,3200.0,Single,65.0,UDIMM,0
@@ -175,8 +198,11 @@ DDR4,A-Tech,New,16.0,2400.0,Single,45.0,SODIMM,1
 DDR4,SK hynix,Used,4.0,2125.0,Single,10.0,UDIMM,0
 DDR4,Corsair,Used,16.0,3600.0,Dual Kit,89.0,UDIMM,0
 DDR4,Crucial/Micron,New,8.0,2666.0,Single,40.0,UDIMM,0
+DDR4,Mixed/Unknown,Used,16.0,2400.0,Bulk,449.91,SODIMM,0
 DDR4,SK hynix,Used,16.0,2666.0,Single,125.0,UDIMM,1
+DDR4,Samsung,Used,32.0,3200.0,Bulk,2899.99,RDIMM,1
 DDR4,Kingston,New,16.0,3466.0,Single,140.0,UDIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Bulk,229.99,SODIMM,0
 DDR4,Samsung,Used,8.0,2400.0,Single,25.0,RDIMM,1
 DDR4,OWC,New,32.0,3200.0,Dual Kit,318.38,UDIMM,1
 DDR4,Crucial/Micron,Open box,8.0,3200.0,Single,61.95,SODIMM,1
@@ -201,18 +227,22 @@ DDR4,Samsung,Used,16.0,3200.0,Single,54.95,SODIMM,0
 DDR4,Kingston,New,8.0,2666.0,Single,30.0,SODIMM,0
 DDR4,Mixed/Unknown,Used,8.0,2666.0,Single,30.0,UDIMM,0
 DDR4,Patriot,Used,16.0,4400.0,Dual Kit,90.0,UDIMM,0
+DDR4,Samsung,Used,256.0,2666.0,Bulk,945.0,RDIMM,1
 DDR4,Mixed/Unknown,Used,4.0,3200.0,Single,12.99,UDIMM,0
 DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
 DDR4,SK hynix,Used,8.0,2400.0,Single,28.28,SODIMM,0
 DDR4,OWC,New,16.0,2666.0,Single,135.99,Unknown,0
 DDR4,A-Tech,New,32.0,2400.0,Single,177.63,RDIMM,1
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Bulk,269.91,SODIMM,0
 DDR4,OWC,New,16.0,2666.0,Single,159.99,Unknown,0
 DDR4,Crucial/Micron,New,8.0,3200.0,Single,57.97,SODIMM,0
 DDR4,Samsung,Open box,16.0,2666.0,Single,120.0,RDIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,2125.0,Single,54.95,Unknown,0
+DDR4,Other,New,16.0,2666.0,Bulk,100.0,SODIMM,0
 DDR4,Other,New,32.0,2666.0,Dual Kit,199.0,Unknown,0
 DDR4,Crucial/Micron,Used,8.0,2133.0,Single,23.97,SODIMM,0
 DDR4,OWC,New,8.0,2666.0,Single,69.99,SODIMM,1
+DDR4,Samsung,Used,16.0,2666.0,Bulk,65.0,SODIMM,0
 DDR4,A-Tech,New,128.0,3200.0,Single,1109.99,RDIMM,1
 DDR4,SK hynix,Used,16.0,2400.0,Dual Kit,50.0,SODIMM,0
 DDR4,Crucial/Micron,Open box,16.0,3200.0,Single,50.0,SODIMM,0
@@ -229,14 +259,18 @@ DDR4,Mixed/Unknown,New,16.0,3200.0,Single,293.99,UDIMM,0
 DDR4,Kingston,Used,8.0,2400.0,Single,24.95,RDIMM,1
 DDR4,Kingston,New,16.0,3200.0,Single,100.0,UDIMM,1
 DDR4,Other,Open box,4.0,2133.0,Single,25.0,SODIMM,0
+DDR4,Mixed/Unknown,New,16.0,2666.0,Bulk,65.65,UDIMM,0
 DDR4,Kingston,Used,16.0,3200.0,Dual Kit,74.99,Unknown,0
+DDR4,SK hynix,Used,16.0,2666.0,Bulk,51.52,SODIMM,0
 DDR4,Samsung,Used,16.0,2666.0,Single,107.99,RDIMM,1
 DDR4,Samsung,Open box,8.0,2666.0,Single,69.99,UDIMM,0
 DDR4,Corsair,Used,8.0,3000.0,Single,35.0,UDIMM,0
 DDR5,Samsung,Open box,8.0,5600.0,Single,69.99,SODIMM,0
 DDR4,Samsung,Used,16.0,2400.0,Single,59.99,SODIMM,0
 DDR4,Crucial/Micron,Used,8.0,2666.0,Single,28.95,RDIMM,1
+DDR4,SK hynix,Used,4.0,2666.0,Bulk,25.0,SODIMM,0
 DDR4,Crucial/Micron,Used,16.0,2400.0,Single,74.99,UDIMM,0
+DDR4,G.Skill,Used,32.0,3600.0,Bulk,199.99,UDIMM,0
 DDR4,Samsung,Used,64.0,3200.0,Dual Kit,299.99,SODIMM,0
 DDR4,SK hynix,Used,8.0,2400.0,Single,30.0,UDIMM,0
 DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
@@ -286,6 +320,7 @@ DDR4,Mixed/Unknown,Open box,8.0,2662.0,Single,58.99,Unknown,0
 DDR4,A-Tech,New,16.0,2133.0,Single,103.78,RDIMM,1
 DDR4,OWC,New,32.0,2666.0,Dual Kit,318.38,Unknown,0
 DDR4,Crucial/Micron,Open box,16.0,2666.0,Single,37.44,SODIMM,0
+DDR4,OWC,New,512.0,3200.0,Bulk,4298.32,RDIMM,1
 DDR4,SK hynix,Open box,32.0,3200.0,Single,279.99,UDIMM,0
 DDR4,A-Tech,New,8.0,2400.0,Single,60.99,UDIMM,1
 DDR4,Samsung,Used,16.0,2133.0,Single,45.0,UDIMM,0
@@ -293,6 +328,7 @@ DDR5,Other,Open box,532.0,5200.0,Single,145.0,UDIMM,1
 DDR4,Crucial/Micron,Used,32.0,2133.0,Dual Kit,140.0,SODIMM,0
 DDR4,Other,Used,128.0,2666.0,Single,104.99,UDIMM,0
 DDR4,Crucial/Micron,Used,8.0,2400.0,Dual Kit,35.0,UDIMM,0
+DDR4,Samsung,Used,32.0,2933.0,Bulk,2399.99,RDIMM,1
 DDR4,A-Tech,New,8.0,3200.0,Single,43.92,Unknown,0
 DDR4,Mixed/Unknown,Open box,4.0,2125.0,Single,28.99,Unknown,0
 DDR4,Samsung,Used,8.0,2666.0,Single,34.95,Unknown,0
@@ -302,12 +338,15 @@ DDR4,Crucial/Micron,Used,8.0,2133.0,Single,25.0,UDIMM,0
 DDR5,Team Group,New,32.0,4800.0,Single,244.99,Unknown,0
 DDR4,Crucial/Micron,New,16.0,3200.0,Single,125.0,SODIMM,0
 DDR4,Other,Used,16.0,2400.0,Single,54.99,SODIMM,0
+DDR4,G.Skill,Used,64.0,2400.0,Bulk,240.0,Unknown,0
+DDR4,Corsair,Used,64.0,3200.0,Bulk,240.0,UDIMM,0
 DDR4,Crucial/Micron,Used,8.0,2666.0,Single,29.99,SODIMM,0
 DDR4,SK hynix,Used,8.0,2133.0,Dual Kit,25.99,SODIMM,0
 DDR4,Mixed/Unknown,New,8.0,3200.0,Single,71.22,UDIMM,0
 DDR4,Corsair,New,32.0,3600.0,Dual Kit,320.0,UDIMM,0
 DDR4,Samsung,Used,8.0,2400.0,Single,25.0,SODIMM,0
 DDR4,ADATA,Used,8.0,2666.0,Single,30.0,UDIMM,0
+DDR4,Samsung,Used,16.0,3200.0,Bulk,1200.0,UDIMM,0
 DDR4,SK hynix,Used,16.0,2400.0,Single,39.99,RDIMM,0
 DDR4,SK hynix,Used,16.0,2125.0,Dual Kit,50.97,SODIMM,0
 DDR4,Samsung,Used,8.0,2133.0,Single,30.0,SODIMM,0
@@ -328,13 +367,18 @@ DDR4,Kingston,Used,4.0,2666.0,Single,10.99,SODIMM,0
 DDR4,Mixed/Unknown,New,16.0,2666.0,Dual Kit,162.0,UDIMM,1
 DDR4,Mixed/Unknown,New,8.0,3200.0,Single,131.0,SODIMM,0
 DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,Mixed/Unknown,New,16.0,2400.0,Bulk,114.94,UDIMM,0
+DDR4,Mixed/Unknown,Used,4.0,2400.0,Bulk,62.96,SODIMM,0
 DDR4,Dell,Used,16.0,2933.0,Single,35.0,Unknown,0
+DDR4,SK hynix,Used,80.0,2400.0,Bulk,250.0,SODIMM,0
 DDR4,Crucial/Micron,Used,8.0,2666.0,Single,28.95,SODIMM,0
 DDR4,Samsung,Used,8.0,3200.0,Single,29.99,SODIMM,0
 DDR4,A-Tech,New,8.0,2666.0,Single,70.99,Unknown,0
 DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,54.99,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Bulk,152.95,SODIMM,0
 DDR4,Other,New,32.0,2666.0,Dual Kit,157.99,SODIMM,0
 DDR4,Mixed/Unknown,Open box,16.0,2133.0,Single,109.97,Unknown,0
+DDR4,Crucial/Micron,Excellent - Refurbished,8.0,2133.0,Bulk,99.0,RDIMM,1
 DDR5,Crucial/Micron,New,128.0,5600.0,Dual Kit,1249.99,SODIMM,0
 DDR5,G.Skill,Open box,96.0,6400.0,Dual Kit,849.0,UDIMM,0
 DDR4,A-Tech,New,16.0,2400.0,Single,129.99,Unknown,0
@@ -347,7 +391,10 @@ DDR4,Other,New,16.0,3200.0,Single,157.99,Unknown,0
 DDR4,Crucial/Micron,Used,8.0,2400.0,Single,21.0,UDIMM,0
 DDR5,Samsung,Used,16.0,5600.0,Single,120.0,SODIMM,0
 DDR4,Other,Used,8.0,2133.0,Single,30.0,UDIMM,0
+DDR4,RigidRAM,New,8.0,3200.0,Bulk,96.95,UDIMM,0
+DDR4,SK hynix,Used,16.0,2400.0,Bulk,60.0,UDIMM,0
 DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
+DDR4,SK hynix,Used,64.0,3200.0,Bulk,575.92,RDIMM,0
 DDR4,Dell,New,16.0,2933.0,Single,7.0,Unknown,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
 DDR4,Mixed/Unknown,Used,16.0,3200.0,Single,214.32,UDIMM,0
@@ -357,6 +404,7 @@ DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,SODIMM,0
 DDR4,SK hynix,Open box,8.0,3200.0,Single,49.95,Unknown,0
 DDR4,Mixed/Unknown,New,16.0,3200.0,Dual Kit,257.99,UDIMM,0
 DDR4,OWC,New,16.0,2666.0,Dual Kit,138.58,SODIMM,1
+DDR4,Crucial/Micron,New,16.0,3600.0,Bulk,65.65,UDIMM,0
 DDR4,SK hynix,Open box,32.0,3200.0,Single,288.88,RDIMM,1
 DDR4,OWC,New,4.0,2666.0,Single,35.99,Unknown,0
 DDR4,Kingston,New,8.0,2400.0,Single,40.0,SODIMM,0
@@ -368,6 +416,7 @@ DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
 DDR4,Crucial/Micron,Used,8.0,2400.0,Single,24.93,UDIMM,0
 DDR4,OWC,New,16.0,2666.0,Single,135.99,Unknown,0
 DDR4,Other,Used,4.0,2133.0,Single,16.0,SODIMM,0
+DDR4,SK hynix,Used,8.0,2666.0,Bulk,43.98,SODIMM,0
 DDR4,Other,Used,8.0,2400.0,Single,65.75,UDIMM,0
 DDR4,Samsung,New,8.0,2662.0,Single,69.99,SODIMM,0
 DDR4,Other,New,4.0,3200.0,Single,177.07,Unknown,0
@@ -388,23 +437,30 @@ DDR4,Crucial/Micron,Used,16.0,2662.0,Single,50.0,Unknown,0
 DDR4,OWC,New,128.0,2666.0,Single,949.99,Unknown,0
 DDR5,Mixed/Unknown,New,16.0,4400.0,Single,379.0,RDIMM,1
 DDR4,A-Tech,New,16.0,3200.0,Single,149.99,UDIMM,0
+DDR5,Crucial/Micron,New,16.0,4800.0,Bulk,169.97,UDIMM,0
 DDR4,Samsung,Open box,4.0,2400.0,Single,37.41,UDIMM,0
 DDR4,Kingston,Used,16.0,3200.0,Single,67.0,SODIMM,0
 DDR4,Mixed/Unknown,New,32.0,3200.0,Dual Kit,205.99,SODIMM,0
+DDR5,A-Tech,New,192.0,5600.0,Bulk,2319.96,UDIMM,1
 DDR4,SK hynix,Used,16.0,2666.0,Single,49.99,SODIMM,0
 DDR4,A-Tech,New,32.0,2133.0,Single,165.44,RDIMM,1
 DDR4,SK hynix,Used,8.0,3200.0,Single,32.0,SODIMM,0
 DDR4,A-Tech,New,16.0,2662.0,Single,231.99,RDIMM,1
 DDR5,Patriot,New,16.0,6000.0,Single,199.99,UDIMM,0
 DDR4,Mixed/Unknown,New,32.0,2666.0,Single,200.0,SODIMM,0
+DDR4,Kingston,Used,16.0,3200.0,Bulk,54.99,SODIMM,0
 DDR5,Patriot,New,64.0,6000.0,Dual Kit,720.99,UDIMM,0
 DDR4,Crucial/Micron,Used,4.0,2666.0,Single,14.0,UDIMM,0
 DDR4,Crucial/Micron,New,64.0,3200.0,Dual Kit,499.99,UDIMM,0
 DDR4,Mixed/Unknown,New,8.0,2133.0,Single,91.25,SODIMM,1
+DDR4,Mixed/Unknown,Used,16.0,2933.0,Bulk,500.0,SODIMM,0
 DDR4,Patriot,New,16.0,3200.0,Single,149.99,UDIMM,0
+DDR4,Mixed/Unknown,New,32.0,3200.0,Bulk,36.08,UDIMM,1
+DDR5,Samsung,Used,16.0,4800.0,Bulk,115.08,SODIMM,0
 DDR4,Kingston,Used,8.0,2400.0,Single,59.99,Unknown,0
 DDR4,A-Tech,New,4.0,3200.0,Single,53.78,Unknown,0
 DDR4,Crucial/Micron,New,16.0,2666.0,Single,129.99,SODIMM,0
+DDR4,OWC,New,128.0,2666.0,Bulk,1270.96,UDIMM,1
 DDR4,Mixed/Unknown,Open box,16.0,2666.0,Single,114.99,Unknown,0
 DDR4,SK hynix,Used,32.0,2666.0,Single,300.0,RDIMM,1
 DDR4,Other,Open box,16.0,2666.0,Single,95.0,SODIMM,0
@@ -418,8 +474,10 @@ DDR4,SK hynix,Used,16.0,3200.0,Single,54.99,SODIMM,0
 DDR4,SK hynix,Used,8.0,2400.0,Single,25.0,SODIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,39.99,SODIMM,0
 DDR5,Samsung,Used,8.0,5600.0,Single,75.0,SODIMM,0
+DDR4,Other,New,8.0,2666.0,Bulk,36.95,UDIMM,0
 DDR4,SK hynix,Used,8.0,2400.0,Single,29.99,SODIMM,0
 DDR4,Crucial/Micron,Used,8.0,3200.0,Single,29.99,SODIMM,0
+DDR4,Kingston,Used,16.0,2133.0,Bulk,49.0,Unknown,0
 DDR4,Corsair,New,32.0,3200.0,Single,440.0,UDIMM,0
 DDR5,Samsung,New,32.0,4800.0,Single,835.99,RDIMM,1
 DDR5,SK hynix,Used,8.0,5600.0,Single,99.97,UDIMM,0
@@ -429,6 +487,7 @@ DDR4,Crucial/Micron,Used,64.0,3200.0,Dual Kit,319.99,SODIMM,0
 DDR5,Crucial/Micron,New,128.0,5600.0,Dual Kit,1194.99,SODIMM,0
 DDR4,Other,Open box,8.0,3200.0,Single,50.0,Unknown,0
 DDR4,SK hynix,Used,16.0,2666.0,Single,55.0,SODIMM,0
+DDR4,Mixed/Unknown,Used,4.0,2666.0,Bulk,485.0,SODIMM,0
 DDR4,ADATA,Used,16.0,3200.0,Single,50.0,SODIMM,0
 DDR4,A-Tech,New,16.0,2400.0,Single,129.99,Unknown,0
 DDR4,Mixed/Unknown,New,16.0,2400.0,Single,81.0,SODIMM,0
@@ -437,6 +496,7 @@ DDR4,Crucial/Micron,Used,16.0,2400.0,Single,70.0,SODIMM,0
 DDR4,SK hynix,Used,16.0,2666.0,Single,140.0,UDIMM,1
 DDR4,ADATA,Open box,8.0,2400.0,Single,33.0,Unknown,0
 DDR4,SK hynix,Open box,16.0,2400.0,Single,119.99,RDIMM,1
+DDR4,Samsung,Used,16.0,2666.0,Bulk,1099.0,UDIMM,0
 DDR4,Samsung,Used,8.0,2666.0,Single,57.0,RDIMM,1
 DDR4,OWC,New,16.0,2666.0,Single,159.99,SODIMM,1
 DDR4,Samsung,Used,8.0,3200.0,Single,29.99,SODIMM,0
@@ -456,6 +516,8 @@ DDR4,Samsung,Used,16.0,3200.0,Single,169.0,RDIMM,0
 DDR4,OWC,New,4.0,2666.0,Single,35.99,Unknown,0
 DDR4,Other,Used,16.0,2666.0,Single,129.99,SODIMM,0
 DDR4,Samsung,Open box,8.0,3200.0,Single,90.0,SODIMM,0
+DDR4,Mixed/Unknown,New,16.0,3200.0,Bulk,81.0,SODIMM,0
+DDR4,Samsung,Used,16.0,3200.0,Bulk,100.0,SODIMM,0
 DDR4,Crucial/Micron,Open box,8.0,2133.0,Single,30.0,SODIMM,1
 DDR4,Other,New,32.0,2400.0,Single,361.62,RDIMM,0
 DDR5,Kingston,Used,16.0,6000.0,Single,209.7,UDIMM,0
@@ -473,8 +535,10 @@ DDR4,Other,New,4.0,3200.0,Single,14.99,SODIMM,0
 DDR4,Crucial/Micron,New,8.0,2666.0,Single,189.11,Unknown,0
 DDR4,ADATA,New,16.0,3200.0,Dual Kit,89.99,SODIMM,0
 DDR4,Samsung,Open box,4.0,3200.0,Single,16.99,SODIMM,0
+DDR4,Mixed/Unknown,New,1024.0,2666.0,Bulk,10400.0,RDIMM,1
 DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,39.99,SODIMM,0
 DDR5,Kingston,New,32.0,5600.0,Single,480.53,Unknown,0
+DDR5,Other,Open box,128.0,4800.0,Bulk,877.0,UDIMM,0
 DDR4,Other,New,8.0,2666.0,Single,141.15,UDIMM,0
 DDR5,Crucial/Micron,Used,8.0,5600.0,Single,128.0,SODIMM,0
 DDR4,Other,New,16.0,2400.0,Single,268.2,SODIMM,1
@@ -483,6 +547,8 @@ DDR4,Dell,Open box,32.0,2666.0,Single,241.23,RDIMM,1
 DDR4,Crucial/Micron,Open box,8.0,2400.0,Dual Kit,68.0,SODIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,39.99,SODIMM,0
 DDR4,Samsung,New,16.0,3200.0,Single,524.84,RDIMM,0
+DDR5,Samsung,New,256.0,5600.0,Bulk,6349.0,RDIMM,1
+DDR4,Mixed/Unknown,Used,8.0,2933.0,Bulk,379.99,UDIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,58.99,SODIMM,0
 DDR4,Other,New,32.0,3200.0,Single,200.1,UDIMM,0
 DDR4,Patriot,New,32.0,3200.0,Single,304.99,SODIMM,0
@@ -523,13 +589,16 @@ DDR4,Kingston,Open box,8.0,2666.0,Single,39.99,SODIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
 DDR4,Kingston,Used,16.0,3200.0,Dual Kit,79.99,Unknown,0
 DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,39.99,SODIMM,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Bulk,375.0,UDIMM,0
 DDR4,Crucial/Micron,Used,16.0,2666.0,Single,65.0,SODIMM,0
 DDR4,SK hynix,Used,4.0,2666.0,Single,21.0,SODIMM,0
 DDR4,Samsung,Used,8.0,3200.0,Single,42.49,SODIMM,0
 DDR4,Samsung,Used,4.0,2666.0,Single,12.95,SODIMM,0
+DDR4,SK hynix,Used,8.0,2662.0,Bulk,467.99,UDIMM,0
 DDR4,Samsung,Used,8.0,3200.0,Single,29.9,SODIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
 DDR4,SK hynix,Open box,16.0,3200.0,Single,85.99,SODIMM,0
+DDR4,Crucial/Micron,Used,64.0,2933.0,Bulk,299.99,RDIMM,1
 DDR4,Crucial/Micron,Used,32.0,2933.0,Single,320.0,RDIMM,1
 DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,Unknown,0
 DDR4,Mixed/Unknown,New,16.0,2666.0,Single,81.0,SODIMM,0
@@ -542,20 +611,24 @@ DDR4,Corsair,New,32.0,3200.0,Dual Kit,209.9,UDIMM,0
 DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
 DDR4,Kingston,Used,8.0,2662.0,Single,42.3,UDIMM,0
 DDR4,Mixed/Unknown,New,32.0,2666.0,Dual Kit,174.0,UDIMM,0
+DDR4,Mixed/Unknown,New,128.0,2133.0,Bulk,600.08,RDIMM,1
 DDR4,A-Tech,New,32.0,2666.0,Single,219.3,RDIMM,1
 DDR4,A-Tech,New,4.0,3200.0,Single,53.78,Unknown,0
 DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
 DDR4,A-Tech,New,16.0,2133.0,Single,103.78,RDIMM,1
 DDR5,Samsung,New,8.0,5600.0,Single,70.99,SODIMM,0
 DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR5,Crucial/Micron,New,128.0,5600.0,Bulk,209.99,SODIMM,0
 DDR4,A-Tech,New,16.0,2400.0,Single,129.99,Unknown,0
 DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,Other,New,16.0,2666.0,Bulk,175.0,RDIMM,1
 DDR4,Crucial/Micron,Used,4.0,2133.0,Single,15.99,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,Mixed/Unknown,Open box,4.0,2666.0,Single,29.99,Unknown,0
 DDR5,Samsung,For parts or not working,16.0,4800.0,Single,190.0,RDIMM,1
 DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
 DDR4,A-Tech,New,8.0,2400.0,Single,69.99,SODIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Bulk,44.95,UDIMM,0
 DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
 DDR4,Crucial/Micron,New,4.0,2400.0,Single,37.25,UDIMM,0
@@ -564,6 +637,7 @@ DDR4,OWC,New,4.0,2666.0,Single,35.99,Unknown,0
 DDR5,G.Skill,New,16.0,6000.0,Single,158.95,UDIMM,0
 DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
 DDR4,RigidRAM,New,16.0,3200.0,Single,258.95,UDIMM,1
+DDR4,Mixed/Unknown,New,16.0,2133.0,Bulk,81.0,SODIMM,0
 DDR4,Mixed/Unknown,New,4.0,2133.0,Single,55.0,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
 DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
@@ -578,8 +652,10 @@ DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
 DDR4,A-Tech,New,4.0,3200.0,Single,53.78,Unknown,0
 DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR5,A-Tech,New,32.0,4800.0,Bulk,940.49,Unknown,0
 DDR4,Other,New,32.0,3200.0,Single,560.32,SODIMM,0
 DDR4,Arch Memory,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,Samsung,Used,32.0,3200.0,Bulk,370.0,RDIMM,1
 DDR4,A-Tech,New,4.0,3200.0,Single,59.78,Unknown,0
 DDR4,Mixed/Unknown,New,8.0,2400.0,Single,123.99,SODIMM,0
 DDR5,Crucial/Micron,New,32.0,5600.0,Single,429.99,UDIMM,0
@@ -593,6 +669,7 @@ DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,4.0,2133.0,Bulk,44.95,UDIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2666.0,Single,44.95,SODIMM,0
 DDR4,SK hynix,Open box,8.0,2666.0,Single,39.99,SODIMM,0
@@ -614,6 +691,7 @@ DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
+DDR4,BytecRAM,New,8.0,2400.0,Bulk,96.95,UDIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
@@ -621,12 +699,15 @@ DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2133.0,Bulk,152.95,UDIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
 DDR4,Crucial/Micron,Used,32.0,2666.0,Dual Kit,139.99,UDIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
 DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Bulk,96.95,SODIMM,0
+DDR4,BytecRAM,New,4.0,2400.0,Bulk,44.95,SODIMM,0
 DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
 DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
@@ -654,6 +735,8 @@ DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,UDIMM,0
+DDR4,SK hynix,Used,8.0,2400.0,Bulk,49.99,UDIMM,0
+DDR4,BytecRAM,New,8.0,2666.0,Bulk,96.95,UDIMM,0
 DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,3200.0,Single,44.95,UDIMM,0
 DDR4,BytecRAM,New,8.0,2400.0,Single,96.95,Unknown,0
@@ -662,8 +745,13 @@ DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
 DDR4,Crucial/Micron,Open box,16.0,2666.0,Single,115.99,SODIMM,0
 DDR4,Samsung,Used,8.0,2666.0,Single,35.0,SODIMM,0
 DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
+DDR4,Samsung,Used,48.0,2666.0,Bulk,195.0,SODIMM,0
 DDR4,Other,Used,8.0,2666.0,Single,30.0,Unknown,0
+DDR4,Kingston,Used,128.0,2666.0,Bulk,589.0,Unknown,1
 DDR4,Dell,Used,16.0,2400.0,Single,50.0,RDIMM,0
+DDR4,Mixed/Unknown,Used,8.0,2666.0,Bulk,249.0,SODIMM,0
+DDR4,Dell,New,32.0,3200.0,Bulk,371.0,UDIMM,0
+DDR4,Kingston,Used,8.0,2666.0,Bulk,42.97,Unknown,0
 DDR4,Kingston,New,8.0,2666.0,Single,15.25,Unknown,0
 DDR4,BytecRAM,New,4.0,2400.0,Single,44.95,UDIMM,0
 DDR4,SK hynix,Used,8.0,3200.0,Single,41.75,SODIMM,0
@@ -677,6 +765,7 @@ DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
 DDR4,Other,New,8.0,2133.0,Single,56.66,SODIMM,0
 DDR4,Samsung,Used,8.0,3200.0,Single,29.99,SODIMM,0
 DDR5,Kingston,New,8.0,5600.0,Single,89.99,UDIMM,0
+DDR4,RigidRAM,New,16.0,2133.0,Bulk,152.95,UDIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
@@ -703,12 +792,14 @@ DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2400.0,Bulk,129.95,UDIMM,1
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,RigidRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
+DDR4,BytecRAM,New,8.0,2133.0,Bulk,96.95,UDIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
 DDR4,A-Tech,New,4.0,2400.0,Single,115.1,SODIMM,0
 DDR5,A-Tech,New,16.0,4800.0,Single,399.99,RDIMM,1
@@ -736,6 +827,7 @@ DDR4,A-Tech,New,8.0,2400.0,Single,69.99,Unknown,0
 DDR5,Other,New,32.0,5600.0,Single,793.24,Unknown,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Other,New,16.0,3200.0,Bulk,239.49,RDIMM,1
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
 DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
@@ -754,6 +846,7 @@ DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
 DDR4,A-Tech,New,16.0,2666.0,Single,125.99,Unknown,0
 DDR4,SK hynix,New,8.0,3200.0,Single,71.22,SODIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,Unknown,0
+DDR4,BytecRAM,New,16.0,2133.0,Bulk,152.95,UDIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
@@ -764,10 +857,12 @@ DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,OWC,New,16.0,2666.0,Single,135.99,Unknown,0
+DDR4,RigidRAM,New,16.0,2400.0,Bulk,152.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
 DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
 DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
 DDR4,OWC,New,16.0,2666.0,Single,159.99,Unknown,0
+DDR4,BytecRAM,New,8.0,3200.0,Bulk,96.95,UDIMM,0
 DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
 DDR4,RigidRAM,New,32.0,2400.0,Single,295.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
@@ -780,16 +875,19 @@ DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,BytecRAM,New,8.0,2400.0,Bulk,96.95,UDIMM,0
 DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
 DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
 DDR5,Corsair,New,32.0,6400.0,Dual Kit,476.99,UDIMM,0
 DDR4,Crucial/Micron,Used,16.0,3200.0,Single,129.99,UDIMM,0
+DDR5,SK hynix,New,256.0,6400.0,Bulk,6399.0,RDIMM,1
 DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
 DDR5,Samsung,New,16.0,5600.0,Single,169.95,SODIMM,0
+DDR4,BytecRAM,New,16.0,2666.0,Bulk,152.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
@@ -797,16 +895,20 @@ DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,Samsung,New,16.0,2666.0,Single,294.01,RDIMM,0
 DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
 DDR4,RigidRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,2400.0,Bulk,96.95,UDIMM,0
 DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
 DDR4,Mixed/Unknown,New,16.0,2133.0,Single,150.0,UDIMM,1
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,Arch Memory,New,8.0,2400.0,Bulk,129.95,UDIMM,1
+DDR4,BytecRAM,New,4.0,2133.0,Bulk,44.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,BytecRAM,New,8.0,3200.0,Bulk,96.95,SODIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
@@ -856,6 +958,7 @@ DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
 DDR4,A-Tech,New,4.0,2662.0,Single,54.35,Unknown,0
+DDR4,Mixed/Unknown,Open box,8.0,2400.0,Bulk,54.99,Unknown,0
 DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,59.99,Unknown,0
 DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,Unknown,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
@@ -867,10 +970,12 @@ DDR4,Arch Memory,New,8.0,2133.0,Single,96.95,SODIMM,0
 DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
 DDR4,OWC,New,8.0,2666.0,Single,69.99,Unknown,0
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,Arch Memory,New,8.0,2400.0,Bulk,96.95,UDIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,2400.0,Single,54.99,UDIMM,0
 DDR4,A-Tech,New,8.0,2666.0,Single,54.99,RDIMM,1
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,Arch Memory,New,8.0,2666.0,Single,96.95,UDIMM,0
+DDR4,A-Tech,New,128.0,2400.0,Bulk,951.93,RDIMM,1
 DDR4,Other,New,4.0,2400.0,Single,24.99,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,UDIMM,0
 DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
@@ -943,8 +1048,10 @@ DDR4,A-Tech,New,16.0,3200.0,Single,267.29,RDIMM,1
 DDR4,Mixed/Unknown,Open box,16.0,2400.0,Single,109.99,Unknown,0
 DDR4,A-Tech,New,64.0,2666.0,Single,400.84,RDIMM,1
 DDR4,Mixed/Unknown,Open box,8.0,3200.0,Single,59.99,SODIMM,0
+DDR4,Mixed/Unknown,Used,4.0,2400.0,Bulk,85.0,Unknown,0
 DDR4,BytecRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
 DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
+DDR4,Other,New,8.0,3200.0,Bulk,375.54,SODIMM,0
 DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
 DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
 DDR4,RigidRAM,New,8.0,2666.0,Single,96.95,UDIMM,0
@@ -968,6 +1075,7 @@ DDR4,OWC,New,8.0,2666.0,Single,85.99,Unknown,0
 DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
 DDR4,A-Tech,New,8.0,2400.0,Single,59.51,RDIMM,1
 DDR4,Mixed/Unknown,New,8.0,2666.0,Single,98.99,SODIMM,0
+DDR4,Mixed/Unknown,Used,4.0,2133.0,Bulk,134.91,UDIMM,0
 DDR5,SK hynix,Open box,16.0,4800.0,Single,159.0,SODIMM,0
 DDR4,Mixed/Unknown,Open box,8.0,2666.0,Single,54.99,UDIMM,0
 DDR4,A-Tech,New,8.0,2133.0,Single,66.99,Unknown,0
@@ -977,6 +1085,7 @@ DDR4,Kingston,Open box,8.0,3200.0,Single,50.0,SODIMM,0
 DDR4,A-Tech,New,4.0,2400.0,Single,25.29,RDIMM,1
 DDR4,A-Tech,New,8.0,2133.0,Single,63.99,UDIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,Patriot,New,32.0,3200.0,Bulk,74.99,SODIMM,0
 DDR4,Samsung,Used,8.0,2666.0,Single,34.99,SODIMM,0
 DDR4,Samsung,Open box,16.0,2666.0,Single,92.5,RDIMM,1
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
@@ -995,6 +1104,7 @@ DDR4,Other,New,16.0,2666.0,Single,79.99,SODIMM,0
 DDR4,SK hynix,Used,8.0,2133.0,Single,40.0,RDIMM,1
 DDR4,Mixed/Unknown,Used,32.0,2666.0,Single,132.79,RDIMM,1
 DDR5,Samsung,Used,8.0,5600.0,Single,89.99,SODIMM,0
+DDR4,A-Tech,New,4.0,2133.0,Bulk,54.35,UDIMM,0
 DDR4,Mixed/Unknown,New,16.0,2133.0,Single,73.0,UDIMM,1
 DDR4,Crucial/Micron,Used,8.0,3200.0,Single,164.99,UDIMM,0
 DDR4,BytecRAM,New,16.0,2666.0,Single,214.95,UDIMM,1
@@ -1002,6 +1112,7 @@ DDR4,Other,Used,16.0,2933.0,Single,84.99,Unknown,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
 DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,35.13,SODIMM,0
 DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
+DDR4,Arch Memory,New,16.0,2400.0,Bulk,152.95,UDIMM,0
 DDR4,SK hynix,Used,16.0,2133.0,Single,210.0,Unknown,0
 DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
 DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,Unknown,0
@@ -1046,6 +1157,7 @@ DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
 DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,Unknown,0
 DDR4,RigidRAM,New,16.0,3200.0,Single,152.95,UDIMM,0
 DDR4,OWC,New,16.0,2666.0,Single,169.99,Unknown,0
+DDR4,BytecRAM,New,8.0,2666.0,Bulk,96.95,UDIMM,0
 DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,UDIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
@@ -1081,6 +1193,7 @@ DDR4,Arch Memory,New,16.0,2133.0,Single,152.95,UDIMM,0
 DDR4,RigidRAM,New,16.0,2666.0,Single,152.95,UDIMM,0
 DDR4,RigidRAM,New,16.0,2400.0,Single,152.95,UDIMM,0
 DDR4,Mixed/Unknown,Open box,16.0,3200.0,Single,114.99,SODIMM,0
+DDR4,Arch Memory,New,8.0,2400.0,Bulk,129.95,UDIMM,1
 DDR4,Crucial/Micron,New,4.0,3200.0,Single,44.99,Unknown,0
 DDR4,BytecRAM,New,8.0,2133.0,Single,96.95,SODIMM,0
 DDR4,A-Tech,New,4.0,2400.0,Single,54.35,Unknown,0
@@ -1097,7 +1210,9 @@ DDR4,RigidRAM,New,8.0,2400.0,Single,96.95,UDIMM,0
 DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.58,Unknown,0
 DDR4,RigidRAM,New,16.0,2400.0,Single,224.95,SODIMM,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2133.0,Bulk,96.95,UDIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
+DDR4,RigidRAM,New,8.0,2933.0,Bulk,96.95,UDIMM,0
 DDR4,A-Tech,New,32.0,2400.0,Dual Kit,259.98,Unknown,0
 DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
 DDR4,RigidRAM,New,4.0,2133.0,Single,49.95,UDIMM,0
@@ -1112,6 +1227,7 @@ DDR4,Mixed/Unknown,Open box,16.0,2400.0,Single,109.99,Unknown,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
 DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
 DDR4,BytecRAM,New,4.0,2133.0,Single,44.95,SODIMM,0
+DDR4,RigidRAM,New,8.0,2400.0,Bulk,96.95,UDIMM,0
 DDR4,Mixed/Unknown,Open box,16.0,2666.0,Single,114.98,Unknown,0
 DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
 DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
@@ -1132,6 +1248,7 @@ DDR4,A-Tech,New,8.0,2666.0,Single,72.99,Unknown,0
 DDR4,A-Tech,New,8.0,3200.0,Single,84.99,Unknown,0
 DDR4,A-Tech,New,8.0,3200.0,Dual Kit,119.6,Unknown,0
 DDR4,Arch Memory,New,8.0,2133.0,Single,96.95,UDIMM,0
+DDR4,Other,New,16.0,2666.0,Bulk,729.99,SODIMM,0
 DDR4,Samsung,Open box,8.0,2666.0,Single,49.99,SODIMM,0
 DDR4,A-Tech,New,4.0,2666.0,Single,54.35,Unknown,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,UDIMM,0
@@ -1297,6 +1414,7 @@ DDR4,A-Tech,New,4.0,2662.0,Single,54.35,SODIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
 DDR4,RigidRAM,New,8.0,3200.0,Single,96.95,SODIMM,0
+DDR4,A-Tech,New,8.0,2125.0,Bulk,49.49,RDIMM,1
 DDR4,A-Tech,New,8.0,2662.0,Single,72.99,SODIMM,0
 DDR4,BytecRAM,New,16.0,2133.0,Single,152.95,SODIMM,0
 DDR4,A-Tech,New,8.0,3200.0,Single,84.99,SODIMM,0
@@ -1438,6 +1556,7 @@ DDR5,Team Group,Excellent - Refurbished,38.0,6000.0,Single,184.94,UDIMM,0
 DDR5,Team Group,Open box,16.0,6000.0,Single,160.0,UDIMM,0
 DDR5,Kingston,New,32.0,5600.0,Dual Kit,267.99,SODIMM,0
 DDR5,Corsair,New,16.0,6000.0,Dual Kit,267.99,UDIMM,0
+DDR5,Corsair,New,96.0,6400.0,Bulk,375.25,UDIMM,0
 DDR5,SK hynix,Used,16.0,5600.0,Single,137.99,Unknown,0
 DDR5,Patriot,New,64.0,5200.0,Single,328.49,UDIMM,0
 DDR5,Kingston,New,32.0,5600.0,Single,414.43,UDIMM,0
@@ -1478,6 +1597,7 @@ DDR5,Crucial/Micron,New,16.0,6000.0,Single,233.92,UDIMM,0
 DDR5,Corsair,New,128.0,6400.0,Dual Kit,1699.99,UDIMM,0
 DDR5,Kingston,New,32.0,5600.0,Single,325.0,UDIMM,0
 DDR5,Kingston,Used,32.0,5600.0,Single,330.0,UDIMM,0
+DDR5,Crucial/Micron,Used,16.0,5600.0,Bulk,149.97,UDIMM,0
 DDR5,G.Skill,New,32.0,6000.0,Dual Kit,308.88,UDIMM,0
 DDR5,Corsair,New,32.0,6000.0,Dual Kit,462.0,UDIMM,0
 DDR5,G.Skill,Used,32.0,8000.0,Single,1000.0,UDIMM,0
@@ -1515,6 +1635,7 @@ DDR5,Kingston,Used,32.0,6000.0,Dual Kit,299.0,UDIMM,0
 DDR5,Team Group,Used,16.0,6400.0,Single,140.0,UDIMM,0
 DDR5,Other,Open box,16.0,5200.0,Single,149.0,UDIMM,0
 DDR5,G.Skill,Used,24.0,8000.0,Single,250.0,UDIMM,0
+DDR5,G.Skill,Used,128.0,6400.0,Bulk,1199.0,UDIMM,0
 DDR5,G.Skill,Used,32.0,6400.0,Dual Kit,300.0,UDIMM,0
 DDR5,Crucial/Micron,Used,32.0,3200.0,Single,250.0,UDIMM,0
 DDR5,G.Skill,Open box,32.0,6000.0,Single,299.0,UDIMM,0
@@ -1535,6 +1656,7 @@ DDR5,Corsair,New,32.0,6000.0,Dual Kit,329.0,UDIMM,0
 DDR5,SK hynix,Used,32.0,5600.0,Single,300.0,UDIMM,0
 DDR5,G.Skill,For parts or not working,32.0,6000.0,Single,40.0,UDIMM,0
 DDR5,G.Skill,New,16.0,6000.0,Single,195.0,UDIMM,0
+DDR5,Kingston,Open box,64.0,6000.0,Bulk,549.0,UDIMM,0
 DDR5,G.Skill,New,16.0,6000.0,Single,179.95,UDIMM,0
 DDR5,Crucial/Micron,New,32.0,5600.0,Dual Kit,330.0,UDIMM,0
 DDR5,SK hynix,Open box,16.0,5600.0,Single,120.0,SODIMM,0
@@ -1557,6 +1679,7 @@ DDR5,Samsung,Used,32.0,4800.0,Dual Kit,231.99,UDIMM,0
 DDR5,Other,Used,16.0,5200.0,Single,150.0,UDIMM,0
 DDR5,Kingston,Open box,16.0,5600.0,Dual Kit,199.0,UDIMM,0
 DDR5,G.Skill,New,16.0,6000.0,Single,179.0,UDIMM,0
+DDR5,Crucial/Micron,Used,8.0,5600.0,Bulk,200.0,SODIMM,0
 DDR5,Corsair,New,32.0,4800.0,Single,300.0,UDIMM,0
 DDR5,Team Group,Very Good - Refurbished,64.0,6000.0,Dual Kit,539.0,UDIMM,0
 DDR5,G.Skill,Open box,48.0,6400.0,Dual Kit,449.0,UDIMM,0
@@ -1572,6 +1695,7 @@ DDR5,Patriot,New,32.0,5600.0,Single,199.99,UDIMM,0
 DDR5,Samsung,Used,16.0,5600.0,Single,100.0,SODIMM,0
 DDR5,ADATA,Open box,16.0,5600.0,Single,160.0,UDIMM,0
 DDR5,G.Skill,Used,16.0,6000.0,Dual Kit,269.99,UDIMM,0
+DDR5,Corsair,Used,64.0,5600.0,Bulk,499.99,UDIMM,0
 DDR5,SK hynix,Used,16.0,4800.0,Single,119.99,SODIMM,0
 DDR5,Corsair,Used,48.0,6000.0,Dual Kit,525.0,UDIMM,0
 DDR5,Crucial/Micron,Used,8.0,5600.0,Single,125.0,UDIMM,0
@@ -1629,6 +1753,7 @@ DDR5,G.Skill,Used,32.0,7200.0,Dual Kit,350.0,UDIMM,0
 DDR5,Team Group,New,16.0,6000.0,Single,180.0,UDIMM,0
 DDR5,G.Skill,New,32.0,5200.0,Dual Kit,339.99,UDIMM,0
 DDR5,Kingston,Open box,32.0,6000.0,Single,319.99,UDIMM,0
+DDR5,Corsair,Used,128.0,6400.0,Bulk,960.0,UDIMM,0
 DDR5,Samsung,Open box,16.0,4800.0,Single,124.99,Unknown,0
 DDR5,G.Skill,New,32.0,6000.0,Dual Kit,366.45,UDIMM,0
 DDR5,Team Group,New,16.0,6000.0,Dual Kit,209.99,UDIMM,0
@@ -1648,6 +1773,7 @@ DDR5,Kingston,New,16.0,5600.0,Single,224.99,UDIMM,0
 DDR5,Kingston,Open box,64.0,5600.0,Dual Kit,574.99,UDIMM,0
 DDR5,Other,New,32.0,6400.0,Dual Kit,329.99,UDIMM,0
 DDR5,Corsair,New,32.0,6400.0,Dual Kit,360.0,UDIMM,0
+DDR5,Other,Used,32.0,5200.0,Bulk,275.0,UDIMM,0
 DDR5,Team Group,Used,16.0,5200.0,Single,150.0,UDIMM,0
 DDR5,Mixed/Unknown,Open box,32.0,5600.0,Single,350.0,UDIMM,0
 DDR5,Samsung,Open box,16.0,5600.0,Single,159.0,SODIMM,0
@@ -1668,6 +1794,7 @@ DDR5,Crucial/Micron,Used,16.0,5600.0,Single,129.99,SODIMM,0
 DDR5,Kingston,Used,64.0,4800.0,Dual Kit,479.99,UDIMM,1
 DDR5,ADATA,Used,16.0,6000.0,Single,219.99,UDIMM,0
 DDR5,Dell,New,16.0,5600.0,Single,150.0,SODIMM,0
+DDR5,Other,New,16.0,6000.0,Bulk,284.99,UDIMM,0
 DDR5,G.Skill,Open box,32.0,7200.0,Dual Kit,439.0,UDIMM,0
 DDR5,Crucial/Micron,Used,24.0,5600.0,Single,209.0,SODIMM,0
 DDR5,Samsung,Open box,16.0,4800.0,Single,115.0,SODIMM,0
@@ -1682,6 +1809,7 @@ DDR5,G.Skill,New,16.0,6000.0,Single,200.0,UDIMM,0
 DDR5,Corsair,New,32.0,6000.0,Single,365.0,UDIMM,0
 DDR5,Patriot,New,16.0,5600.0,Dual Kit,215.99,UDIMM,0
 DDR5,Corsair,Open box,32.0,7000.0,Dual Kit,400.0,UDIMM,0
+DDR5,ADATA,New,32.0,6000.0,Bulk,334.99,UDIMM,0
 DDR5,Kingston,Used,64.0,6000.0,Dual Kit,529.99,UDIMM,0
 DDR5,Crucial/Micron,Open box,32.0,5600.0,Single,300.0,UDIMM,0
 DDR5,Samsung,Used,32.0,5600.0,Dual Kit,269.99,SODIMM,0
@@ -1699,6 +1827,7 @@ DDR5,G.Skill,Used,32.0,7800.0,Dual Kit,350.0,UDIMM,0
 DDR5,Other,Used,16.0,5600.0,Single,160.0,UDIMM,0
 DDR5,Mixed/Unknown,Used,16.0,6000.0,Single,155.0,UDIMM,0
 DDR5,Crucial/Micron,Used,16.0,4800.0,Single,130.0,SODIMM,0
+DDR5,Team Group,Used,16.0,6000.0,Bulk,160.0,UDIMM,0
 DDR5,G.Skill,Open box,32.0,8000.0,Dual Kit,419.99,UDIMM,0
 DDR5,Samsung,Used,16.0,4800.0,Single,139.97,UDIMM,0
 DDR5,Crucial/Micron,New,128.0,5600.0,Single,3250.0,RDIMM,1
@@ -1713,6 +1842,7 @@ DDR5,Corsair,Open box,32.0,5200.0,Dual Kit,305.0,UDIMM,0
 DDR5,Crucial/Micron,New,16.0,4800.0,Single,200.0,UDIMM,0
 DDR5,Corsair,New,96.0,5600.0,Single,300.33,SODIMM,0
 DDR5,Crucial/Micron,Used,32.0,5600.0,Single,649.99,UDIMM,0
+DDR5,Crucial/Micron,Open box,16.0,5600.0,Bulk,360.0,SODIMM,0
 DDR5,SK hynix,Used,16.0,4800.0,Single,149.97,UDIMM,0
 DDR5,G.Skill,New,64.0,6000.0,Dual Kit,549.99,UDIMM,0
 DDR5,SK hynix,Used,64.0,4800.0,Dual Kit,429.0,SODIMM,0
@@ -1741,12 +1871,14 @@ DDR5,Mixed/Unknown,New,16.0,6000.0,Dual Kit,215.0,UDIMM,0
 DDR5,Corsair,Open box,64.0,6000.0,Dual Kit,600.0,UDIMM,0
 DDR5,SK hynix,Open box,32.0,6400.0,Single,398.0,SODIMM,0
 DDR5,Corsair,New,32.0,5600.0,Dual Kit,289.99,UDIMM,0
+DDR5,Mixed/Unknown,Used,8.0,4800.0,Bulk,599.99,SODIMM,0
 DDR5,Kingston,Used,32.0,5200.0,Dual Kit,259.99,UDIMM,0
 DDR5,Corsair,Used,64.0,6400.0,Dual Kit,569.7,UDIMM,0
 DDR5,Team Group,Open box,16.0,6000.0,Single,189.99,UDIMM,0
 DDR5,Crucial/Micron,New,16.0,5600.0,Single,180.0,SODIMM,0
 DDR5,G.Skill,New,32.0,6400.0,Dual Kit,349.99,UDIMM,0
 DDR5,SK hynix,Open box,16.0,4800.0,Dual Kit,115.0,SODIMM,0
+DDR5,Kingston,Open box,512.0,4800.0,Bulk,12345.67,RDIMM,1
 DDR5,Crucial/Micron,Used,64.0,4800.0,Single,1299.99,RDIMM,1
 DDR5,G.Skill,Used,128.0,6000.0,Dual Kit,999.0,UDIMM,0
 DDR5,Kingston,Used,64.0,5600.0,Dual Kit,550.0,UDIMM,0
@@ -1764,6 +1896,7 @@ DDR5,Crucial/Micron,Open box,48.0,5600.0,Single,420.0,SODIMM,0
 DDR5,Corsair,New,32.0,6000.0,Dual Kit,324.99,UDIMM,0
 DDR5,Team Group,New,32.0,6000.0,Dual Kit,409.99,UDIMM,0
 DDR5,Team Group,Open box,38.0,6000.0,Single,189.99,UDIMM,0
+DDR5,Samsung,Open box,8.0,4800.0,Bulk,210.0,SODIMM,0
 DDR5,Team Group,Used,8.0,5200.0,Single,99.99,UDIMM,0
 DDR5,G.Skill,Open box,64.0,6400.0,Dual Kit,639.0,UDIMM,0
 DDR5,Dell,New,32.0,4800.0,Single,399.95,Unknown,0
@@ -1802,6 +1935,7 @@ DDR5,G.Skill,New,32.0,6400.0,Dual Kit,514.99,UDIMM,0
 DDR5,Team Group,Open box,64.0,6000.0,Dual Kit,599.0,UDIMM,0
 DDR5,SK hynix,Open box,8.0,5600.0,Single,70.0,SODIMM,0
 DDR5,G.Skill,Used,32.0,7200.0,Dual Kit,399.99,UDIMM,0
+DDR5,G.Skill,Open box,128.0,6000.0,Bulk,3499.0,UDIMM,1
 DDR5,Kingston,Used,8.0,5200.0,Single,200.0,UDIMM,0
 DDR5,Other,New,16.0,4800.0,Single,200.0,Unknown,0
 DDR5,SK hynix,Used,16.0,4800.0,Single,224.99,UDIMM,0
@@ -1849,6 +1983,7 @@ DDR5,Crucial/Micron,New,16.0,5600.0,Single,170.0,SODIMM,0
 DDR5,Corsair,New,32.0,6000.0,Dual Kit,35.0,UDIMM,0
 DDR5,Crucial/Micron,Used,8.0,4800.0,Single,90.0,UDIMM,0
 DDR5,ADATA,New,32.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,Team Group,Used,32.0,6000.0,Bulk,400.0,UDIMM,0
 DDR5,Samsung,Open box,32.0,4800.0,Single,279.0,SODIMM,0
 DDR5,Patriot,New,32.0,4800.0,Single,194.99,SODIMM,0
 DDR5,Patriot,New,64.0,5200.0,Single,419.99,UDIMM,0
@@ -1881,6 +2016,7 @@ DDR5,Corsair,New,32.0,6000.0,Dual Kit,453.49,UDIMM,0
 DDR5,SK hynix,Open box,32.0,4800.0,Single,290.0,SODIMM,0
 DDR5,Crucial/Micron,New,32.0,6000.0,Dual Kit,348.99,UDIMM,0
 DDR5,Team Group,Open box,32.0,6000.0,Dual Kit,400.0,UDIMM,0
+DDR5,Corsair,New,96.0,6400.0,Bulk,949.0,UDIMM,0
 DDR5,Other,Used,32.0,4800.0,Single,249.0,UDIMM,0
 DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,320.0,UDIMM,0
 DDR5,Team Group,New,32.0,6000.0,Dual Kit,320.0,UDIMM,1
@@ -1926,6 +2062,7 @@ DDR5,Kingston,New,16.0,5600.0,Single,251.41,Unknown,0
 DDR5,Samsung,Used,16.0,4800.0,Single,142.5,UDIMM,0
 DDR5,Samsung,Open box,16.0,6400.0,Single,199.85,SODIMM,0
 DDR5,Kingston,Used,16.0,5600.0,Single,180.0,UDIMM,0
+DDR5,Mixed/Unknown,Used,112.0,5600.0,Bulk,799.0,SODIMM,0
 DDR5,Samsung,New,48.0,5600.0,Single,450.0,SODIMM,0
 DDR5,SK hynix,Used,16.0,5600.0,Dual Kit,224.99,Unknown,0
 DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,499.95,UDIMM,0
@@ -1963,6 +2100,7 @@ DDR5,Mixed/Unknown,Used,16.0,6000.0,Single,268.06,UDIMM,0
 DDR5,Samsung,Used,16.0,5600.0,Single,129.0,SODIMM,0
 DDR5,G.Skill,New,64.0,6400.0,Dual Kit,649.99,UDIMM,0
 DDR5,G.Skill,Used,64.0,6000.0,Dual Kit,679.95,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Bulk,325.0,Unknown,0
 DDR5,Team Group,New,32.0,6000.0,Dual Kit,380.0,UDIMM,0
 DDR5,SK hynix,Open box,8.0,4800.0,Single,79.0,SODIMM,0
 DDR5,G.Skill,New,64.0,6000.0,Dual Kit,629.99,UDIMM,0
@@ -2074,10 +2212,12 @@ DDR5,Patriot,Used,16.0,6000.0,Single,245.0,Unknown,0
 DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,319.0,UDIMM,0
 DDR5,Kingston,Used,8.0,5600.0,Single,89.99,UDIMM,0
 DDR5,G.Skill,New,64.0,6000.0,Single,620.0,UDIMM,0
+DDR5,Kingston,Used,128.0,6000.0,Bulk,3000.0,RDIMM,1
 DDR5,Crucial/Micron,Open box,32.0,5600.0,Single,554.0,UDIMM,0
 DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,350.0,UDIMM,0
 DDR5,G.Skill,Open box,64.0,5200.0,Dual Kit,519.99,UDIMM,0
 DDR5,Other,New,48.0,8800.0,Single,649.99,UDIMM,0
+DDR5,Mixed/Unknown,Used,608.0,5600.0,Bulk,3200.0,SODIMM,1
 DDR5,Kingston,Used,16.0,5200.0,Dual Kit,199.99,UDIMM,0
 DDR5,Corsair,Used,32.0,5600.0,Dual Kit,279.95,UDIMM,0
 DDR5,Team Group,New,32.0,6400.0,Dual Kit,500.0,UDIMM,0
@@ -2096,12 +2236,14 @@ DDR5,SK hynix,Open box,16.0,5600.0,Single,241.49,UDIMM,1
 DDR5,Corsair,New,32.0,5600.0,Dual Kit,350.0,UDIMM,0
 DDR5,Team Group,New,32.0,6400.0,Dual Kit,400.0,Unknown,0
 DDR5,SK hynix,Open box,16.0,5600.0,Single,650.0,RDIMM,1
+DDR5,Kingston,Open box,32.0,6000.0,Bulk,350.0,UDIMM,0
 DDR5,Corsair,New,32.0,6000.0,Dual Kit,399.99,UDIMM,0
 DDR5,Mixed/Unknown,Used,16.0,5600.0,Single,189.99,UDIMM,0
 DDR5,G.Skill,Used,32.0,6400.0,Dual Kit,299.0,UDIMM,0
 DDR5,Corsair,New,32.0,6000.0,Single,397.0,UDIMM,0
 DDR5,G.Skill,New,32.0,6000.0,Single,340.0,UDIMM,0
 DDR5,Other,New,16.0,5600.0,Single,49.99,UDIMM,0
+DDR5,Other,Used,64.0,5600.0,Bulk,679.99,Unknown,0
 DDR5,A-Tech,New,16.0,4800.0,Dual Kit,290.38,UDIMM,0
 DDR5,Samsung,Open box,16.0,5600.0,Single,625.0,UDIMM,1
 DDR5,Samsung,New,16.0,5600.0,Single,219.0,SODIMM,0
@@ -2110,7 +2252,9 @@ DDR5,Crucial/Micron,Used,32.0,4800.0,Single,450.0,RDIMM,1
 DDR5,Samsung,Used,32.0,5600.0,Dual Kit,350.0,UDIMM,0
 DDR5,Mixed/Unknown,New,32.0,6000.0,Dual Kit,399.99,UDIMM,0
 DDR5,Other,New,32.0,4800.0,Dual Kit,300.0,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Bulk,249.0,SODIMM,0
 DDR5,Samsung,Used,128.0,5600.0,Single,3049.99,RDIMM,1
+DDR5,Crucial/Micron,New,32.0,5600.0,Bulk,220.0,SODIMM,0
 DDR5,Corsair,Used,32.0,5600.0,Dual Kit,300.0,UDIMM,0
 DDR5,Other,Used,32.0,6000.0,Single,295.0,Unknown,0
 DDR5,Kingston,New,16.0,6000.0,Dual Kit,272.99,UDIMM,0
@@ -2127,9 +2271,11 @@ DDR5,Corsair,New,32.0,5600.0,Dual Kit,320.0,UDIMM,0
 DDR5,Kingston,Used,16.0,5200.0,Single,179.99,Unknown,0
 DDR5,G.Skill,New,32.0,6000.0,Dual Kit,389.0,UDIMM,0
 DDR5,Crucial/Micron,Open box,8.0,4800.0,Single,135.0,UDIMM,0
+DDR5,Corsair,New,96.0,7000.0,Bulk,829.99,UDIMM,0
 DDR5,Samsung,New,16.0,4800.0,Single,229.99,UDIMM,0
 DDR5,Corsair,New,32.0,6000.0,Dual Kit,633.49,UDIMM,0
 DDR5,G.Skill,Used,32.0,6000.0,Dual Kit,299.99,UDIMM,0
+DDR5,SK hynix,Used,16.0,4800.0,Bulk,300.0,SODIMM,0
 DDR5,SK hynix,Open box,8.0,5600.0,Single,200.0,UDIMM,0
 DDR5,Corsair,Open box,32.0,6000.0,Dual Kit,350.0,UDIMM,0
 DDR5,SK hynix,Used,32.0,5600.0,Single,300.0,Unknown,0
@@ -2209,6 +2355,7 @@ DDR5,A-Tech,New,16.0,5600.0,Single,258.41,UDIMM,0
 DDR5,Corsair,New,64.0,6600.0,Dual Kit,984.99,UDIMM,0
 DDR5,Patriot,New,32.0,6000.0,Dual Kit,429.25,UDIMM,0
 DDR5,Samsung,Used,16.0,5600.0,Dual Kit,124.99,SODIMM,0
+DDR5,Mixed/Unknown,Used,32.0,5600.0,Bulk,279.99,UDIMM,0
 DDR5,A-Tech,New,8.0,4800.0,Single,124.99,Unknown,0
 DDR5,Team Group,New,32.0,5600.0,Dual Kit,319.99,SODIMM,0
 DDR5,Corsair,Open box,32.0,7000.0,Dual Kit,600.0,UDIMM,0
@@ -2280,6 +2427,7 @@ DDR5,SK hynix,Open box,8.0,5600.0,Single,165.0,UDIMM,0
 DDR5,Crucial/Micron,Used,16.0,5600.0,Single,179.0,SODIMM,0
 DDR5,G.Skill,New,48.0,8000.0,Dual Kit,519.99,UDIMM,0
 DDR5,SK hynix,Open box,16.0,4800.0,Single,184.56,Unknown,0
+DDR5,Samsung,Used,16.0,4800.0,Bulk,990.0,SODIMM,0
 DDR5,SK hynix,Open box,8.0,5600.0,Single,120.0,UDIMM,0
 DDR5,A-Tech,New,8.0,5200.0,Single,120.74,UDIMM,0
 DDR5,Samsung,New,16.0,5600.0,Dual Kit,248.0,SODIMM,0
@@ -2340,6 +2488,7 @@ DDR5,Crucial/Micron,New,32.0,5600.0,Single,319.99,SODIMM,0
 DDR5,Kingston,New,32.0,6400.0,Dual Kit,449.0,UDIMM,0
 DDR5,Kingston,New,32.0,5600.0,Single,409.99,SODIMM,0
 DDR5,Other,New,32.0,6000.0,Single,476.8,Unknown,0
+DDR5,ADATA,New,32.0,5600.0,Bulk,299.0,SODIMM,0
 DDR5,Corsair,Used,32.0,6000.0,Single,325.0,UDIMM,0
 DDR5,Other,New,16.0,6000.0,Single,354.99,UDIMM,0
 DDR5,Kingston,Open box,32.0,5600.0,Single,319.99,UDIMM,0
@@ -2364,6 +2513,7 @@ DDR5,SK hynix,Used,16.0,4800.0,Single,120.0,SODIMM,0
 DDR5,Corsair,Open box,64.0,6400.0,Dual Kit,659.0,UDIMM,0
 DDR5,Other,Open box,32.0,5600.0,Dual Kit,299.0,Unknown,0
 DDR5,Other,New,16.0,5600.0,Single,229.99,UDIMM,0
+DDR5,Corsair,Open box,64.0,6000.0,Bulk,137.5,UDIMM,0
 DDR5,Corsair,Used,16.0,6000.0,Single,180.0,SODIMM,0
 DDR5,Crucial/Micron,New,16.0,5600.0,Single,164.95,SODIMM,0
 DDR5,SK hynix,Used,32.0,5600.0,Single,450.0,UDIMM,1
@@ -2405,6 +2555,7 @@ DDR5,Samsung,Used,8.0,5600.0,Single,115.0,SODIMM,0
 DDR5,Samsung,Used,32.0,4800.0,Single,249.99,SODIMM,1
 DDR5,Samsung,Used,32.0,4800.0,Single,265.0,SODIMM,0
 DDR5,Other,New,16.0,5600.0,Single,164.75,SODIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Bulk,999.99,SODIMM,0
 DDR5,Crucial/Micron,Open box,16.0,4800.0,Single,189.99,SODIMM,0
 DDR5,Samsung,Open box,8.0,4800.0,Single,201.32,UDIMM,1
 DDR5,Other,New,16.0,5600.0,Single,149.97,SODIMM,0
@@ -2472,6 +2623,7 @@ DDR5,SK hynix,Used,16.0,5600.0,Single,175.0,SODIMM,0
 DDR5,G.Skill,Used,32.0,6000.0,Single,799.99,RDIMM,1
 DDR5,Kingston,New,32.0,6000.0,Single,545.99,SODIMM,0
 DDR5,Crucial/Micron,New,16.0,4800.0,Single,259.99,UDIMM,0
+DDR5,A-Tech,New,16.0,4800.0,Bulk,224.99,UDIMM,0
 DDR5,A-Tech,New,16.0,4800.0,Single,249.99,Unknown,0
 DDR5,Kingston,New,64.0,6400.0,Dual Kit,799.0,UDIMM,0
 DDR5,A-Tech,New,16.0,4800.0,Single,199.49,SODIMM,0
@@ -2486,6 +2638,7 @@ DDR5,Samsung,Used,32.0,5600.0,Dual Kit,319.99,SODIMM,0
 DDR5,Samsung,New,32.0,4800.0,Single,349.95,SODIMM,0
 DDR5,G.Skill,Open box,32.0,6000.0,Dual Kit,399.95,UDIMM,0
 DDR5,SK hynix,Open box,32.0,4800.0,Single,419.99,UDIMM,0
+DDR5,Kingston,Open box,64.0,5600.0,Bulk,750.0,UDIMM,0
 DDR5,Samsung,Used,16.0,5600.0,Single,149.0,SODIMM,0
 DDR5,Corsair,Used,32.0,5600.0,Dual Kit,300.0,UDIMM,0
 DDR5,Corsair,New,32.0,6000.0,Dual Kit,330.0,UDIMM,0
@@ -2526,6 +2679,7 @@ DDR5,Kingston,New,32.0,6000.0,Dual Kit,808.3,UDIMM,0
 DDR5,Kingston,Used,32.0,6000.0,Dual Kit,300.0,UDIMM,0
 DDR5,Team Group,Open box,48.0,8200.0,Dual Kit,599.0,UDIMM,0
 DDR5,Other,New,8.0,6400.0,Single,210.49,UDIMM,0
+DDR5,G.Skill,Used,32.0,6800.0,Bulk,475.0,UDIMM,0
 DDR5,Kingston,Used,64.0,5200.0,Dual Kit,650.0,UDIMM,0
 DDR5,Other,New,16.0,5600.0,Single,221.21,SODIMM,0
 DDR5,SK hynix,New,32.0,4800.0,Single,300.0,SODIMM,0
@@ -2561,6 +2715,7 @@ DDR5,Team Group,New,32.0,5600.0,Dual Kit,569.99,UDIMM,1
 DDR5,G.Skill,Used,32.0,4800.0,Single,269.99,SODIMM,0
 DDR5,Team Group,New,16.0,6000.0,Dual Kit,298.5,UDIMM,0
 DDR5,Kingston,Used,16.0,5600.0,Single,150.0,Unknown,0
+DDR5,Crucial/Micron,Used,32.0,4800.0,Bulk,599.0,UDIMM,0
 DDR5,Kingston,New,32.0,6000.0,Dual Kit,504.99,UDIMM,0
 DDR5,Samsung,Used,32.0,4800.0,Single,239.99,SODIMM,0
 DDR5,SK hynix,Used,16.0,5600.0,Dual Kit,120.65,SODIMM,0
@@ -2570,6 +2725,7 @@ DDR5,G.Skill,New,32.0,6400.0,Dual Kit,824.62,UDIMM,0
 DDR5,Corsair,New,32.0,6000.0,Single,400.0,UDIMM,0
 DDR5,Patriot,New,32.0,5600.0,Single,401.99,UDIMM,0
 DDR5,Team Group,New,32.0,6400.0,Dual Kit,450.0,UDIMM,0
+DDR5,Mixed/Unknown,Used,32.0,5600.0,Bulk,1999.99,SODIMM,0
 DDR5,Corsair,New,32.0,6400.0,Dual Kit,329.99,UDIMM,0
 DDR5,G.Skill,Used,48.0,7200.0,Dual Kit,575.0,UDIMM,0
 DDR5,Crucial/Micron,Used,32.0,5600.0,Dual Kit,275.0,Unknown,0
@@ -2609,6 +2765,7 @@ DDR5,G.Skill,New,32.0,6000.0,Dual Kit,349.0,UDIMM,0
 DDR5,Kingston,Open box,64.0,5800.0,Dual Kit,629.0,UDIMM,0
 DDR5,G.Skill,Open box,64.0,6800.0,Dual Kit,669.0,UDIMM,0
 DDR5,Arch Memory,New,16.0,4800.0,Single,120.0,SODIMM,0
+DDR5,Samsung,Used,16.0,4800.0,Bulk,187.0,Unknown,0
 DDR5,Crucial/Micron,New,24.0,5600.0,Dual Kit,299.99,SODIMM,0
 DDR5,Corsair,New,32.0,6000.0,Dual Kit,400.0,UDIMM,0
 DDR5,A-Tech,New,16.0,5600.0,Single,258.41,UDIMM,0
