@@ -9,3 +9,49 @@
 | 3 | Erhan Kurniawan | 124140217 |
 | 4 | Feldy | 124140083 |
 | 5 | Jhon Kevin H. Tambun | 124140073 |
+
+# Prediksi Harga RAM (RAM Pricing Intelligence) — Tugas Besar Machine Learning
+
+Proyek ini merupakan Tugas Besar mata kuliah Machine Learning (Kelas RB - Kelompok RPP) yang bertujuan membangun model regresi untuk memprediksi harga memori RAM berdasarkan spesifikasi teknis dan data pasar tahun 2026, sekaligus menyajikannya dalam bentuk aplikasi web interaktif.
+
+---
+
+## Fitur Utama
+
+* **Eksplorasi & Pembersihan Data (EDA & Preprocessing):** Analisis distribusi spesifikasi dan harga RAM dari dataset pasar tahun 2026.
+* **Pemodelan Machine Learning:** Perbandingan performa algoritma regresi, meliputi **Linear Regression** dan **Random Forest Regression**.
+* **Aplikasi Web Interaktif:** Antarmuka pengguna berbasis web untuk memasukkan spesifikasi RAM dan mendapatkan estimasi harga secara langsung, dilengkapi fitur konversi mata uang.
+
+---
+
+## Struktur Proyek
+
+```text
+TugasBesar-MachineLearning-RB-RPP-main/
+├── artifacts/
+│   └── models/                  # Direktori penyimpanan model terlatih (.pkl / .joblib)
+├── data/
+│   ├── ram_pricing_intelligence_2026.csv  # Dataset mentah harga RAM 2026
+│   └── ram_pricing_Cleaned.csv            # Dataset bersih hasil preprocessing
+├── notebooks/
+│   ├── 01_exploratory_data_analysis.ipynb     # Analisis data eksploratif (EDA)
+│   ├── 02_data_preprocessing.ipynb            # Pembersihan data & feature engineering
+│   ├── 03_linear_regression.ipynb             # Eksperimen model Linear Regression
+│   ├── 04_random_forest_regression1.ipynb     # Eksperimen model Random Forest Regression
+│   └── 05_model_evaluation.ipynb              # Evaluasi dan perbandingan akhir model
+├── webapp/
+│   ├── services/
+│   │   ├── currency.py          # Layanan konversi mata uang
+│   │   └── prediction.py        # Layanan pemuatan model & inferensi prediksi
+│   ├── static/
+│   │   ├── css/style.css        # Styling antarmuka web
+│   │   ├── images/ram-hero.webp # Aset gambar
+│   │   └── js/form.js           # Logika interaksi form pada frontend
+│   ├── templates/
+│   │   └── index.html           # Halaman utama aplikasi web
+│   ├── __init__.py              # Inisialisasi aplikasi web (Flask/FastAPI)
+│   └── routes.py                # Definisi endpoint dan routing web
+├── tests/                       # Direktori pengujian (unit/integration tests)
+├── application.py               # Entry point untuk menjalankan server aplikasi web
+├── requirements.txt             # Daftar dependensi library Python
+└── README.md                    # Dokumentasi proyek
