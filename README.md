@@ -73,3 +73,13 @@ source .venv/bin/activate
 pip install -r requirements.txt
 python application.py
 ```
+
+## Preprocessing dan Melatih Ulang Model
+
+Jika dataset mentah berubah, jalankan perintah berikut dari folder utama proyek. Proses ini memperbarui dataset bersih, mengevaluasi Linear Regression dan Random Forest dengan 5-fold validation yang mengelompokkan spesifikasi identik, lalu menyimpan ulang kedua artefak model.
+
+```powershell
+python -m modeling.train_models
+```
+
+Judul yang menyebut jumlah keping secara eksplisit, seperti `8GBx3`, dipakai untuk menghitung kapasitas total dan jenis paket. Judul dengan beberapa pilihan paket dikeluarkan dari data latih sampai diperiksa manual; daftarnya ada di `artifacts/reports/packaging_review.csv`.

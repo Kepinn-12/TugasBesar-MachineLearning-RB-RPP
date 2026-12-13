@@ -1,0 +1,24 @@
+[
+  {
+    "model": "linear_regression",
+    "cv_mae_usd": 69.76610396458072,
+    "cv_rmse_usd": 222.38952176331725,
+    "cv_r2": 0.7749405389541395,
+    "cv_median_absolute_percentage_error": 0.17402558065147794,
+    "cv_p90_absolute_percentage_error": 0.52269595820778,
+    "evaluation_rows": 2898,
+    "cv_folds": 5,
+    "split_method": "GroupKFold by identical model input features"
+  },
+  {
+    "model": "random_forest",
+    "cv_mae_usd": 70.41206874583958,
+    "cv_rmse_usd": 309.2400195203004,
+    "cv_r2": 0.5648289292066366,
+    "cv_median_absolute_percentage_error": 0.12883147525725164,
+    "cv_p90_absolute_percentage_error": 0.5092205189846831,
+    "evaluation_rows": 2898,
+    "cv_folds": 5,
+    "split_method": "GroupKFold by identical model input features"
+  }
+]

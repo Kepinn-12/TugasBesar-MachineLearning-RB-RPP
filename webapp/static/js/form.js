@@ -179,6 +179,7 @@
       bus_speed_mhz: value('bus_speed_mhz') ? `${value('bus_speed_mhz')} MHz` : '—',
       condition: selectedText('condition'),
       unit_type: selectedText('unit_type'),
+      type: selectedText('type'),
       is_bulk_server: selectedText('is_bulk_server'),
     };
     for (const [name, text] of Object.entries(details)) {
@@ -216,7 +217,7 @@
       clearOldPrice();
       hideErrors();
       if (!hasPrice) {
-        notice.textContent = 'Model belum terhubung';
+        notice.textContent = 'Isi spesifikasi RAM untuk melihat estimasi harga.';
       }
       showFeedback(useExample
         ? 'Contoh dari dataset sudah diisi. Kamu bisa mengubahnya sebelum mengecek estimasi.'
@@ -245,7 +246,7 @@
   const historyEmpty = document.querySelector('#history-empty');
   const historyStatus = document.querySelector('#history-status');
   const clearHistory = document.querySelector('#clear-history');
-  const storageKey = 'rpps-predictions-v1';
+  const storageKey = 'rpps-predictions-v2';
   let history = [];
 
   function validRecord(record) {

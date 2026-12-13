@@ -76,6 +76,13 @@
             </select>
           {{ input_error('unit_type') }}
           </label>
+          <label>Format modul RAM
+            <select name="type" required aria-describedby="error-type" aria-invalid="{{ 'true' if field_errors.get('type') else 'false' }}">
+              <option value="" disabled {% if not values.get('type') %}selected{% endif %}>Pilih format modul</option>
+              {% for value in options.type %}<option value="{{ value }}" {% if values.get('type') == value %}selected{% endif %}>{{ value }}</option>{% endfor %}
+            </select>
+            {{ input_error('type') }}
+          </label>
           <label class="full-width">Kategori tambahan: bulk / server
             <select name="is_bulk_server" required aria-describedby="error-is_bulk_server" aria-invalid="{{ 'true' if field_errors.get('is_bulk_server') else 'false' }}">
               <option value="" disabled {% if not values.get('is_bulk_server') %}selected{% endif %}>Pilih kategori</option>
@@ -98,6 +105,7 @@
             <div><dt>Kecepatan</dt><dd data-summary="bus_speed_mhz">{{ (values.get('bus_speed_mhz') ~ ' MHz') if values.get('bus_speed_mhz') else '—' }}</dd></div>
             <div><dt>Kondisi</dt><dd data-summary="condition">{{ condition_labels.get(values.get('condition'), '—') }}</dd></div>
             <div><dt>Paket</dt><dd data-summary="unit_type">{{ unit_labels.get(values.get('unit_type'), '—') }}</dd></div>
+            <div><dt>Format modul</dt><dd data-summary="type">{{ values.get('type', '—') }}</dd></div>
             <div><dt>Bulk / server</dt><dd data-summary="is_bulk_server">{{ ('Ya' if values.get('is_bulk_server') == '1' else 'Tidak') if values.get('is_bulk_server') in ['0', '1'] else '—' }}</dd></div>
           </dl>
         </section>
@@ -113,7 +121,7 @@
         <div class="notice" data-result-notice role="status">
           {% if price_usd is not none %}
           <strong>Estimasi harga RAM.</strong><p>Nilai rupiah merupakan konversi dari estimasi USD{% if quote %} menggunakan kurs di atas{% endif %}. Harga toko dapat berbeda.</p>
-          {% else %}<p>Model belum terhubung</p>{% endif %}
+          {% else %}<p>Isi spesifikasi RAM untuk melihat estimasi harga.</p>{% endif %}
         </div>
       </aside>
     </section>
@@ -121,7 +129,7 @@
 
     <section class="history-section" aria-labelledby="history-title" hidden>
       <div class="history-heading"><div><h2 id="history-title">Prediksi terakhir</h2><p>Lima hasil terakhir di browser ini. Harga dan kurs mengikuti waktu prediksi.</p></div><button type="button" class="button-text" id="clear-history" hidden>Hapus riwayat</button></div>
-      <p id="history-empty" class="history-empty">Model belum terhubung</p>
+      <p id="history-empty" class="history-empty">Belum ada prediksi di browser ini.</p>
       <ul id="history-list" class="history-list"></ul>
       <p id="history-status" class="history-empty" role="status" hidden></p>
     </section>
@@ -133,7 +141,7 @@
           <summary>Apa itu DDR3, DDR4, dan DDR5?</summary>
           <div class="help-content">
             <p>DDR3, DDR4, dan DDR5 adalah generasi RAM. Pilih yang tertulis pada produk atau spesifikasi RAM kamu.</p>
-            <p>Di salinan dataset ini ada {% for generation in options.ram_generation %}<strong>{{ generation }}: {{ category_counts.ram_generation[generation] }} listing</strong>{{ ', ' if not loop.last else '.' }}{% endfor %} DDR3 tetap tersedia di form karena memang tercatat, tetapi datanya sangat sedikit. Pilihan yang dipakai model final akan mengikuti hasil pembersihan data tim.</p>
+            <p>Di dataset model-ready ini ada {% for generation in options.ram_generation %}<strong>{{ generation }}: {{ category_counts.ram_generation[generation] }} listing</strong>{{ ', ' if not loop.last else '.' }}{% endfor %} DDR3 tetap tersedia karena tercatat, tetapi jumlah listingnya sedikit sehingga estimasinya dapat kurang stabil.</p>
           </div>
         </details>
         <details>
@@ -173,15 +181,14 @@
           <summary>Apa maksud kategori tambahan bulk / server?</summary>
           <div class="help-content">
             <p><strong>Bulk</strong> berarti dijual banyak keping sekaligus. <strong>Server</strong> adalah komputer untuk menjalankan layanan; RAM untuk server dapat mempunyai spesifikasi khusus.</p>
-            <p>Kolom <code>is_bulk_server</code> adalah penanda tambahan dari dataset: <strong>Ya = 1</strong> dan <strong>Tidak = 0</strong>. Penanda ini terpisah dari jenis paket.</p>
-            <p>Data mentahnya belum konsisten: ada paket Bulk yang ditandai 0 dan paket Single yang ditandai 1. Jadi, pilihan ini bukan pemeriksa kompatibilitas RAM. Tim model perlu memeriksa penanda ini sebelum memutuskan apakah tetap dipakai.</p>
+            <p>Kolom <code>is_bulk_server</code> adalah penanda tambahan dari dataset: <strong>Ya = 1</strong> dan <strong>Tidak = 0</strong>. Penanda ini terpisah dari jumlah keping pada jenis paket dan dipakai sebagai salah satu fitur model. Ini bukan pemeriksa kompatibilitas RAM.</p>
           </div>
         </details>
         <details>
           <summary>Apakah semua pilihan sudah mengikuti dataset?</summary>
           <div class="help-content">
             <p>Pilihan generasi, merek, kondisi, jenis paket, dan penanda bulk/server diambil langsung dari CSV yang ada di repo. Jumlahnya saat ini {{ '{:,}'.format(listing_count).replace(',', '.') }} listing. Label yang diterjemahkan tetap mengirim nilai kategori aslinya.</p>
-            <p>Dataset masih mentah: beberapa nama merek berbeda penulisan, dan ada kapasitas atau kecepatan yang kosong. Form ini menyiapkan input produk; fitur dan pilihan final akan disamakan dengan model yang dipilih tim.</p>
+            <p>Data kategori dan kapasitas diproses sebelum training. Jumlah keping dari judul yang jelas dipakai untuk menghitung kapasitas total dan jenis paket. Judul yang menawarkan beberapa opsi paket dikeluarkan dari training sampai diperiksa.</p>
           </div>
         </details>
       </div>
