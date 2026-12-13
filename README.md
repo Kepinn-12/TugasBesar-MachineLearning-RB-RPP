@@ -55,3 +55,22 @@ TugasBesar-MachineLearning-RB-RPP-main/
 ├── application.py               # Entry point untuk menjalankan server aplikasi web
 ├── requirements.txt             # Daftar dependensi library Python
 └── README.md                    # Dokumentasi proyek
+```
+
+## Menjalankan Web App
+
+Jalankan perintah berikut dari folder utama proyek.
+
+```powershell
+### Windows (PowerShell)
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python application.py
+
+### macOS / Linux
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python application.py
+```
