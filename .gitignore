@@ -1,2 +1,8 @@
+<<<<<<< HEAD
 
 __pycache__/
+=======
+.venv/
+__pycache__/
+*.py[cod]
+>>>>>>> origin/main
