@@ -1,8 +1,2 @@
-<<<<<<< HEAD
-
-__pycache__/
-=======
-.venv/
-__pycache__/
-*.py[cod]
->>>>>>> origin/main
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
