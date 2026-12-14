@@ -10,7 +10,7 @@ from pathlib import Path
 import joblib
 import pandas as pd
 
-MODEL_PATH = Path(__file__).resolve().parents[2] /"artifacts"/ "models" / "LinearReggressi.joblib"
+MODEL_PATH = Path(__file__).resolve().parents[2] /"artifacts"/ "models" / "RandomForest.joblib"
 _model = joblib.load(MODEL_PATH)
 
 
