@@ -92,6 +92,13 @@
           {{ input_error('is_bulk_server') }}
           </label>
         </div>
+        <label class="model-choice">Model prediksi
+          <select name="model" required aria-describedby="error-model" aria-invalid="{{ 'true' if field_errors.get('model') else 'false' }}">
+            <option value="" disabled {% if model_key not in models %}selected{% endif %}>Pilih model</option>
+            {% for key, model in models.items() %}<option value="{{ key }}" {% if model_key == key %}selected{% endif %}>{{ model.name }}</option>{% endfor %}
+          </select>
+          {{ input_error('model') }}
+        </label>
         <div class="form-actions"><button type="submit" name="action" value="predict" data-predict-button><span class="loading-spinner" aria-hidden="true"></span><span data-submit-label>Cek estimasi</span><span data-submit-arrow aria-hidden="true">→</span></button><span>Semua kolom wajib diisi.</span></div>
       </form>
       <form id="form-tools-action" method="post" action="{{ url_for('web.home') }}#prediksi" hidden></form>
@@ -107,6 +114,7 @@
               <div><dt>{{ label }}</dt><dd data-summary="{{ field }}">{{ values.get(field) if values.get(field) in options[field] else '—' }}</dd></div>
             {% endfor %}
             <div><dt>Bulk / server</dt><dd data-summary="is_bulk_server">{{ bulk_labels.get(values.get('is_bulk_server'), '—') }}</dd></div>
+            <div><dt>Model</dt><dd data-summary="model">{{ models[model_key].name if model_key in models else '—' }}</dd></div>
           </dl>
         </section>
         <div class="currency-result primary-result"><h3>Rupiah <span>IDR</span></h3><p class="price" data-price>{{ price_idr if price_idr is not none else '—' }}</p></div>

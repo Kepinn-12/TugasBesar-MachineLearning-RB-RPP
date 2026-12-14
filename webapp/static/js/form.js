@@ -4,6 +4,9 @@
 
   const fields = Array.from(form.querySelectorAll('input[name], select[name]'));
   const brand = form.elements.namedItem('brand');
+  const model = form.elements.namedItem('model');
+  const modelLabels = new Map(Array.from(model.options, option => [option.value, option.textContent.trim()]));
+  modelLabels.delete('');
   const allowedBrands = new Set(Array.from(document.querySelectorAll('#brand-options option'), option => option.value));
   const example = JSON.parse(document.querySelector('#example-values').textContent);
   const feedback = document.querySelector('#form-feedback');
@@ -28,6 +31,7 @@
       condition: 'Pilih kondisi barang.', unit_type: 'Pilih jenis paket.',
       type: 'Pilih jenis modul RAM.',
       is_bulk_server: 'Pilih kategori bulk / server.',
+      model: 'Pilih model prediksi.',
     };
     if (field.type === 'number') {
       const number = Number(value);
@@ -182,6 +186,7 @@
       unit_type: selectedText('unit_type'),
       type: selectedText('type'),
       is_bulk_server: selectedText('is_bulk_server'),
+      model: selectedText('model'),
     };
     for (const [name, text] of Object.entries(details)) {
       document.querySelector(`[data-summary="${name}"]`).textContent = text;
@@ -191,7 +196,7 @@
   function clearOldPrice() {
     if (!hasPrice || priceCleared) return;
     document.querySelectorAll('[data-price]').forEach(node => { node.textContent = '—'; });
-    notice.textContent = 'Spesifikasi berubah. Klik Cek estimasi untuk menghitung ulang.';
+    notice.textContent = 'Isian berubah. Klik Cek estimasi untuk menghitung ulang.';
     priceCleared = true;
   }
 
@@ -211,7 +216,9 @@
     button.addEventListener('click', event => {
       event.preventDefault();
       const useExample = button.value === 'example';
-      fields.forEach(field => { field.value = useExample ? example[field.name] ?? '' : ''; });
+      fields.forEach(field => {
+        if (field !== model) field.value = useExample ? example[field.name] ?? '' : '';
+      });
       closeBrands();
       updateBrandValidity();
       updateSummary();
@@ -222,7 +229,7 @@
       }
       showFeedback(useExample
         ? 'Contoh dari dataset sudah diisi. Kamu bisa mengubahnya sebelum mengecek estimasi.'
-        : 'Semua isian sudah dikosongkan.');
+        : 'Isian spesifikasi sudah dikosongkan.');
     });
   });
 
@@ -254,7 +261,7 @@
     return record && typeof record.id === 'string' && typeof record.price_usd === 'string'
       && (record.price_idr === null || typeof record.price_idr === 'string')
       && Number.isFinite(Date.parse(record.created_at)) && record.inputs
-      && fields.every(field => (field.name === 'type' && record.inputs.type == null)
+      && fields.every(field => (['type', 'model'].includes(field.name) && record.inputs[field.name] == null)
         || ['string', 'number'].includes(typeof record.inputs[field.name]));
   }
 
@@ -283,7 +290,9 @@
       const content = document.createElement('div');
       const title = document.createElement('p');
       title.className = 'history-title';
-      title.textContent = `${record.inputs.brand} · ${record.inputs.ram_generation} · ${record.inputs.capacity_gb} GB`;
+      const modelName = modelLabels.get(record.inputs.model);
+      title.textContent = `${record.inputs.brand} · ${record.inputs.ram_generation} · ${record.inputs.capacity_gb} GB`
+        + (modelName ? ` · ${modelName}` : '');
       const prices = document.createElement('p');
       prices.className = 'history-prices';
       prices.textContent = `${record.price_idr || 'Rupiah belum tersedia'} · ${record.price_usd}`;
@@ -297,7 +306,9 @@
       reuse.className = 'button-secondary';
       reuse.textContent = 'Gunakan lagi';
       reuse.addEventListener('click', () => {
-        fields.forEach(field => { field.value = String(record.inputs[field.name] ?? ''); });
+        fields.forEach(field => {
+          if (field !== model || modelName) field.value = String(record.inputs[field.name] ?? '');
+        });
         closeBrands();
         hideErrors();
         updateBrandValidity();

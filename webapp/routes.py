@@ -39,6 +39,7 @@ OPTIONS = load_dataset_options()
 @web.route("/", methods=["GET", "POST"])
 def home():
     action = request.form.get("action", "predict")
+    model_key = request.form.get("model", prediction.DEFAULT_MODEL)
     values = request.form.to_dict() if request.method == "POST" else {}
     form_message = ""
     if request.method == "POST" and action == "example":
@@ -46,12 +47,14 @@ def home():
         form_message = "Contoh dari dataset sudah diisi. Kamu bisa mengubahnya sebelum mengecek estimasi."
     elif request.method == "POST" and action == "clear":
         values = {}
-        form_message = "Semua isian sudah dikosongkan."
+        form_message = "Isian spesifikasi sudah dikosongkan."
     errors = []
     field_errors = {}
     status = 200
     submitted = request.method == "POST" and action not in ("example", "clear")
     if submitted:
+        if model_key not in prediction.MODELS:
+            field_errors["model"] = "Pilih model prediksi."
         if values.get("brand") not in OPTIONS["brand"]:
             field_errors["brand"] = "Pilih brand dari daftar saran."
         category_messages = {
@@ -84,7 +87,7 @@ def home():
             is_bulk_server=int(values['is_bulk_server']),
         )
         try:
-            estimate = prediction.predict_price_usd(features)
+            estimate = prediction.predict_price_usd(features, model_key)
         except prediction.PredictionUnavailable:
             current_app.logger.exception("Could not run the RAM price model")
             errors.append("Model belum bisa menghitung estimasi. Coba lagi nanti.")
@@ -100,12 +103,12 @@ def home():
                 history_record = {
                     "id": uuid4().hex,
                     "created_at": datetime.now(timezone.utc).isoformat(),
-                    "inputs": features,
+                    "inputs": {**features, "model": model_key},
                     "price_usd": price_usd, "price_idr": price_idr,
                     "rate_date": quote.date.isoformat() if quote else None,
                 }
     return render_template(
-        "index.html", options=OPTIONS,
+        "index.html", options=OPTIONS, models=prediction.MODELS, model_key=model_key,
         values=values, errors=errors, field_errors=field_errors,
         price_usd=price_usd, price_idr=price_idr, quote=quote,
         formatted_rate=format_idr(quote.rate) if quote else None,
