@@ -56,7 +56,7 @@
           </label>
           <label>Kapasitas total <span class="unit">GB</span>
             <input name="capacity_gb" type="number" min="1" step="1" placeholder="Contoh: 32" value="{{ values.get('capacity_gb', '') }}" required aria-describedby="error-capacity_gb" aria-invalid="{{ 'true' if field_errors.get('capacity_gb') else 'false' }}">
-            <small>Contoh: 2 keping × 8 GB = 16 GB.</small>
+            <small>Contoh: 2 keping × 8 GB = Maka isi 16 GB.</small>
           {{ input_error('capacity_gb') }}
           </label>
           <label>Kecepatan bus <span class="unit">MHz</span>
