@@ -4,7 +4,7 @@ from functools import lru_cache
 from pathlib import Path
 from pickle import UnpicklingError
 
-MODEL_PATH = Path(__file__).resolve().parents[2] / "artifacts" / "models" / "LinearReggressi.joblib"
+MODEL_PATH = Path(__file__).resolve().parents[2] / "artifacts" / "models" / "RandomForest.joblib"
 
 
 class PredictionUnavailable(RuntimeError):
