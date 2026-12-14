@@ -25,7 +25,7 @@
     const value = field.value.trim();
     const messages = {
       ram_generation: 'Pilih generasi RAM.', brand: 'Pilih merek dari daftar saran.',
-      condition: 'Pilih kondisi barang.', unit_type: 'Pilih jenis paket.',
+      condition: 'Pilih kondisi barang.', unit_type: 'Pilih jenis paket.', type: 'Pilih tipe RAM.',
       is_bulk_server: 'Pilih kategori bulk / server.',
     };
     if (field.type === 'number') {
@@ -179,6 +179,7 @@
       bus_speed_mhz: value('bus_speed_mhz') ? `${value('bus_speed_mhz')} MHz` : '—',
       condition: selectedText('condition'),
       unit_type: selectedText('unit_type'),
+      type: selectedText('type'),
       is_bulk_server: selectedText('is_bulk_server'),
     };
     for (const [name, text] of Object.entries(details)) {

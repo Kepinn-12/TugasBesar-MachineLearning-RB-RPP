@@ -65,16 +65,23 @@
           <label>Kondisi barang
             <select name="condition" required aria-describedby="error-condition" aria-invalid="{{ 'true' if field_errors.get('condition') else 'false' }}">
               <option value="" disabled {% if not values.get('condition') %}selected{% endif %}>Pilih kondisi</option>
-              {% for value in options.condition %}<option value="{{ value }}" {% if values.get('condition') == value %}selected{% endif %}>{{ condition_labels.get(value, value) }}</option>{% endfor %}
+              {% for value in options.condition %}<option value="{{ value }}" {% if values.get('condition') == value %}selected{% endif %}>{{ value }}</option>{% endfor %}
             </select>
           {{ input_error('condition') }}
           </label>
           <label>Jenis paket
             <select name="unit_type" required aria-describedby="error-unit_type" aria-invalid="{{ 'true' if field_errors.get('unit_type') else 'false' }}">
               <option value="" disabled {% if not values.get('unit_type') %}selected{% endif %}>Pilih paket</option>
-              {% for value in options.unit_type %}<option value="{{ value }}" {% if values.get('unit_type') == value %}selected{% endif %}>{{ unit_labels.get(value, value) }}</option>{% endfor %}
+              {% for value in options.unit_type %}<option value="{{ value }}" {% if values.get('unit_type') == value %}selected{% endif %}>{{ value }}</option>{% endfor %}
             </select>
           {{ input_error('unit_type') }}
+          </label>
+          <label>Tipe RAM
+            <select name="type" required aria-describedby="error-type" aria-invalid="{{ 'true' if field_errors.get('type') else 'false' }}">
+              <option value="" disabled {% if not values.get('type') %}selected{% endif %}>Pilih tipe RAM</option>
+              {% for value in options.type %}<option value="{{ value }}" {% if values.get('type') == value %}selected{% endif %}>{{ value }}</option>{% endfor %}
+            </select>
+          {{ input_error('type') }}
           </label>
           <label class="full-width">Kategori tambahan: bulk / server
             <select name="is_bulk_server" required aria-describedby="error-is_bulk_server" aria-invalid="{{ 'true' if field_errors.get('is_bulk_server') else 'false' }}">
@@ -96,8 +103,9 @@
           <p class="summary-headline" data-summary-headline>{% if values.get('brand') or values.get('ram_generation') or values.get('capacity_gb') %}{{ values.get('brand') or 'Merek belum dipilih' }} · {{ values.get('ram_generation') or 'Generasi belum dipilih' }} · {{ (values.get('capacity_gb') ~ ' GB') if values.get('capacity_gb') else 'Kapasitas belum diisi' }}{% else %}Belum ada spesifikasi{% endif %}</p>
           <dl>
             <div><dt>Kecepatan</dt><dd data-summary="bus_speed_mhz">{{ (values.get('bus_speed_mhz') ~ ' MHz') if values.get('bus_speed_mhz') else '—' }}</dd></div>
-            <div><dt>Kondisi</dt><dd data-summary="condition">{{ condition_labels.get(values.get('condition'), '—') }}</dd></div>
-            <div><dt>Paket</dt><dd data-summary="unit_type">{{ unit_labels.get(values.get('unit_type'), '—') }}</dd></div>
+            <div><dt>Kondisi</dt><dd data-summary="condition">{{ values.get('condition') or '—' }}</dd></div>
+            <div><dt>Paket</dt><dd data-summary="unit_type">{{ values.get('unit_type') or '—' }}</dd></div>
+            <div><dt>Tipe RAM</dt><dd data-summary="type">{{ values.get('type') or '—' }}</dd></div>
             <div><dt>Bulk / server</dt><dd data-summary="is_bulk_server">{{ ('Ya' if values.get('is_bulk_server') == '1' else 'Tidak') if values.get('is_bulk_server') in ['0', '1'] else '—' }}</dd></div>
           </dl>
         </section>

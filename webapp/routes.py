@@ -10,7 +10,7 @@ from webapp.services import prediction
 from webapp.services.currency import get_usd_idr, convert_usd_to_idr, format_usd, format_idr
 
 web = Blueprint("web", __name__)
-DATASET_PATH = Path(__file__).resolve().parents[1] / "data" / "ram_pricing_intelligence_2026.csv"
+DATASET_PATH = Path(__file__).resolve().parents[1] / "data" / "ram_pricing_Cleaned.csv"
 CONDITION_LABELS = {
     "New": "Baru", "Used": "Bekas pakai", "Open box": "Kemasan sudah dibuka",
     "Excellent - Refurbished": "Dipulihkan — seperti baru",
@@ -20,9 +20,9 @@ CONDITION_LABELS = {
 UNIT_LABELS = {"Single": "Satu keping", "Dual Kit": "Paket dua keping", "Bulk": "Paket banyak keping"}
 # Product specifications from an actual CSV listing; no price is used.
 EXAMPLE_VALUES = {
-    "ram_generation": "DDR4", "brand": "Corsair", "capacity_gb": "16",
+    "ram_generation": "DDR4", "brand": "Kingston", "capacity_gb": "16",
     "bus_speed_mhz": "3200", "condition": "New", "unit_type": "Dual Kit",
-    "is_bulk_server": "0",
+    "type": "UDIMM", "is_bulk_server": "0",
 }
 
 
@@ -32,7 +32,7 @@ def load_dataset_options():
         rows = list(csv.DictReader(source))
     options = {
         field: sorted({row[field].strip() for row in rows if row[field].strip()}, key=str.casefold)
-        for field in ("ram_generation", "brand", "condition", "unit_type", "is_bulk_server")
+        for field in ("ram_generation", "brand", "condition", "unit_type", "type", "is_bulk_server")
     }
     counts = {
         field: Counter(row[field].strip() for row in rows)
@@ -63,7 +63,8 @@ def home():
             field_errors["brand"] = "Pilih merek dari daftar saran."
         category_messages = {
             "ram_generation": "Pilih generasi RAM.", "condition": "Pilih kondisi barang.",
-            "unit_type": "Pilih jenis paket.", "is_bulk_server": "Pilih kategori bulk / server.",
+            "unit_type": "Pilih jenis paket.", "type": "Pilih tipe RAM.",
+            "is_bulk_server": "Pilih kategori bulk / server.",
         }
         for field, message in category_messages.items():
             if values.get(field) not in OPTIONS[field]:
