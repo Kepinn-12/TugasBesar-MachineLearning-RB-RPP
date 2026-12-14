@@ -24,8 +24,9 @@
   function fieldMessage(field) {
     const value = field.value.trim();
     const messages = {
-      ram_generation: 'Pilih generasi RAM.', brand: 'Pilih merek dari daftar saran.',
-      condition: 'Pilih kondisi barang.', unit_type: 'Pilih jenis paket.', type: 'Pilih tipe RAM.',
+      ram_generation: 'Pilih generasi RAM.', brand: 'Pilih brand dari daftar saran.',
+      condition: 'Pilih kondisi barang.', unit_type: 'Pilih jenis paket.',
+      type: 'Pilih jenis modul RAM.',
       is_bulk_server: 'Pilih kategori bulk / server.',
     };
     if (field.type === 'number') {
@@ -156,7 +157,7 @@
 
   function updateBrandValidity() {
     brand.setCustomValidity(brand.value && !allowedBrands.has(brand.value)
-      ? 'Pilih merek dari daftar saran yang muncul saat kamu mengetik.' : '');
+      ? 'Pilih brand dari daftar saran yang muncul saat kamu mengetik.' : '');
   }
 
   function showFeedback(message) {
@@ -173,7 +174,7 @@
     const value = name => form.elements.namedItem(name).value;
     const main = [value('brand'), value('ram_generation'), value('capacity_gb')];
     document.querySelector('[data-summary-headline]').textContent = main.some(Boolean)
-      ? `${main[0] || 'Merek belum dipilih'} · ${main[1] || 'Generasi belum dipilih'} · ${main[2] ? `${main[2]} GB` : 'Kapasitas belum diisi'}`
+      ? `${main[0] || 'Brand belum dipilih'} · ${main[1] || 'Generasi belum dipilih'} · ${main[2] ? `${main[2]} GB` : 'Kapasitas belum diisi'}`
       : 'Belum ada spesifikasi';
     const details = {
       bus_speed_mhz: value('bus_speed_mhz') ? `${value('bus_speed_mhz')} MHz` : '—',
@@ -217,7 +218,7 @@
       clearOldPrice();
       hideErrors();
       if (!hasPrice) {
-        notice.textContent = 'Model belum terhubung';
+        notice.textContent = 'Isi spesifikasi untuk melihat estimasi harga.';
       }
       showFeedback(useExample
         ? 'Contoh dari dataset sudah diisi. Kamu bisa mengubahnya sebelum mengecek estimasi.'
@@ -253,7 +254,8 @@
     return record && typeof record.id === 'string' && typeof record.price_usd === 'string'
       && (record.price_idr === null || typeof record.price_idr === 'string')
       && Number.isFinite(Date.parse(record.created_at)) && record.inputs
-      && fields.every(field => ['string', 'number'].includes(typeof record.inputs[field.name]));
+      && fields.every(field => (field.name === 'type' && record.inputs.type == null)
+        || ['string', 'number'].includes(typeof record.inputs[field.name]));
   }
 
   function storageMessage() {
@@ -295,13 +297,15 @@
       reuse.className = 'button-secondary';
       reuse.textContent = 'Gunakan lagi';
       reuse.addEventListener('click', () => {
-        fields.forEach(field => { field.value = String(record.inputs[field.name]); });
+        fields.forEach(field => { field.value = String(record.inputs[field.name] ?? ''); });
         closeBrands();
         hideErrors();
         updateBrandValidity();
         updateSummary();
         clearOldPrice();
-        showFeedback('Spesifikasi dari riwayat sudah diisi. Klik Cek estimasi untuk menghitung dengan kurs terbaru yang tersedia.');
+        showFeedback(fields.some(field => !field.value)
+          ? 'Spesifikasi dari riwayat sudah diisi. Lengkapi kolom yang masih kosong sebelum mengecek estimasi.'
+          : 'Spesifikasi dari riwayat sudah diisi. Klik Cek estimasi untuk menghitung dengan kurs terbaru yang tersedia.');
         form.scrollIntoView({ behavior: 'auto', block: 'start' });
       });
       item.append(content, reuse);

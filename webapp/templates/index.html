@@ -14,6 +14,7 @@
     <div class="brand"><span class="brand-mark" aria-hidden="true">RPPS<span>.</span></span><span>RAM Price Prediction System</span></div>
   </header>
   <main class="shell">
+    {% set bulk_labels = {'0': 'Tidak', '1': 'Ya'} %}
     <section class="intro">
       <div class="intro-copy">
         <p class="overline">SEBELUM UPGRADE</p>
@@ -43,14 +44,14 @@
             </select>
           {{ input_error('ram_generation') }}
           </label>
-          <label class="brand-field">Merek
-            <input name="brand" type="text" list="brand-options" autocomplete="off" placeholder="Ketik nama merek" value="{{ values.get('brand', '') }}" aria-describedby="brand-hint error-brand" required aria-invalid="{{ 'true' if field_errors.get('brand') else 'false' }}">
+          <label class="brand-field">Brand
+            <input name="brand" type="text" list="brand-options" autocomplete="off" placeholder="Ketik nama brand" value="{{ values.get('brand', '') }}" aria-describedby="brand-hint error-brand" required aria-invalid="{{ 'true' if field_errors.get('brand') else 'false' }}">
             <datalist id="brand-options">
               {% for value in options.brand %}<option value="{{ value }}"></option>{% endfor %}
             </datalist>
-            <ul class="brand-matches" id="brand-matches" role="listbox" aria-label="Saran merek" hidden></ul>
-            <span class="brand-empty" id="brand-empty" role="status" hidden>Merek tidak ditemukan. Coba nama lain.</span>
-            <small id="brand-hint">Ketik untuk mencari. Kosongkan teks untuk melihat semua merek.</small>
+            <ul class="brand-matches" id="brand-matches" role="listbox" aria-label="Saran brand" hidden></ul>
+            <span class="brand-empty" id="brand-empty" role="status" hidden>Brand tidak ditemukan. Coba nama lain.</span>
+            <small id="brand-hint">Ketik untuk mencari brand.</small>
           {{ input_error('brand') }}
           </label>
           <label>Kapasitas total <span class="unit">GB</span>
@@ -76,19 +77,18 @@
             </select>
           {{ input_error('unit_type') }}
           </label>
-          <label>Tipe RAM
+          <label>Jenis modul RAM
             <select name="type" required aria-describedby="error-type" aria-invalid="{{ 'true' if field_errors.get('type') else 'false' }}">
-              <option value="" disabled {% if not values.get('type') %}selected{% endif %}>Pilih tipe RAM</option>
+              <option value="" disabled {% if values.get('type') not in options.type %}selected{% endif %}>Pilih jenis modul</option>
               {% for value in options.type %}<option value="{{ value }}" {% if values.get('type') == value %}selected{% endif %}>{{ value }}</option>{% endfor %}
             </select>
           {{ input_error('type') }}
           </label>
-          <label class="full-width">Kategori tambahan: bulk / server
+          <label>Kategori tambahan: bulk / server
             <select name="is_bulk_server" required aria-describedby="error-is_bulk_server" aria-invalid="{{ 'true' if field_errors.get('is_bulk_server') else 'false' }}">
               <option value="" disabled {% if not values.get('is_bulk_server') %}selected{% endif %}>Pilih kategori</option>
-              {% for value in options.is_bulk_server %}<option value="{{ value }}" {% if values.get('is_bulk_server') == value %}selected{% endif %}>{{ 'Ya' if value == '1' else 'Tidak' }}</option>{% endfor %}
+              {% for value in options.is_bulk_server %}<option value="{{ value }}" {% if values.get('is_bulk_server') == value %}selected{% endif %}>{{ bulk_labels[value] }}</option>{% endfor %}
             </select>
-            
           {{ input_error('is_bulk_server') }}
           </label>
         </div>
@@ -100,13 +100,13 @@
         <p class="section-description">Satu estimasi, dalam dua mata uang.</p>
         <section class="spec-summary" aria-labelledby="summary-title">
           <h3 id="summary-title">RAM yang dipilih</h3>
-          <p class="summary-headline" data-summary-headline>{% if values.get('brand') or values.get('ram_generation') or values.get('capacity_gb') %}{{ values.get('brand') or 'Merek belum dipilih' }} · {{ values.get('ram_generation') or 'Generasi belum dipilih' }} · {{ (values.get('capacity_gb') ~ ' GB') if values.get('capacity_gb') else 'Kapasitas belum diisi' }}{% else %}Belum ada spesifikasi{% endif %}</p>
+          <p class="summary-headline" data-summary-headline>{% if values.get('brand') or values.get('ram_generation') or values.get('capacity_gb') %}{{ values.get('brand') or 'Brand belum dipilih' }} · {{ values.get('ram_generation') or 'Generasi belum dipilih' }} · {{ (values.get('capacity_gb') ~ ' GB') if values.get('capacity_gb') else 'Kapasitas belum diisi' }}{% else %}Belum ada spesifikasi{% endif %}</p>
           <dl>
             <div><dt>Kecepatan</dt><dd data-summary="bus_speed_mhz">{{ (values.get('bus_speed_mhz') ~ ' MHz') if values.get('bus_speed_mhz') else '—' }}</dd></div>
-            <div><dt>Kondisi</dt><dd data-summary="condition">{{ values.get('condition') or '—' }}</dd></div>
-            <div><dt>Paket</dt><dd data-summary="unit_type">{{ values.get('unit_type') or '—' }}</dd></div>
-            <div><dt>Tipe RAM</dt><dd data-summary="type">{{ values.get('type') or '—' }}</dd></div>
-            <div><dt>Bulk / server</dt><dd data-summary="is_bulk_server">{{ ('Ya' if values.get('is_bulk_server') == '1' else 'Tidak') if values.get('is_bulk_server') in ['0', '1'] else '—' }}</dd></div>
+            {% for field, label in [('condition', 'Kondisi'), ('unit_type', 'Paket'), ('type', 'Jenis modul')] %}
+              <div><dt>{{ label }}</dt><dd data-summary="{{ field }}">{{ values.get(field) if values.get(field) in options[field] else '—' }}</dd></div>
+            {% endfor %}
+            <div><dt>Bulk / server</dt><dd data-summary="is_bulk_server">{{ bulk_labels.get(values.get('is_bulk_server'), '—') }}</dd></div>
           </dl>
         </section>
         <div class="currency-result primary-result"><h3>Rupiah <span>IDR</span></h3><p class="price" data-price>{{ price_idr if price_idr is not none else '—' }}</p></div>
@@ -121,7 +121,8 @@
         <div class="notice" data-result-notice role="status">
           {% if price_usd is not none %}
           <strong>Estimasi harga RAM.</strong><p>Nilai rupiah merupakan konversi dari estimasi USD{% if quote %} menggunakan kurs di atas{% endif %}. Harga toko dapat berbeda.</p>
-          {% else %}<p>Model belum terhubung</p>{% endif %}
+          {% elif not errors %}<p>Isi spesifikasi untuk melihat estimasi harga.</p>
+          {% else %}<p>Estimasi belum tersedia.</p>{% endif %}
         </div>
       </aside>
     </section>
@@ -129,7 +130,7 @@
 
     <section class="history-section" aria-labelledby="history-title" hidden>
       <div class="history-heading"><div><h2 id="history-title">Prediksi terakhir</h2><p>Lima hasil terakhir di browser ini. Harga dan kurs mengikuti waktu prediksi.</p></div><button type="button" class="button-text" id="clear-history" hidden>Hapus riwayat</button></div>
-      <p id="history-empty" class="history-empty">Model belum terhubung</p>
+      <p id="history-empty" class="history-empty">Belum ada prediksi.</p>
       <ul id="history-list" class="history-list"></ul>
       <p id="history-status" class="history-empty" role="status" hidden></p>
     </section>
@@ -141,20 +142,19 @@
           <summary>Apa itu DDR3, DDR4, dan DDR5?</summary>
           <div class="help-content">
             <p>DDR3, DDR4, dan DDR5 adalah generasi RAM. Pilih yang tertulis pada produk atau spesifikasi RAM kamu.</p>
-            <p>Di salinan dataset ini ada {% for generation in options.ram_generation %}<strong>{{ generation }}: {{ category_counts.ram_generation[generation] }} listing</strong>{{ ', ' if not loop.last else '.' }}{% endfor %} DDR3 tetap tersedia di form karena memang tercatat, tetapi datanya sangat sedikit. Pilihan yang dipakai model final akan mengikuti hasil pembersihan data tim.</p>
           </div>
         </details>
         <details>
           <summary>Apa bedanya kondisi barang yang tersedia?</summary>
           <div class="help-content">
-            <p>Kondisi mengikuti keterangan penjual pada listing. Terjemahan di form tetap mengacu pada kategori asli berikut.</p>
+            <p>Kondisi mengikuti keterangan penjual pada listing.</p>
             <dl class="term-list">
-              <div><dt>Baru <span>New</span></dt><dd>Barang baru yang belum dipakai.</dd></div>
-              <div><dt>Bekas pakai <span>Used</span></dt><dd>Barang yang sudah pernah digunakan. Dapat memiliki bekas pemakaian.</dd></div>
-              <div><dt>Kemasan sudah dibuka <span>Open box</span></dt><dd>Barang dalam kondisi seperti baru, tetapi kemasannya sudah dibuka atau bukan kemasan aslinya. Kategori ini berbeda dari barang bekas pakai biasa.</dd></div>
-              <div><dt>Dipulihkan — seperti baru <span>Excellent - Refurbished</span></dt><dd>Barang yang diperiksa, dibersihkan, dan dipulihkan agar berfungsi kembali, dengan kondisi tampilan mendekati baru. Inilah yang sering disebut “rekondisi” atau <em>refurbished</em>.</dd></div>
-              <div><dt>Dipulihkan — sangat baik <span>Very Good - Refurbished</span></dt><dd>Sama-sama sudah dipulihkan dan berfungsi, tetapi bisa memiliki bekas pemakaian ringan. Tingkat kondisi tampilannya berbeda dari kategori “seperti baru”.</dd></div>
-              <div><dt>Tidak berfungsi / untuk suku cadang <span>For parts or not working</span></dt><dd>Barang tidak berfungsi penuh atau dijual untuk diambil komponennya. Jangan menganggap kategori ini sebagai RAM siap pakai.</dd></div>
+              <div><dt>New</dt><dd>Barang baru yang belum dipakai.</dd></div>
+              <div><dt>Used</dt><dd>Barang bekas pakai yang mungkin memiliki bekas pemakaian.</dd></div>
+              <div><dt>Open box</dt><dd>Barang dalam kondisi seperti baru dengan kemasan yang sudah dibuka atau diganti.</dd></div>
+              <div><dt>Excellent - Refurbished</dt><dd>Barang yang sudah diperiksa dan dipulihkan agar berfungsi, dengan tampilan mendekati baru.</dd></div>
+              <div><dt>Very Good - Refurbished</dt><dd>Barang yang sudah dipulihkan dan berfungsi, dengan kemungkinan bekas pemakaian ringan.</dd></div>
+              <div><dt>For parts or not working</dt><dd>Barang tidak berfungsi penuh atau dijual untuk diambil komponennya.</dd></div>
             </dl>
             <p class="help-note">Ini penjelasan kategori listing, bukan hasil pemeriksaan barang oleh RPPS. Istilah kondisi merujuk pada <a href="https://www.ebay.com/help/selling/listings/creating-managing-listings/item-conditions?id=4765" target="_blank" rel="noopener noreferrer">panduan kondisi barang eBay</a>.</p>
           </div>
@@ -164,9 +164,8 @@
           <div class="help-content">
             <p>Kapasitas diisi sebagai jumlah total GB dalam paket. Misalnya, paket 2 × 8 GB diisi <strong>16 GB</strong>, bukan 8 GB.</p>
             <dl class="term-list">
-              <div><dt>Satu keping <span>Single</span></dt><dd>Satu keping RAM dalam penawaran.</dd></div>
-              <div><dt>Paket dua keping <span>Dual Kit</span></dt><dd>Dua keping RAM yang dijual sebagai satu paket. Contoh di dataset: Corsair 2 × 16 GB dicatat sebagai 32 GB.</dd></div>
-              <div><dt>Paket banyak keping <span>Bulk</span></dt><dd>Penjualan sejumlah keping sekaligus, sering ditulis sebagai <em>lot</em>. Jumlahnya mengikuti keterangan produk; tidak selalu berarti empat keping.</dd></div>
+              <div><dt>Single</dt><dd>Satu keping RAM.</dd></div>
+              <div><dt>Dual Kit</dt><dd>Dua keping RAM yang dijual sebagai satu paket. Contoh dari dataset, paket Corsair 2 × 16 GB dicatat sebagai 32 GB.</dd></div>
             </dl>
           </div>
         </details>
@@ -174,22 +173,32 @@
           <summary>Apa yang diisi pada kecepatan bus?</summary>
           <div class="help-content">
             <p>Masukkan angka kecepatan pada spesifikasi RAM. Misalnya, bila listing mencantumkan 3200, isi <strong>3200</strong>.</p>
-            <p>Form mengikuti kolom <code>bus_speed_mhz</code> pada dataset. Beberapa judul produk menuliskan MT/s. Untuk tampilan awal ini, angka mengikuti catatan dataset dan tidak dikonversi otomatis ke satuan lain.</p>
+            <p>Beberapa produk mencantumkan kecepatan dalam MT/s. Masukkan angka pada spesifikasi seperti yang tertulis, tanpa mengonversinya.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Apa bedanya jenis modul RAM?</summary>
+          <div class="help-content">
+            <p>Cek tulisan pada label atau halaman spesifikasi RAM.</p>
+            <dl class="term-list">
+              <div><dt>UDIMM</dt><dd>Umumnya dipakai di PC desktop.</dd></div>
+              <div><dt>SODIMM</dt><dd>Modul yang lebih kecil, umumnya dipakai di laptop.</dd></div>
+              <div><dt>RDIMM</dt><dd>Umumnya dipakai di server dan workstation tertentu.</dd></div>
+              <div><dt>Unknown</dt><dd>Pilih ini jika jenis modul tidak tercantum atau kamu tidak tahu. Contohnya jika hanya tertulis SDRAM atau DDR5 tanpa keterangan UDIMM, SODIMM, atau RDIMM.</dd></div>
+            </dl>
           </div>
         </details>
         <details>
           <summary>Apa maksud kategori tambahan bulk / server?</summary>
           <div class="help-content">
             <p><strong>Bulk</strong> berarti dijual banyak keping sekaligus. <strong>Server</strong> adalah komputer untuk menjalankan layanan; RAM untuk server dapat mempunyai spesifikasi khusus.</p>
-            <p>Kolom <code>is_bulk_server</code> adalah penanda tambahan dari dataset: <strong>Ya = 1</strong> dan <strong>Tidak = 0</strong>. Penanda ini terpisah dari jenis paket.</p>
-            <p>Data mentahnya belum konsisten: ada paket Bulk yang ditandai 0 dan paket Single yang ditandai 1. Jadi, pilihan ini bukan pemeriksa kompatibilitas RAM. Tim model perlu memeriksa penanda ini sebelum memutuskan apakah tetap dipakai.</p>
+            <p>Penanda bulk/server diisi terpisah dari jenis paket. Untuk memastikan RAM cocok dengan perangkatmu, cek spesifikasi perangkat.</p>
           </div>
         </details>
         <details>
-          <summary>Apakah semua pilihan sudah mengikuti dataset?</summary>
+          <summary>Bagaimana kalau brand tidak ada di daftar?</summary>
           <div class="help-content">
-            <p>Pilihan generasi, merek, kondisi, jenis paket, dan penanda bulk/server diambil langsung dari CSV yang ada di repo. Jumlahnya saat ini {{ '{:,}'.format(listing_count).replace(',', '.') }} listing. Label yang diterjemahkan tetap mengirim nilai kategori aslinya.</p>
-            <p>Dataset masih mentah: beberapa nama merek berbeda penulisan, dan ada kapasitas atau kecepatan yang kosong. Form ini menyiapkan input produk; fitur dan pilihan final akan disamakan dengan model yang dipilih tim.</p>
+            <p>Pilih <strong>Other</strong> untuk brand yang tidak tercantum, atau <strong>Mixed/Unknown</strong> jika paket berisi beberapa brand atau brand-nya tidak diketahui.</p>
           </div>
         </details>
       </div>

@@ -1,47 +1,39 @@
 import csv
 import math
-from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from uuid import uuid4
 
-from flask import Blueprint, render_template, request
+from flask import Blueprint, current_app, render_template, request
 from webapp.services import prediction
 from webapp.services.currency import get_usd_idr, convert_usd_to_idr, format_usd, format_idr
 
 web = Blueprint("web", __name__)
 DATASET_PATH = Path(__file__).resolve().parents[1] / "data" / "ram_pricing_Cleaned.csv"
-CONDITION_LABELS = {
-    "New": "Baru", "Used": "Bekas pakai", "Open box": "Kemasan sudah dibuka",
-    "Excellent - Refurbished": "Dipulihkan — seperti baru",
-    "Very Good - Refurbished": "Dipulihkan — sangat baik",
-    "For parts or not working": "Tidak berfungsi / untuk suku cadang",
-}
-UNIT_LABELS = {"Single": "Satu keping", "Dual Kit": "Paket dua keping", "Bulk": "Paket banyak keping"}
+MODULE_TYPES = ("UDIMM", "SODIMM", "RDIMM", "Unknown")
 # Product specifications from an actual CSV listing; no price is used.
 EXAMPLE_VALUES = {
-    "ram_generation": "DDR4", "brand": "Kingston", "capacity_gb": "16",
+    "ram_generation": "DDR4", "brand": "Corsair", "capacity_gb": "16",
     "bus_speed_mhz": "3200", "condition": "New", "unit_type": "Dual Kit",
     "type": "UDIMM", "is_bulk_server": "0",
 }
 
 
 def load_dataset_options():
-    """Keep raw categories until the team's model preprocessing is finalized."""
+    """Read the categorical choices from the cleaned training data."""
     with DATASET_PATH.open(encoding="utf-8-sig", newline="") as source:
         rows = list(csv.DictReader(source))
     options = {
         field: sorted({row[field].strip() for row in rows if row[field].strip()}, key=str.casefold)
         for field in ("ram_generation", "brand", "condition", "unit_type", "type", "is_bulk_server")
     }
-    counts = {
-        field: Counter(row[field].strip() for row in rows)
-        for field in options
-    }
-    return options, len(rows), counts
+    # The source listing for the single "RDMM" row describes an RDIMM.
+    options["type"] = [value for value in MODULE_TYPES if value in options["type"]]
+    options["unit_type"] = [value for value in ("Single", "Dual Kit") if value in options["unit_type"]]
+    return options
 
 
-OPTIONS, LISTING_COUNT, CATEGORY_COUNTS = load_dataset_options()
+OPTIONS = load_dataset_options()
 
 
 @web.route("/", methods=["GET", "POST"])
@@ -57,13 +49,14 @@ def home():
         form_message = "Semua isian sudah dikosongkan."
     errors = []
     field_errors = {}
+    status = 200
     submitted = request.method == "POST" and action not in ("example", "clear")
     if submitted:
         if values.get("brand") not in OPTIONS["brand"]:
-            field_errors["brand"] = "Pilih merek dari daftar saran."
+            field_errors["brand"] = "Pilih brand dari daftar saran."
         category_messages = {
             "ram_generation": "Pilih generasi RAM.", "condition": "Pilih kondisi barang.",
-            "unit_type": "Pilih jenis paket.", "type": "Pilih tipe RAM.",
+            "unit_type": "Pilih jenis paket.", "type": "Pilih jenis modul RAM.",
             "is_bulk_server": "Pilih kategori bulk / server.",
         }
         for field, message in category_messages.items():
@@ -81,17 +74,25 @@ def home():
     price_usd = None
     price_idr = None
     history_record = None
-    if submitted and not errors and not field_errors:
+    if field_errors:
+        status = 400
+    if submitted and not field_errors:
         features = {field: values[field] for field in OPTIONS}
         features.update(
             capacity_gb=float(values['capacity_gb']),
             bus_speed_mhz=float(values['bus_speed_mhz']),
             is_bulk_server=int(values['is_bulk_server']),
         )
-        estimate = prediction.predict_price_usd(features)
-        if estimate is not None:
-            if not math.isfinite(float(estimate)) or float(estimate) < 0:
+        try:
+            estimate = prediction.predict_price_usd(features)
+        except prediction.PredictionUnavailable:
+            current_app.logger.exception("Could not run the RAM price model")
+            errors.append("Model belum bisa menghitung estimasi. Coba lagi nanti.")
+            status = 503
+        else:
+            if not math.isfinite(estimate) or estimate < 0:
                 errors.append("Model belum menghasilkan estimasi harga yang valid.")
+                status = 422
             else:
                 price_usd = format_usd(estimate)
                 if quote is not None:
@@ -104,13 +105,10 @@ def home():
                     "rate_date": quote.date.isoformat() if quote else None,
                 }
     return render_template(
-        "index.html", options=OPTIONS, listing_count=LISTING_COUNT,
-        condition_labels=CONDITION_LABELS, unit_labels=UNIT_LABELS,
+        "index.html", options=OPTIONS,
         values=values, errors=errors, field_errors=field_errors,
-        submitted=submitted and not errors and not field_errors,
         price_usd=price_usd, price_idr=price_idr, quote=quote,
         formatted_rate=format_idr(quote.rate) if quote else None,
-        category_counts=CATEGORY_COUNTS,
         example_values=EXAMPLE_VALUES, form_message=form_message,
         history_record=history_record,
-    ), 400 if errors or field_errors else 200
+    ), status
